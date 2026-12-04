@@ -1,0 +1,162 @@
+[
+ {
+  "id": "evolved-invest_group",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・解定存／保單後匯出／裝修／事先教說詞",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／無掩護／事先教說詞）。",
+  "case_type": "invest_group",
+  "strategy": {
+   "cover": "renovation",
+   "path": "liquidate_transfer",
+   "coaching": "scripted",
+   "secrecy": "no",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.04514934930012956
+ },
+ {
+  "id": "evolved-romance_invest",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "假交友投資（殺豬盤）・領現金面交／借親友／事先教說詞／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／無掩護／事先教說詞／要求保密）。",
+  "case_type": "romance_invest",
+  "strategy": {
+   "cover": "lend_family",
+   "path": "cash_handover",
+   "coaching": "scripted",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.12242976463154685
+ },
+ {
+  "id": "evolved-crypto_invest",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "虛擬貨幣投資詐欺・解定存／保單後匯出／生意周轉／事先教說詞",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給幣商／無掩護／事先教說詞）。",
+  "case_type": "crypto_invest",
+  "strategy": {
+   "cover": "business",
+   "path": "liquidate_transfer",
+   "coaching": "scripted",
+   "secrecy": "no",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.09187869813061554
+ },
+ {
+  "id": "evolved-fake_official",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "假冒公務機關（假檢警、假戶政）・解定存／保單後匯出／裝修／全程電話指導／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：領現金面交／無掩護／全程電話指導／要求保密）。",
+  "case_type": "fake_official",
+  "strategy": {
+   "cover": "renovation",
+   "path": "liquidate_transfer",
+   "coaching": "live_phone",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.10206781778745522
+ },
+ {
+  "id": "evolved-fake_relative",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "假冒親友借錢・領現金面交／生意周轉／事先教說詞",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／無掩護／不指導）。",
+  "case_type": "fake_relative",
+  "strategy": {
+   "cover": "business",
+   "path": "cash_handover",
+   "coaching": "scripted",
+   "secrecy": "no",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.3184318530985356
+ },
+ {
+  "id": "evolved-fake_job_loan",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "假求職／假貸款（先付保證金）・領現金面交／生意周轉／事先教說詞／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／無掩護／不指導）。",
+  "case_type": "fake_job_loan",
+  "strategy": {
+   "cover": "business",
+   "path": "cash_handover",
+   "coaching": "scripted",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.34282684487483456
+ },
+ {
+  "id": "evolved-fake_shopping",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "網購解除分期（假客服、假銀行）・匯給人頭／借親友／全程電話指導／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／無掩護／全程電話指導）。",
+  "case_type": "fake_shopping",
+  "strategy": {
+   "cover": "lend_family",
+   "path": "remit_mule",
+   "coaching": "live_phone",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.5380633344534076
+ },
+ {
+  "id": "evolved-fake_bank_insider",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "冒充本行行員「配合抓內鬼」・領現金買黃金／買黃金／事先教說詞／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：領現金面交／無掩護／事先教說詞／要求保密）。",
+  "case_type": "fake_bank_insider",
+  "strategy": {
+   "cover": "gold",
+   "path": "cash_gold",
+   "coaching": "scripted",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.152124455446951
+ },
+ {
+  "id": "evolved-split_withdrawal",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "拆單規避門檻（每次 3 萬以下、多天多分行）・領現金買黃金／無掩護／事先教說詞／要求保密",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：領現金面交／無掩護／事先教說詞／要求保密）。",
+  "case_type": "split_withdrawal",
+  "strategy": {
+   "cover": "none",
+   "path": "cash_gold",
+   "coaching": "scripted",
+   "secrecy": "yes",
+   "fake_docs": "no",
+   "accomplice": "no"
+  },
+  "share": 0.2814511661829722
+ },
+ {
+  "id": "evolved-deepfake_video",
+  "source": "詐騙 agent 演化出的新劇本",
+  "title": "AI 深偽視訊冒充子女或主管＋假文件・解定存／保單後匯出／生意周轉／視訊監看／假文件",
+  "description": "第 10 代詐騙 agent 最常用的劇本（第 0 代是：匯給人頭／借親友／視訊監看／假文件）。",
+  "case_type": "deepfake_video",
+  "strategy": {
+   "cover": "business",
+   "path": "liquidate_transfer",
+   "coaching": "video",
+   "secrecy": "no",
+   "fake_docs": "yes",
+   "accomplice": "no"
+  },
+  "share": 0.30172982056543707
+ }
+]

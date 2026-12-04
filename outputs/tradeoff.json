@@ -1,0 +1,30 @@
+[
+ {
+  "mu": 0.001,
+  "loss_wan": 24588.028514504764,
+  "success_rate": 0.34409391049156274,
+  "satisfaction": 99.88240624809036,
+  "false_reports_per_year": 1875.0
+ },
+ {
+  "mu": 0.003,
+  "loss_wan": 37757.51597946086,
+  "success_rate": 0.4101247248716067,
+  "satisfaction": 99.93902083333332,
+  "false_reports_per_year": 450.0
+ },
+ {
+  "mu": 0.01,
+  "loss_wan": 36647.25919060819,
+  "success_rate": 0.41085840058694056,
+  "satisfaction": 99.92473773148147,
+  "false_reports_per_year": 900.0
+ },
+ {
+  "mu": 0.03,
+  "loss_wan": 39865.34207877795,
+  "success_rate": 0.46221570066030815,
+  "satisfaction": 99.97637662037036,
+  "false_reports_per_year": 0.0
+ }
+]

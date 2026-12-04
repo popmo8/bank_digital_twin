@@ -1,0 +1,49 @@
+# 華南銀行 2025 年臨櫃詐騙基準數字
+# 出處：《詐騙被害人輪廓與華南基準數字》（2026-12-01）。
+# 「確定」＝公開來源直接取得；「推估」＝公開數字加上寫明的假設；「推論」＝判斷。
+
+fraud:
+  potential_total_wan: 133000        # 推估：潛在詐騙總金額 13.3 億元（區間 10.0–16.6 億）＝攔下＋被騙走
+  victims_per_year: 1500             # 推估：約 1,500 位（區間 1,100–1,900），用每件 88 萬換算
+  observed_intercepted_cases: 390    # 確定：華南 2025 年櫃檯攔下 390 件（法說會）
+  observed_intercepted_wan: 34200    # 確定：3.42 億元
+  observed_intercept_rate: 0.257     # 推估：全國櫃檯攔阻率 113 ÷（113＋326）
+  # 經過櫃檯的詐騙金額組成（推估）：投資詐欺 46%（其中假交友投資約 6%）、虛擬貨幣投資 36%、假檢警 14%、其他 4%
+  amount_share:
+    invest_group: 0.40
+    romance_invest: 0.06
+    crypto_invest: 0.36
+    fake_official: 0.14
+    fake_relative: 0.02
+    fake_job_loan: 0.015
+    fake_shopping: 0.005
+
+legit:
+  # 推估：華南臨櫃匯款約 540 萬筆／年；適用關懷提問範本（個人戶、≥ 3 萬、非同名、非週期，加上年長者提領現金）約 150 萬筆
+  eligible_per_year: 1500000
+  sensitivity: [500000, 4500000]     # 敏感度分析：範本適用客群改成 50 萬、450 萬筆
+  # 各客群一年的筆數（說明見 data/cases/legit_types.yaml）
+  segments:
+    remit: 1350000                   # 推估：範本適用的個人匯款
+    elder_cash: 150000               # 推估：65 歲以上提領現金 ≥ 3 萬
+    cash_big: 900000                 # 推論：65 歲以下提領現金 ≥ 3 萬（範本不適用，但詐騙的面交現金會混在這裡）
+    small_cash: 3000000              # 推論：提領 3 萬以下（範本不適用，拆單詐騙會混在這裡）
+  eligible_segments: [remit, elder_cash]
+
+context:
+  remittance_total_wan: 500000000    # 費米估計：臨櫃匯款總額約 5 兆元（區間 2.7–7.7 兆）
+  branches: 187                      # 確定
+  avg_remittance_wan: 90             # 推估：平均每筆約 90 萬元
+
+future_scenario:                     # 測試集 B：總額不變，30% 改由三種創意手法組成
+  novel_amount_share:
+    fake_bank_insider: 0.10
+    split_withdrawal: 0.10
+    deepfake_video: 0.10
+
+sources:
+  - 華南金控 2025 年第 4 季法說會簡報（390 件、3.42 億元）
+  - 金管會銀行局「防制詐騙精進措施」簡報（全國櫃檯攔阻 113 億元）
+  - 165 打詐儀錶板逐月財損（投資詐欺 273.1 億、虛擬貨幣 262.0 億、假檢警 103.9 億、其他 115.7 億）
+  - 中央社 2025-06-21：假冒機構詐騙 66% 被害人逾 50 歲、平均每案約 282 萬元
+  - 財金公司開放資料：2025 年一般客戶跨行匯款 144.97 兆元、華南 187 家分行

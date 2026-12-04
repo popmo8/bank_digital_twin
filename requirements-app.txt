@@ -1,0 +1,4 @@
+# 選配：Streamlit demo 介面（demo/app.py）
+-r requirements.txt
+streamlit>=1.40
+pandas>=2.0

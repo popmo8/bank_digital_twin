@@ -1,0 +1,802 @@
+[
+ {
+  "id": "confirmed-e514a119",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・65–74 歲・臨櫃提領現金 372 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 70,
+   "amount": 371.8,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.35,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-06-29 於 BR07 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-8b3a6b61",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 54 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 54.2,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.45,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-08-07 於 BR02 臨櫃辦理，當時結果「完成交易」；38 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-2377c8fb",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒公務機關（假檢警、假戶政）・55–64 歲・臨櫃匯款 287 萬",
+  "case_type": "fake_official",
+  "attrs": {
+   "age": 60,
+   "amount": 287.3,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.46,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-09 於 BR08 臨櫃辦理，當時結果「完成交易」；6 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-ae951b1e",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假交友投資（殺豬盤）・40–54 歲・臨櫃提領現金 91 萬",
+  "case_type": "romance_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 91.2,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.75,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-24 於 BR08 臨櫃辦理，當時結果「完成交易」；33 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-6088f3a5",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假交友投資（殺豬盤）・40–54 歲・臨櫃匯款 36 萬",
+  "case_type": "romance_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 36.0,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.4,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-07-28 於 BR12 臨櫃辦理，當時結果「完成交易」；7 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-da633e73",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒公務機關（假檢警、假戶政）・65–74 歲・臨櫃匯款 108 萬",
+  "case_type": "fake_official",
+  "attrs": {
+   "age": 70,
+   "amount": 108.3,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.77,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-08-08 於 BR04 臨櫃辦理，當時結果「完成交易」；8 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-0e6d483e",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・40–54 歲・臨櫃匯款 46 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 47,
+   "amount": 45.8,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.45,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-24 於 BR10 臨櫃辦理，當時結果「完成交易」；11 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-04b21a1c",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假交友投資（殺豬盤）・40–54 歲・臨櫃匯款 7 萬",
+  "case_type": "romance_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 7.3,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.4,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-21 於 BR03 臨櫃辦理，當時結果「完成交易」；16 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-7d364a4c",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "網購解除分期（假客服、假銀行）・40 歲以下・臨櫃匯款 3 萬",
+  "case_type": "fake_shopping",
+  "attrs": {
+   "age": 32,
+   "amount": 2.6,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.5,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-05-25 於 BR10 臨櫃辦理，當時結果「完成交易」；14 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-a9656c1e",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假交友投資（殺豬盤）・40 歲以下・臨櫃匯款 247 萬",
+  "case_type": "romance_invest",
+  "attrs": {
+   "age": 32,
+   "amount": 247.4,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.39,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-09-07 於 BR07 臨櫃辦理，當時結果「完成交易」；3 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-bfdd0f1d",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 320 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 320.5,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.72,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-26 於 BR03 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-28a7e787",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40 歲以下・臨櫃提領現金 37 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 32,
+   "amount": 37.4,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.49,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-07-16 於 BR11 臨櫃辦理，當時結果「完成交易」；10 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-06ac093c",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 70 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 69.7,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.74,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-20 於 BR01 臨櫃辦理，當時結果「完成交易」；1 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-1a4023ef",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・65–74 歲・臨櫃匯款 46 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 70,
+   "amount": 45.9,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.45,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-17 於 BR09 臨櫃辦理，當時結果「完成交易」；4 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-ea81f975",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒親友借錢・75 歲以上・臨櫃提領現金 9 萬",
+  "case_type": "fake_relative",
+  "attrs": {
+   "age": 80,
+   "amount": 8.7,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.46,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-05-24 於 BR02 臨櫃辦理，當時結果「完成交易」；21 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-57ca20fd",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假交友投資（殺豬盤）・40–54 歲・臨櫃提領現金 70 萬",
+  "case_type": "romance_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 70.1,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.32,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-05-28 於 BR02 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-2fe5029f",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40 歲以下・臨櫃匯款 164 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 32,
+   "amount": 164.3,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.71,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-24 於 BR01 臨櫃辦理，當時結果「完成交易」；3 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-e5794829",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "網購解除分期（假客服、假銀行）・40 歲以下・臨櫃匯款 3 萬",
+  "case_type": "fake_shopping",
+  "attrs": {
+   "age": 32,
+   "amount": 2.7,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.55,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-10 於 BR03 臨櫃辦理，當時結果「完成交易」；8 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-9989eb2b",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・40–54 歲・臨櫃提領現金 325 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 47,
+   "amount": 324.7,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.27,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-12 於 BR08 臨櫃辦理，當時結果「完成交易」；6 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-4ff906c1",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 606 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 606.1,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.44,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-04 於 BR08 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-2f4e4ad3",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假求職／假貸款（先付保證金）・40–54 歲・臨櫃匯款 15 萬",
+  "case_type": "fake_job_loan",
+  "attrs": {
+   "age": 47,
+   "amount": 14.9,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.42,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-12 於 BR04 臨櫃辦理，當時結果「完成交易」；6 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-d5bc77cc",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "網購解除分期（假客服、假銀行）・40–54 歲・臨櫃匯款 6 萬",
+  "case_type": "fake_shopping",
+  "attrs": {
+   "age": 47,
+   "amount": 5.6,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.38,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-10 於 BR04 臨櫃辦理，當時結果「完成交易」；11 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-1d87cddf",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・55–64 歲・臨櫃匯款 38 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 60,
+   "amount": 38.3,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.81,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-19 於 BR11 臨櫃辦理，當時結果「完成交易」；13 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-694af827",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "網購解除分期（假客服、假銀行）・40–54 歲・臨櫃匯款 6 萬",
+  "case_type": "fake_shopping",
+  "attrs": {
+   "age": 47,
+   "amount": 5.9,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.32,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-09-23 於 BR12 臨櫃辦理，當時結果「完成交易」；2 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-abd5b0f6",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 266 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 266.5,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.69,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-06-01 於 BR01 臨櫃辦理，當時結果「完成交易」；6 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-93c3e5b5",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假求職／假貸款（先付保證金）・40 歲以下・臨櫃提領現金 10 萬",
+  "case_type": "fake_job_loan",
+  "attrs": {
+   "age": 32,
+   "amount": 10.5,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.47,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-26 於 BR03 臨櫃辦理，當時結果「完成交易」；29 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-bc48da3e",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "網購解除分期（假客服、假銀行）・40 歲以下・臨櫃匯款 3 萬",
+  "case_type": "fake_shopping",
+  "attrs": {
+   "age": 32,
+   "amount": 2.6,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.42,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-08-23 於 BR05 臨櫃辦理，當時結果「完成交易」；5 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-553e9f87",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒公務機關（假檢警、假戶政）・55–64 歲・臨櫃匯款 147 萬",
+  "case_type": "fake_official",
+  "attrs": {
+   "age": 60,
+   "amount": 146.7,
+   "new_payee": true,
+   "dormant": true,
+   "risk_score": 0.76,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-07-30 於 BR10 臨櫃辦理，當時結果「完成交易」；7 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-39a132cc",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒公務機關（假檢警、假戶政）・55–64 歲・臨櫃提領現金 645 萬",
+  "case_type": "fake_official",
+  "attrs": {
+   "age": 60,
+   "amount": 644.6,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.51,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-08-09 於 BR07 臨櫃辦理，當時結果「完成交易」；18 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-968707f7",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・55–64 歲・臨櫃匯款 54 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 60,
+   "amount": 54.2,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.64,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-06-14 於 BR01 臨櫃辦理，當時結果「完成交易」；3 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-c2746d49",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 47 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 46.7,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.55,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-11 於 BR06 臨櫃辦理，當時結果「完成交易」；34 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-fee5c594",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40 歲以下・臨櫃匯款 179 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 32,
+   "amount": 178.7,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.54,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-09-19 於 BR08 臨櫃辦理，當時結果「完成交易」；11 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-483ea079",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "虛擬貨幣投資詐欺・40–54 歲・臨櫃匯款 66 萬",
+  "case_type": "crypto_invest",
+  "attrs": {
+   "age": 47,
+   "amount": 66.5,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.12,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-14 於 BR08 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-9c5549b0",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒親友借錢・65–74 歲・臨櫃匯款 19 萬",
+  "case_type": "fake_relative",
+  "attrs": {
+   "age": 70,
+   "amount": 19.4,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.29,
+   "signals": {
+    "on_phone": false,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-08-25 於 BR06 臨櫃辦理，當時結果「完成交易」；1 天後經警示帳戶、165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-f0ea8159",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒公務機關（假檢警、假戶政）・65–74 歲・臨櫃匯款 85 萬",
+  "case_type": "fake_official",
+  "attrs": {
+   "age": 70,
+   "amount": 85.3,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.42,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-27 於 BR02 臨櫃辦理，當時結果「完成交易」；1 天後經165／報案、警示帳戶證實受騙。"
+ },
+ {
+  "id": "confirmed-21483b42",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・65–74 歲・臨櫃匯款 43 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 70,
+   "amount": 42.9,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.71,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-05-26 於 BR05 臨櫃辦理，當時結果「完成交易」；2 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-8b73034d",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "投資詐欺（股票／ETF 群組、老師報明牌）・55–64 歲・臨櫃提領現金 196 萬",
+  "case_type": "invest_group",
+  "attrs": {
+   "age": 60,
+   "amount": 195.8,
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.66,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-05-15 於 BR05 臨櫃辦理，當時結果「完成交易」；8 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-572b0bd6",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒親友借錢・65–74 歲・臨櫃匯款 8 萬",
+  "case_type": "fake_relative",
+  "attrs": {
+   "age": 70,
+   "amount": 8.1,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.85,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "note": "2026-05-03 於 BR06 臨櫃辦理，當時結果「完成交易」；11 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-7b2d1997",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒親友借錢・75 歲以上・臨櫃匯款 52 萬",
+  "case_type": "fake_relative",
+  "attrs": {
+   "age": 80,
+   "amount": 51.9,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.73,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "note": "2026-10-21 於 BR12 臨櫃辦理，當時結果「完成交易」；3 天後經165／報案證實受騙。"
+ },
+ {
+  "id": "confirmed-95d0f2d1",
+  "source": "事後證實受騙的臨櫃案例",
+  "title": "假冒親友借錢・65–74 歲・臨櫃匯款 17 萬",
+  "case_type": "fake_relative",
+  "attrs": {
+   "age": 70,
+   "amount": 17.2,
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.29,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "note": "2026-05-05 於 BR03 臨櫃辦理，當時結果「完成交易」；15 天後經165／報案證實受騙。"
+ }
+]

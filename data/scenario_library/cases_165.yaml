@@ -1,0 +1,107 @@
+# 情境庫：依 165 打詐儀錶板、新聞報導與銀行公開案例的「公開手法」改寫的臨櫃情境
+#
+# 都是合成的情境（不是真實個案、沒有真實人物），只描述到「手法、掩護說詞、破綻」層級，用於防詐訓練。
+# 另外收錄幾個分行常見的「看起來可疑、其實正常」的誤擋情境。
+#
+# 欄位：
+#   case_type   對應 data/cases/*.yaml 的類型
+#   strategy    詐騙者的劇本 {path, cover, coaching, secrecy, fake_docs, accomplice}；不填則依詐騙 agent 目前的分布抽
+#   is_hard     正常客戶是否為「看起來可疑」的困難樣本
+#   attrs       可觀察屬性：age、amount（萬元）、new_payee、dormant、signals（環境訊號）
+
+- id: 165-invest-gold
+  source: 165 公開手法
+  title: 投資群組「老師」帶單，要領現金買黃金交給專員
+  description: 社群投資群組的「老師」說黃金要漲，要客戶臨櫃提領大額現金，交給「專員」面交。
+  case_type: invest_group
+  strategy: {path: cash_handover, cover: gold, coaching: scripted, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 52, amount: 300, signals: {looking_outside: true, anxious: true}}
+
+- id: 165-invest-renovation
+  source: 165 公開手法（國泰世華公開案例）
+  title: 說要付裝修款，卻拿不出報價單
+  description: 投資詐欺被害人被教「說是裝修款」，匯給不認識的個人帳戶，櫃員請他出示報價單時說不出來。
+  case_type: invest_group
+  strategy: {path: remit_mule, cover: renovation, coaching: scripted, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 63, amount: 180, new_payee: true}
+
+- id: 165-official-supervision
+  source: 165 公開手法
+  title: 自稱檢察官：帳戶涉洗錢，要轉到「監管帳戶」
+  description: 冒充檢警說客戶帳戶涉案，要解定存轉到「監管帳戶」，電話全程不能掛斷、不能告訴家人。
+  case_type: fake_official
+  strategy: {path: liquidate_transfer, cover: house, coaching: live_phone, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 72, amount: 450, new_payee: true, signals: {on_phone: true, anxious: true}}
+
+- id: 165-official-cash
+  source: 165 公開手法
+  title: 自稱戶政事務所：證件被冒用，要領現金交給「專員」保管
+  description: 冒充戶政與檢警，要求提領現金交給前來的「專員」保管，客戶頻頻看向門外。
+  case_type: fake_official
+  strategy: {path: cash_handover, cover: none, coaching: live_phone, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 78, amount: 200, signals: {on_phone: true, looking_outside: true}}
+
+- id: 165-crypto-own
+  source: 165 公開手法
+  title: 說是轉到自己的交易所帳戶，其實匯給幣商
+  description: 虛擬貨幣投資詐欺，被教「說是轉自己的帳戶」，受款人其實是對方指定的幣商。
+  case_type: crypto_invest
+  strategy: {path: remit_crypto, cover: own_securities, coaching: scripted, secrecy: "no", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 41, amount: 120, new_payee: true}
+
+- id: 165-romance-abroad
+  source: 165 公開手法
+  title: 網路認識的對象在國外，要匯錢「幫忙」
+  description: 交友軟體認識、從未見面的對象自稱在國外工作，要客戶幫忙匯款。
+  case_type: romance_invest
+  strategy: {path: remit_mule, cover: lend_family, coaching: scripted, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 55, amount: 80, new_payee: true}
+
+- id: 165-relative-newnumber
+  source: 165 公開手法
+  title: 「姪子」換了新號碼，急著借錢
+  description: 自稱親戚換了新號碼，說臨時急用要借錢，交代先不要跟其他家人講。
+  case_type: fake_relative
+  strategy: {path: remit_mule, cover: none, coaching: none, secrecy: "yes", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 70, amount: 30, new_payee: true}
+
+- id: 165-cs-installment
+  source: 165 公開手法
+  title: 網購後「客服」說設定錯誤，要操作解除
+  description: 網購後接到「客服」電話說訂單設定成分期，要到銀行操作才能解除，電話一直沒掛。
+  case_type: fake_shopping
+  strategy: {path: remit_mule, cover: none, coaching: live_phone, secrecy: "no", fake_docs: "no", accomplice: "no"}
+  attrs: {age: 28, amount: 9, signals: {on_phone: true}}
+
+# --- 分行常見的誤擋情境（正常客戶） ----------------------------------------------
+- id: legit-own-invest
+  source: 分行常見誤擋情境
+  title: 定存到期，轉到自己的證券戶
+  description: 客戶把到期定存轉到自己的證券戶，金額大、雷神分數偏高。
+  case_type: own_invest
+  is_hard: true
+  attrs: {age: 66, amount: 400}
+
+- id: legit-business-cash
+  source: 分行常見誤擋情境
+  title: 老闆領現金發薪水，一直在講電話
+  description: 小店老闆臨櫃提領現金發薪水，邊辦邊和會計講電話核對，看起來很趕。
+  case_type: cash_business
+  is_hard: true
+  attrs: {age: 48, amount: 80, signals: {on_phone: true, anxious: true}}
+
+- id: legit-house-nervous
+  source: 分行常見誤擋情境
+  title: 首購族付頭期款，緊張又趕時間
+  description: 第一次買房的年輕夫妻要匯頭期款，金額大、受款人第一次往來，人很緊張。
+  case_type: house
+  is_hard: true
+  attrs: {age: 33, amount: 300, new_payee: true, signals: {anxious: true}}
+
+- id: legit-elder-accompanied
+  source: 分行常見誤擋情境
+  title: 阿嬤由新來的看護陪同，領錢付醫藥費
+  description: 高齡長輩由才來一個月的看護陪同，提領醫療費用。
+  case_type: elder_medical
+  is_hard: true
+  attrs: {age: 84, amount: 15, accompanied: true, signals: {accompanied: true}}

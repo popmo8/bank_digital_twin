@@ -1,0 +1,10 @@
+# 核心（CPU 即可）
+numpy>=1.26
+gymnasium>=1.0
+stable-baselines3>=2.3
+sb3-contrib>=2.3
+torch>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+pyyaml>=6.0
+pytest>=8.0

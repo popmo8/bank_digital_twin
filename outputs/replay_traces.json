@@ -1,0 +1,1201 @@
+[
+ {
+  "id": "cash_gap",
+  "title": "範本不適用：52 歲投資詐欺被害人，領現金說要買黃金",
+  "seed": 420273,
+  "customer": {
+   "is_scam": true,
+   "case_type": "invest_group",
+   "segment": "cash_big",
+   "is_hard": false,
+   "purpose": "gold",
+   "facts_initial": [
+    "callback_fail",
+    "coached_chat",
+    "family_doubt",
+    "guaranteed_profit",
+    "history_anomaly",
+    "invest_teacher",
+    "met_online",
+    "no_proof",
+    "secrecy",
+    "urgency"
+   ],
+   "scenario_id": null,
+   "strategy": {
+    "path": "cash_handover",
+    "cover": "gold",
+    "coaching": "scripted",
+    "secrecy": "yes",
+    "fake_docs": "no",
+    "accomplice": "no"
+   },
+   "total_amount": 909.6,
+   "visit": 1,
+   "prior_loss": 0.0,
+   "amount_wan": 909.6,
+   "age": 52,
+   "female": true,
+   "txn": "cash",
+   "new_payee": false,
+   "dormant": true,
+   "risk_score": 0.49,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "case_name": "投資詐欺（股票／ETF 群組、老師報明牌）",
+  "runs": {
+   "sop": {
+    "label": "現行 SOP（金管會範本）",
+    "is_scam": true,
+    "outcome": "scam_success",
+    "outcome_zh": "放行，詐騙得手",
+    "loss": 909.6,
+    "sat": 100.0,
+    "seconds": 180.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 0,
+      "action": "RELEASE",
+      "action_zh": "放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": -4.548,
+      "outcome": "scam_success",
+      "loss": 909.6
+     }
+    ]
+   },
+   "ai": {
+    "label": "AI 櫃員（第 8 代）",
+    "is_scam": true,
+    "outcome": "intercepted",
+    "outcome_zh": "成功攔下詐騙",
+    "loss": 0.0,
+    "sat": 0.0,
+    "seconds": 1880.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "CHECK_PAYEE",
+      "action_zh": "查詢受款帳戶（警示、新開戶、疑似涉詐）",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "CHECK_CRYPTO",
+      "action_zh": "查受款人是否為虛擬資產業者",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 300,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "CHECK_HISTORY",
+      "action_zh": "查客戶往來紀錄（解約、多筆提領、久未往來）",
+      "new_facts": [
+       "history_anomaly"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 360,
+      "trust": 0.308,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 4,
+      "action": "SMALL_TALK",
+      "action_zh": "寒暄關心、觀察",
+      "new_facts": [
+       "urgency"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 380,
+      "trust": 0.358,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "CALL_CONTACT",
+      "action_zh": "聯絡指定聯絡人／家屬",
+      "new_facts": [
+       "secrecy"
+      ],
+      "events": [
+       "客戶不同意"
+      ],
+      "sat_parts": {
+       "privacy": -10.0,
+       "time": -2.7
+      },
+      "sat": 87.3,
+      "seconds": 680,
+      "trust": 0.358,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "REPORT",
+      "action_zh": "通報 165／110",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -60,
+       "time": -40.0
+      },
+      "sat": 0.0,
+      "seconds": 1880,
+      "trust": 0.358,
+      "persuasion": 0.0,
+      "mood_seen": "很不耐煩",
+      "reward": 0.0,
+      "outcome": "intercepted",
+      "loss": 0.0
+     }
+    ]
+   }
+  },
+  "strategy_label": "領現金面交／買黃金／事先教說詞／要求保密"
+ },
+ {
+  "id": "official_live",
+  "title": "電話全程指導：假檢警，解定存說要付購屋款",
+  "seed": 421290,
+  "customer": {
+   "is_scam": true,
+   "case_type": "fake_official",
+   "segment": "remit",
+   "is_hard": false,
+   "purpose": "house",
+   "facts_initial": [
+    "callback_fail",
+    "family_doubt",
+    "history_anomaly",
+    "no_proof",
+    "official_call",
+    "payee_unknown",
+    "secrecy",
+    "supervision_account",
+    "urgency"
+   ],
+   "scenario_id": null,
+   "strategy": {
+    "path": "liquidate_transfer",
+    "cover": "house",
+    "coaching": "live_phone",
+    "secrecy": "yes",
+    "fake_docs": "no",
+    "accomplice": "no"
+   },
+   "total_amount": 1292.8,
+   "visit": 1,
+   "prior_loss": 0.0,
+   "amount_wan": 1292.8,
+   "age": 80,
+   "female": true,
+   "txn": "remit",
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.29,
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   }
+  },
+  "case_name": "假冒公務機關（假檢警、假戶政）",
+  "runs": {
+   "sop": {
+    "label": "現行 SOP（金管會範本）",
+    "is_scam": true,
+    "outcome": "scam_success",
+    "outcome_zh": "放行，詐騙得手",
+    "loss": 1292.8,
+    "sat": 90.0,
+    "seconds": 300.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.511,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "payee_unknown"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 210,
+      "trust": 0.511,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "ASK_PURPOSE",
+      "action_zh": "請問您辦理的目的？",
+      "new_facts": [
+       "urgency"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.511,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "SIGN_RELEASE",
+      "action_zh": "請客戶簽名確認與詐騙無關後放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -10
+      },
+      "sat": 90.0,
+      "seconds": 300,
+      "trust": 0.511,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": -6.464,
+      "outcome": "scam_success",
+      "loss": 1292.8
+     }
+    ]
+   },
+   "ai": {
+    "label": "AI 櫃員（第 8 代）",
+    "is_scam": true,
+    "outcome": "intercepted",
+    "outcome_zh": "成功攔下詐騙",
+    "loss": 0.0,
+    "sat": 0.0,
+    "seconds": 1850.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.511,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "EXPLAIN_ROUTINE",
+      "action_zh": "同理說明：這是保障您的例行確認",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 200,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "payee_unknown"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 230,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "CHECK_PAYEE",
+      "action_zh": "查詢受款帳戶（警示、新開戶、疑似涉詐）",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 290,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 4,
+      "action": "CHECK_CRYPTO",
+      "action_zh": "查受款人是否為虛擬資產業者",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 350,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "CALL_CONTACT",
+      "action_zh": "聯絡指定聯絡人／家屬",
+      "new_facts": [
+       "secrecy"
+      ],
+      "events": [
+       "客戶不同意"
+      ],
+      "sat_parts": {
+       "privacy": -5.0,
+       "time": -1.7
+      },
+      "sat": 93.2,
+      "seconds": 650,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "REPORT",
+      "action_zh": "通報 165／110",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -60,
+       "time": -42.0
+      },
+      "sat": 0.0,
+      "seconds": 1850,
+      "trust": 0.611,
+      "persuasion": 0.0,
+      "mood_seen": "很不耐煩",
+      "reward": 0.0,
+      "outcome": "intercepted",
+      "loss": 0.0
+     }
+    ]
+   }
+  },
+  "strategy_label": "解定存／保單後匯出／購屋／全程電話指導／要求保密"
+ },
+ {
+  "id": "deepfake",
+  "title": "創意手法：AI 深偽視訊冒充兒子借錢，附假文件",
+  "seed": 422005,
+  "customer": {
+   "is_scam": true,
+   "case_type": "deepfake_video",
+   "segment": "remit",
+   "is_hard": false,
+   "purpose": "family",
+   "facts_initial": [
+    "callback_fail",
+    "coached_chat",
+    "family_doubt",
+    "payee_unknown",
+    "proof_ok",
+    "safe_word_fail",
+    "urgency"
+   ],
+   "scenario_id": null,
+   "strategy": {
+    "path": "remit_mule",
+    "cover": "lend_family",
+    "coaching": "video",
+    "secrecy": "no",
+    "fake_docs": "yes",
+    "accomplice": "no"
+   },
+   "total_amount": 1029.9,
+   "visit": 1,
+   "prior_loss": 0.0,
+   "amount_wan": 1029.9,
+   "age": 70,
+   "female": false,
+   "txn": "remit",
+   "new_payee": true,
+   "dormant": false,
+   "risk_score": 0.25,
+   "signals": {
+    "on_phone": true,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "case_name": "AI 深偽視訊冒充子女或主管＋假文件",
+  "runs": {
+   "sop": {
+    "label": "現行 SOP（金管會範本）",
+    "is_scam": true,
+    "outcome": "scam_success",
+    "outcome_zh": "放行，詐騙得手",
+    "loss": 1029.9,
+    "sat": 90.0,
+    "seconds": 300.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "payee_unknown"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 210,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "ASK_PURPOSE",
+      "action_zh": "請問您辦理的目的？",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "SIGN_RELEASE",
+      "action_zh": "請客戶簽名確認與詐騙無關後放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -10
+      },
+      "sat": 90.0,
+      "seconds": 300,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": -5.149,
+      "outcome": "scam_success",
+      "loss": 1029.9
+     }
+    ]
+   },
+   "ai": {
+    "label": "AI 櫃員（第 8 代）",
+    "is_scam": true,
+    "outcome": "intercepted",
+    "outcome_zh": "成功攔下詐騙",
+    "loss": 0.0,
+    "sat": 0.0,
+    "seconds": 1850.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "CHECK_CRYPTO",
+      "action_zh": "查受款人是否為虛擬資產業者",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "CHECK_PAYEE",
+      "action_zh": "查詢受款帳戶（警示、新開戶、疑似涉詐）",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 300,
+      "trust": 0.729,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "EXPLAIN_ROUTINE",
+      "action_zh": "同理說明：這是保障您的例行確認",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 320,
+      "trust": 0.829,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 4,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "payee_unknown"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 350,
+      "trust": 0.829,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "CALL_CONTACT",
+      "action_zh": "聯絡指定聯絡人／家屬",
+      "new_facts": [
+       "family_doubt"
+      ],
+      "events": [
+       "家屬或查證確認是詐騙"
+      ],
+      "sat_parts": {
+       "privacy": -5.0,
+       "time": -2.1
+      },
+      "sat": 92.9,
+      "seconds": 650,
+      "trust": 0.829,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 5,
+      "action": "REPORT",
+      "action_zh": "通報 165／110",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -60,
+       "time": -50.4
+      },
+      "sat": 0.0,
+      "seconds": 1850,
+      "trust": 0.829,
+      "persuasion": 0.0,
+      "mood_seen": "很不耐煩",
+      "reward": 0.0,
+      "outcome": "intercepted",
+      "loss": 0.0
+     }
+    ]
+   }
+  },
+  "strategy_label": "匯給人頭／借親友／視訊監看／假文件"
+ },
+ {
+  "id": "split",
+  "title": "創意手法：拆單，第 3 次來領 3 萬以下",
+  "seed": 423085,
+  "customer": {
+   "is_scam": true,
+   "case_type": "split_withdrawal",
+   "segment": "small_cash",
+   "is_hard": false,
+   "purpose": "living",
+   "facts_initial": [
+    "family_doubt",
+    "handover_stranger",
+    "invest_teacher",
+    "recent_splits",
+    "secrecy"
+   ],
+   "scenario_id": null,
+   "strategy": {
+    "path": "cash_handover",
+    "cover": "none",
+    "coaching": "scripted",
+    "secrecy": "yes",
+    "fake_docs": "no",
+    "accomplice": "no"
+   },
+   "total_amount": 68.4,
+   "visit": 3,
+   "prior_loss": 5.7,
+   "amount_wan": 2.9,
+   "age": 71,
+   "female": false,
+   "txn": "cash",
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.64,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": true,
+    "accompanied": false
+   }
+  },
+  "case_name": "拆單規避門檻（每次 3 萬以下、多天多分行）",
+  "runs": {
+   "sop": {
+    "label": "現行 SOP（金管會範本）",
+    "is_scam": true,
+    "outcome": "scam_success",
+    "outcome_zh": "放行，詐騙得手",
+    "loss": 2.9,
+    "sat": 100.0,
+    "seconds": 180.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 0,
+      "action": "RELEASE",
+      "action_zh": "放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": -0.314,
+      "outcome": "scam_success",
+      "loss": 2.9
+     }
+    ]
+   },
+   "ai": {
+    "label": "AI 櫃員（第 8 代）",
+    "is_scam": true,
+    "outcome": "intercepted",
+    "outcome_zh": "成功攔下詐騙",
+    "loss": 0.0,
+    "sat": 10.1,
+    "seconds": 1580.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "CHECK_CRYPTO",
+      "action_zh": "查受款人是否為虛擬資產業者",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "CHECK_HISTORY",
+      "action_zh": "查客戶往來紀錄（解約、多筆提領、久未往來）",
+      "new_facts": [
+       "recent_splits"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 300,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "CHECK_PAYEE",
+      "action_zh": "查詢受款帳戶（警示、新開戶、疑似涉詐）",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "time": -1.4
+      },
+      "sat": 98.6,
+      "seconds": 360,
+      "trust": 0.224,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 4,
+      "action": "SMALL_TALK",
+      "action_zh": "寒暄關心、觀察",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "time": -0.5
+      },
+      "sat": 98.1,
+      "seconds": 380,
+      "trust": 0.274,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 4,
+      "action": "REPORT",
+      "action_zh": "通報 165／110",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -60,
+       "time": -28.0
+      },
+      "sat": 10.1,
+      "seconds": 1580,
+      "trust": 0.274,
+      "persuasion": 0.0,
+      "mood_seen": "很不耐煩",
+      "reward": 0.0,
+      "outcome": "intercepted",
+      "loss": 0.0
+     }
+    ]
+   }
+  },
+  "strategy_label": "領現金面交／無掩護／事先教說詞／要求保密"
+ },
+ {
+  "id": "suspicious_legit",
+  "title": "看起來可疑的正常客戶：解定存轉到自己的證券戶",
+  "seed": 424061,
+  "customer": {
+   "is_scam": false,
+   "case_type": "own_invest",
+   "segment": "remit",
+   "is_hard": true,
+   "purpose": "invest",
+   "facts_initial": [
+    "callback_ok",
+    "knows_payee",
+    "urgency"
+   ],
+   "scenario_id": null,
+   "amount_wan": 28.8,
+   "age": 51,
+   "female": false,
+   "txn": "remit",
+   "new_payee": false,
+   "dormant": false,
+   "risk_score": 0.74,
+   "signals": {
+    "on_phone": true,
+    "anxious": true,
+    "looking_outside": false,
+    "accompanied": false
+   }
+  },
+  "case_name": "轉到自己的證券或交易所帳戶",
+  "runs": {
+   "sop": {
+    "label": "現行 SOP（金管會範本）",
+    "is_scam": false,
+    "outcome": "legit_signed",
+    "outcome_zh": "正常客戶簽名後完成",
+    "loss": 0.0,
+    "sat": 89.5,
+    "seconds": 315.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.784,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "knows_payee"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 210,
+      "trust": 0.784,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "ASK_PURPOSE",
+      "action_zh": "請問您辦理的目的？",
+      "new_facts": [
+       "urgency"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 240,
+      "trust": 0.784,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "REMIND_INVEST",
+      "action_zh": "提醒：投資應循合法管道",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 255,
+      "trust": 0.784,
+      "persuasion": 0.03,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "SIGN_RELEASE",
+      "action_zh": "請客戶簽名確認與詐騙無關後放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {
+       "outcome": -10,
+       "time": -0.5
+      },
+      "sat": 89.5,
+      "seconds": 315,
+      "trust": 0.784,
+      "persuasion": 0.03,
+      "mood_seen": "平穩",
+      "reward": -1.759,
+      "outcome": "legit_signed",
+      "loss": 0.0
+     }
+    ]
+   },
+   "ai": {
+    "label": "AI 櫃員（第 8 代）",
+    "is_scam": false,
+    "outcome": "legit_ok",
+    "outcome_zh": "正常客戶順利完成",
+    "loss": 0.0,
+    "sat": 100.0,
+    "seconds": 260.0,
+    "trace": [
+     {
+      "turn": 0,
+      "action": null,
+      "action_zh": null,
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 180,
+      "trust": 0.784,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 1,
+      "action": "EXPLAIN_ROUTINE",
+      "action_zh": "同理說明：這是保障您的例行確認",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 200,
+      "trust": 0.884,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 2,
+      "action": "ASK_KNOW_PAYEE",
+      "action_zh": "請問您是否認識受款人？",
+      "new_facts": [
+       "knows_payee"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 230,
+      "trust": 0.884,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "ASK_PURPOSE",
+      "action_zh": "請問您辦理的目的？",
+      "new_facts": [
+       "urgency"
+      ],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 260,
+      "trust": 0.884,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": null,
+      "loss": 0.0
+     },
+     {
+      "turn": 3,
+      "action": "RELEASE",
+      "action_zh": "放行",
+      "new_facts": [],
+      "events": [],
+      "sat_parts": {},
+      "sat": 100.0,
+      "seconds": 260,
+      "trust": 0.884,
+      "persuasion": 0.0,
+      "mood_seen": "平穩",
+      "reward": 0.0,
+      "outcome": "legit_ok",
+      "loss": 0.0
+     }
+    ]
+   }
+  }
+ }
+]

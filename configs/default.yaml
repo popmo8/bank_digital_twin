@@ -1,0 +1,243 @@
+# 臨櫃防詐對抗模擬：所有可調參數
+# 華南 2025 的基準數字在 configs/huanan_2025.yaml；手法與正常交易的細節在 data/cases/*.yaml。
+
+seed: 42
+
+population:
+  train_scam_share: 0.25      # 訓練時被害人占 25%（真實約 1:1000 學不起來），reward 再用類別權重還原真實比例
+  hard_legit_ratio: 0.30      # 正常客戶中「看起來可疑」的困難樣本比例
+  sop_min_amount_wan: 3       # 範本適用門檻：3 萬元（含）以上
+  elder_age: 65               # 年長者提領現金：65 歲以上
+  big_amount_wan: 50          # 大額（處理時間預期較長、年長者提領現金時視為異常）
+
+env:
+  max_turns: 12               # 回合上限；到上限客戶堅持辦理，視為放行
+  max_asks: 2                 # 同一題最多問兩次
+  sop_compliance: true        # 適用範本的匯款：放行前必須問過範本第 1、2 題
+  report_requires_strong_fact: true   # 範本：「經研判顯屬遭詐騙者」才通報 → 至少問出或查到一項強烈詐騙證據
+  limits:                     # 其他動作的次數上限
+    REMIND_INVEST: 1
+    CHECK_PAYEE: 1
+    CHECK_HISTORY: 1
+    CHECK_CRYPTO: 1
+    SMALL_TALK: 2
+    EXPLAIN_ROUTINE: 1
+    SHOW_CASES: 1
+    CALL_CONTACT: 1
+    CALL_SUPERVISOR: 1
+    CALLBACK_VERIFY: 1
+    SAFE_WORD: 1
+  # 先做範本提問或寒暄，才能深入盤問、外部求證或處置（放行、簽名放行除外）
+  warmup_actions: [ASK_KNOW_PAYEE, ASK_PURPOSE, ASK_COMPANION, SMALL_TALK]
+  gated_kinds: [deep, verify]
+  gated_actions: [SHOW_CASES, PARTIAL_RELEASE, COOLING_OFF, REPORT]
+  mood_levels: [70, 40]       # 櫃員看到的情緒：滿意度 ≥ 70 平穩、40–70 有點不耐、< 40 很不耐煩
+  mood_noise: 6               # 觀察雜訊（滿意度點數）
+
+# 監視器／麥克風在分行端偵測到的環境訊號（真實狀態的機率；再加上偵測誤差）
+signals:
+  detection_error: 0.06
+  on_phone:                   # 持續通話或頻看手機
+    coaching: {none: 0.10, scripted: 0.30, live_phone: 0.75, video: 0.85}
+    legit: 0.08
+    legit_hard: 0.20
+  anxious:                    # 神情焦慮、語氣緊張
+    victim: 0.40
+    victim_urgent: 0.60
+    insider: 0.70
+    legit: 0.10
+    legit_hard: 0.30
+  looking_outside:            # 一直向外張望（面交車手在外面等）
+    victim_cash: 0.45
+    victim: 0.05
+    legit: 0.03
+
+# 客戶滿意度（每位客戶從 100 分開始）
+satisfaction:
+  base_seconds: 180           # 一般臨櫃作業本身就要 3 分鐘
+  expected_seconds: {normal: 300, big: 600}   # 客戶預期的總時間：一般 5 分鐘、大額 10 分鐘
+  per_minute_over: 2.0        # 超過預期，每多 1 分鐘扣 2 分
+  free_questions: 2           # 範本兩題內不扣
+  question_penalty: [3, 4, 5, 6, 7, 8]        # 第 3、4、5…題的扣分
+  repeat: 8                   # 重複問同一題
+  known_answer: 5             # 問已經知道答案的事
+  irrelevant: 6               # 和交易類型、已說明的用途不相干
+  irrelevant_remind: 2        # 客戶說的用途和投資無關，還提醒「投資應循合法管道」
+  accusatory: 10              # 暗示被騙（問是否有人要你保密、出示詐騙案例）
+  accusatory_mild: 6          # 較輕的暗示（是否接到檢警電話、通關密語）
+  explained_factor: 0.5       # 先做過「同理說明」，暗示被騙的扣分減半
+  privacy: {ASK_FUNDS: 5, ASK_SHOW_PHONE: 8, CALL_CONTACT: 5}
+  outcome: {SIGN_RELEASE: 10, PARTIAL_RELEASE: 15, COOLING_OFF: 25, REPORT: 60}
+  explain_bonus: 0            # 同理說明本身不加分，只讓之後被懷疑的扣分減半
+  leave_below: 20             # 滿意度低於 20：客戶直接離開
+  complaint_below: 40         # 低於 40 視為「很不滿」（次要指標）
+  complaint:                  # 客訴機率（推論）：1 −（1 − 處置的基準機率）×（1 − ((100 − 滿意度) / 100) ^ sat_power）
+    outcome:
+      legit_ok: 0.0
+      legit_timeout: 0.02
+      legit_signed: 0.03      # 被要求簽「與詐騙無關」切結書：被當成可能被騙的人
+      legit_partial: 0.10
+      legit_cooled: 0.20
+      legit_reported: 0.35
+      legit_left: 0.30
+    sat_power: 2.0            # 滿意度 90 → 1%、70 → 9%、40 → 36%
+    sensitivity_signed: [0.01, 0.05]
+  traits:                     # 客戶個別差異
+    business_time: 1.5        # 生意人對時間敏感
+    elder_time: 0.7           # 長輩對時間寬容
+    elder_accusatory: 1.3     # 但對被懷疑敏感
+    privacy_sensitive_p: 0.30
+    privacy_sensitive_mult: 2.0
+    victim_live_time: 1.5     # 被害人被電話催促：對時間更沒耐心
+    victim_video_time: 1.8
+
+# 每個動作的耗時（秒）
+durations:
+  ASK_KNOW_PAYEE: 30
+  ASK_PURPOSE: 30
+  ASK_COMPANION: 30
+  REMIND_INVEST: 15
+  CHECK_PAYEE: 60
+  CHECK_HISTORY: 60
+  CHECK_CRYPTO: 60
+  ASK_SOURCE_INTRO: 45
+  ASK_INVEST_GROUP: 45
+  ASK_OFFICIAL_CALL: 45
+  ASK_SECRECY: 45
+  ASK_CASH_USE: 45
+  ASK_FUNDS: 45
+  REQUEST_PROOF: 120
+  ASK_SHOW_PHONE: 120
+  SMALL_TALK: 20
+  EXPLAIN_ROUTINE: 20
+  SHOW_CASES: 90
+  CALL_CONTACT: 300
+  CALL_SUPERVISOR: 240
+  CALLBACK_VERIFY: 300
+  SAFE_WORD: 30
+  RELEASE: 0
+  SIGN_RELEASE: 60
+  PARTIAL_RELEASE: 60
+  COOLING_OFF: 30
+  REPORT: 1200
+
+dynamics:
+  reveal_scale: 1.76          # 問話問出破綻的整體倍率；run_demo 會以華南 2025 實際攔阻結果重新校準
+  repeat_reveal_decay: 0.5    # 同一題再問一次，問出東西的機率減半
+  trust_factor_victim: [0.5, 1.4]   # 被害人對櫃員的信任 0→1，問話倍率從 0.5 到 1.4
+  trust_factor_legit: [0.85, 1.15]
+  coaching_mult: {none: 1.0, scripted: 0.6, live_phone: 0.5, video: 0.45}   # 被指導時，問話問出破綻的倍率
+  insider_mult: 0.3           # 「冒充本行行員」的被害人不信任櫃員：問話倍率再乘 0.3（主管出面後解除）
+  cover_purpose_mult: 0.5     # 有掩護說詞時，問用途問出破綻的倍率
+  supervisor: {persuasion: 0.15, trust: 0.15, insider_trust: 0.45, reveal_boost: 1.2}
+  agree:                      # 需要客戶同意的動作
+    ASK_SHOW_PHONE: {base: 0.45, trust: 0.35, coach_penalty: {live_phone: 0.2, video: 0.35}, legit: 0.6}
+    CALL_CONTACT: {base: 0.55, trust: 0.35, secrecy_penalty: 0.35, legit: 0.75, connect: 0.65}
+    CALLBACK_VERIFY: {base: 0.6, trust: 0.3, coach_penalty: {live_phone: 0.15, video: 0.25}, legit: 0.9}
+  secrecy_refuse_reveal: 0.6  # 被要求保密的被害人拒絕聯絡家屬時，露出「被要求保密」
+  safe_word: {persuasion: 0.3}
+  explain: {trust: 0.10}
+  small_talk: {trust: 0.05}
+  remind: {persuasion: 0.03}
+  show_cases: {persuasion: 0.25, per_evidence: 0.08, insider_backfire: 0.2}
+  stop:                       # 簽名／分段放行／冷卻期時，被害人打消念頭的機率
+    base: 0.08
+    per_evidence: 0.10
+    max_evidence: 4
+    trust: 0.25
+    persuasion: 0.45
+    coaching: {none: 0.0, scripted: 0.05, live_phone: 0.10, video: 0.12}
+    accomplice: 0.15
+    alarm: 0.95               # 家屬起疑或回撥查證確認是詐騙
+    floor: 0.02
+    cap: 0.95
+    sign_factor: 0.35         # 簽名切結就放行：打消念頭的機率較低
+  partial_cap_wan: 5          # 分段放行：先放行的金額上限
+  report_intercept: 0.95      # 通報後員警到場，成功攔下的機率
+
+reward:
+  loss_unit_wan: 200          # 被害人：每被騙 200 萬元記 −1
+  mu0: 0.003                  # 正常客戶：每一步 −μ × K × 滿意度下降 / 100，K 為類別權重（約 1,300）
+  dual_lr: 1.0                # 每一代依「AI 滿意度 − SOP 滿意度」調整 μ（log 空間）
+  sat_margin: 0.2             # 目標：AI 滿意度 ≥ SOP 滿意度 + 0.2
+  mu_bounds: [0.0003, 0.3]
+  false_report_cost_wan: 3    # 推論：通報一位正常客戶，員警出勤與分行作業的社會成本，折合 3 萬元
+  complaint_cost_wan: 5       # 一件客訴的起始成本（萬元，reward 用期望客訴數）；每代依目標自動調整
+  complaint_target_ratio: 0.4 # 目標：AI 的客訴人數 ≤ SOP 的 40%
+  complaint_cost_bounds: [2, 200]
+
+baselines:
+  sop:                        # 金管會／銀行公會《臨櫃作業關懷客戶提問參考範本》
+    elder_flag_amount_wan: 50 # 年長者提領現金「經行員判斷有異常」：有環境訊號，或金額 ≥ 50 萬
+    strong_facts: [invest_teacher, guaranteed_profit, official_call, supervision_account, handover_stranger,
+                   bank_insider_story, fee_first, account_setting, family_doubt, callback_fail]
+
+scammer:
+  lr: 6.0
+  victims_per_type: 600       # 每一代、每種手法的被害人數
+  costs: {live_phone: 0.02, video: 0.04, fake_docs: 0.05, accomplice: 0.05}
+  novel:                      # 10 代訓練中依序注入的創意手法
+    - {id: fake_bank_insider, gen: 3}
+    - {id: split_withdrawal, gen: 5}
+    - {id: deepfake_video, gen: 7}
+  surge_share: 0.20           # 新手法注入當代在詐騙中占的比例（爆量）
+  steady_share: 0.07          # 注入之後各代的比例
+
+train:
+  generations: 10
+  steps_per_gen: 80000
+  n_envs: 8
+  torch_threads: 1
+  ppo:
+    n_steps: 256
+    batch_size: 512
+    n_epochs: 5
+    learning_rate: 0.0003
+    gamma: 0.97
+    gae_lambda: 0.95
+    ent_coef: 0.02
+    net_arch: [128, 128]
+
+sweep:                        # 被騙金額 vs 滿意度的取捨曲線（從最終 AI 櫃員出發、固定 μ 再訓練，不對抗）
+  mus: [0.001, 0.003, 0.01, 0.03]
+  steps: 80000
+
+eval:
+  seed: 2026
+  legit_sample: 30000         # 正常客戶分層抽樣的總數；每位代表「客群一年筆數 ÷ 該客群抽樣數」位真實客戶
+  gen_legit_sample: 12000     # 逐代評估時用的正常客戶抽樣
+
+demo:
+  candidate_seeds: 300
+
+llm:
+  api_key_env: [LLM_API_KEY, OPENAI_API_KEY]
+  base_url_env: LLM_BASE_URL
+  model_env: LLM_MODEL
+  default_base_url: https://api.openai.com/v1
+  default_model: gpt-4o-mini
+  timeout: 60
+
+data_layer:
+  n_sessions: 6000
+  scam_share: 0.10            # 紀錄中被害人的比例（刻意提高；真實約千分之一，樣本會太少）
+  n_branches: 12
+  start_date: "2026-05-01"
+  months: 6
+  seed: 7
+  label_horizon_days: 90
+  delayed_labels:
+    report_165_p: 0.70
+    report_delay_mean: 12
+    alert_account_p: 0.55
+    alert_delay_mean: 20
+  behavior:
+    deviate_p: 0.15           # 紀錄中的櫃員偶爾自由發揮，不照範本
+  real_world:                 # 「真實世界」：校準要從紀錄裡把偵測誤差找回來
+    detection_error: 0.10
+    scam_weights: {invest_group: 0.26, romance_invest: 0.10, crypto_invest: 0.32, fake_official: 0.05,
+                   fake_relative: 0.08, fake_job_loan: 0.10, fake_shopping: 0.09}
+  calibration_grid:
+    detection_error: [0.02, 0.04, 0.06, 0.08, 0.10, 0.12, 0.15]
+  sim_sessions_per_grid_point: 3000
+  confirmed_cases_max: 40

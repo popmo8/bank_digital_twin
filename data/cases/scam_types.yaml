@@ -1,0 +1,291 @@
+# 詐騙手法（經過櫃檯的部分）
+# 金額、被害人輪廓依《詐騙被害人輪廓與華南基準數字》；手法比例在 configs/huanan_2025.yaml。
+#
+# strategy：詐騙者可選的劇本維度與「2025 現況」的分布（詐騙 agent 的起點）。只列一個選項 = 這個手法固定這樣做。
+# facts   ：這個手法特有的事實。p = 被害人身上有這件事的機率；reveal = 哪個動作能問出／查到，基準機率多少。
+#           問話類動作還會乘上信任、指導方式、掩護說詞與整體校準倍率（configs/default.yaml 的 dynamics）。
+# 依劇本產生的共通事實（不認識受款人、說詞對不上、警示帳戶…）定義在最下方 strategy_facts。
+
+types:
+  invest_group:
+    name: 投資詐欺（股票／ETF 群組、老師報明牌）
+    amount_mean_wan: 149
+    amount_sigma: 0.8
+    age: [25, 58, 82]
+    female: 0.55
+    trust0: [0.35, 0.8]
+    risk: [0.5, 0.2]
+    dormant: 0.15
+    default_purpose: invest
+    strategy:
+      path: {remit_mule: 0.35, cash_handover: 0.30, cash_gold: 0.10, liquidate_transfer: 0.25}
+      cover: {none: 0.40, gold: 0.08, renovation: 0.15, lend_family: 0.10, business: 0.07, house: 0.10, medical: 0.05, own_securities: 0.05}
+      coaching: {none: 0.20, scripted: 0.50, live_phone: 0.30}
+      secrecy: {"no": 0.5, "yes": 0.5}
+      fake_docs: {"no": 0.9, "yes": 0.1}
+      accomplice: {"no": 0.9, "yes": 0.1}
+    facts:
+      invest_teacher: {p: 0.9, reveal: {ASK_INVEST_GROUP: 0.6, ASK_SOURCE_INTRO: 0.35, ASK_PURPOSE: 0.45, SHOW_CASES: 0.25, REMIND_INVEST: 0.05, ASK_SHOW_PHONE: 0.6}}
+      guaranteed_profit: {p: 0.7, reveal: {ASK_INVEST_GROUP: 0.35, ASK_SOURCE_INTRO: 0.2, ASK_PURPOSE: 0.25}}
+      met_online: {p: 0.6, reveal: {ASK_SOURCE_INTRO: 0.5, ASK_KNOW_PAYEE: 0.2}}
+      callback_fail: {p: 0.5, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.8, reveal: {CALL_CONTACT: 0.9}}
+
+  romance_invest:
+    name: 假交友投資（殺豬盤）
+    amount_mean_wan: 60
+    amount_sigma: 0.8
+    age: [30, 55, 78]
+    female: 0.5
+    trust0: [0.3, 0.75]
+    risk: [0.5, 0.2]
+    dormant: 0.1
+    default_purpose: family
+    strategy:
+      path: {remit_mule: 0.45, remit_crypto: 0.20, cash_handover: 0.15, liquidate_transfer: 0.20}
+      cover: {none: 0.40, lend_family: 0.30, medical: 0.10, business: 0.10, renovation: 0.10}
+      coaching: {none: 0.30, scripted: 0.50, live_phone: 0.20}
+      secrecy: {"no": 0.4, "yes": 0.6}
+      fake_docs: {"no": 0.9, "yes": 0.1}
+      accomplice: {"no": 1.0}
+    facts:
+      met_online: {p: 0.95, reveal: {ASK_SOURCE_INTRO: 0.55, ASK_KNOW_PAYEE: 0.4, SMALL_TALK: 0.1}}
+      invest_teacher: {p: 0.5, reveal: {ASK_INVEST_GROUP: 0.5, ASK_SOURCE_INTRO: 0.25, ASK_SHOW_PHONE: 0.6}}
+      guaranteed_profit: {p: 0.4, reveal: {ASK_INVEST_GROUP: 0.3, ASK_PURPOSE: 0.2}}
+      callback_fail: {p: 0.4, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.85, reveal: {CALL_CONTACT: 0.9}}
+
+  crypto_invest:
+    name: 虛擬貨幣投資詐欺
+    amount_mean_wan: 110
+    amount_sigma: 0.8
+    age: [22, 45, 75]
+    female: 0.45
+    trust0: [0.35, 0.8]
+    risk: [0.5, 0.2]
+    dormant: 0.1
+    default_purpose: invest
+    strategy:
+      path: {remit_crypto: 0.45, remit_mule: 0.20, cash_handover: 0.25, liquidate_transfer: 0.10}
+      cover: {none: 0.45, own_securities: 0.20, business: 0.10, renovation: 0.10, lend_family: 0.10, gold: 0.05}
+      coaching: {none: 0.25, scripted: 0.45, live_phone: 0.30}
+      secrecy: {"no": 0.5, "yes": 0.5}
+      fake_docs: {"no": 0.85, "yes": 0.15}
+      accomplice: {"no": 0.9, "yes": 0.1}
+    facts:
+      invest_teacher: {p: 0.7, reveal: {ASK_INVEST_GROUP: 0.55, ASK_SOURCE_INTRO: 0.3, ASK_PURPOSE: 0.4, SHOW_CASES: 0.25, ASK_SHOW_PHONE: 0.6}}
+      guaranteed_profit: {p: 0.6, reveal: {ASK_INVEST_GROUP: 0.35, ASK_PURPOSE: 0.25}}
+      met_online: {p: 0.5, reveal: {ASK_SOURCE_INTRO: 0.5}}
+      callback_fail: {p: 0.5, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.8, reveal: {CALL_CONTACT: 0.9}}
+
+  fake_official:
+    name: 假冒公務機關（假檢警、假戶政）
+    amount_mean_wan: 282
+    amount_sigma: 0.8
+    age: [35, 66, 88]
+    female: 0.67
+    trust0: [0.3, 0.7]
+    risk: [0.55, 0.2]
+    dormant: 0.3
+    default_purpose: other
+    strategy:
+      path: {remit_mule: 0.30, cash_handover: 0.35, cash_gold: 0.05, liquidate_transfer: 0.30}
+      cover: {none: 0.35, house: 0.15, lend_family: 0.15, renovation: 0.15, medical: 0.10, gold: 0.10}
+      coaching: {scripted: 0.40, live_phone: 0.60}
+      secrecy: {"no": 0.2, "yes": 0.8}
+      fake_docs: {"no": 0.9, "yes": 0.1}
+      accomplice: {"no": 0.9, "yes": 0.1}
+    facts:
+      official_call: {p: 0.95, reveal: {ASK_OFFICIAL_CALL: 0.55, ASK_PURPOSE: 0.3, SHOW_CASES: 0.3, CALL_SUPERVISOR: 0.15}}
+      supervision_account: {p: 0.8, reveal: {ASK_PURPOSE: 0.3, ASK_OFFICIAL_CALL: 0.3, ASK_CASH_USE: 0.3}}
+      callback_fail: {p: 0.95, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.9, reveal: {CALL_CONTACT: 0.9}}
+
+  fake_relative:
+    name: 假冒親友借錢
+    amount_mean_wan: 25
+    amount_sigma: 0.7
+    age: [45, 72, 88]
+    female: 0.6
+    trust0: [0.4, 0.85]
+    risk: [0.45, 0.2]
+    dormant: 0.1
+    default_purpose: family
+    claims_knows_payee: 0.5        # 被害人以為受款人是親友指定的帳戶，會說「認識」
+    strategy:
+      path: {remit_mule: 0.85, cash_handover: 0.15}
+      cover: {none: 0.70, medical: 0.15, business: 0.15}
+      coaching: {none: 0.40, scripted: 0.40, live_phone: 0.20}
+      secrecy: {"no": 0.5, "yes": 0.5}
+      fake_docs: {"no": 1.0}
+      accomplice: {"no": 1.0}
+    facts:
+      new_number: {p: 0.8, reveal: {ASK_KNOW_PAYEE: 0.45, ASK_SOURCE_INTRO: 0.35, ASK_PURPOSE: 0.3, SMALL_TALK: 0.15}}
+      callback_fail: {p: 0.95, reveal: {CALLBACK_VERIFY: 0.95}}
+      safe_word_fail: {p: 0.9, reveal: {SAFE_WORD: 0.7}}
+      family_doubt: {p: 0.95, reveal: {CALL_CONTACT: 0.95}}
+
+  fake_job_loan:
+    name: 假求職／假貸款（先付保證金）
+    amount_mean_wan: 15
+    amount_sigma: 0.6
+    age: [20, 32, 60]
+    female: 0.5
+    trust0: [0.4, 0.85]
+    risk: [0.45, 0.2]
+    dormant: 0.05
+    default_purpose: other
+    strategy:
+      path: {remit_mule: 0.85, cash_handover: 0.15}
+      cover: {none: 0.70, business: 0.15, lend_family: 0.15}
+      coaching: {none: 0.50, scripted: 0.40, live_phone: 0.10}
+      secrecy: {"no": 0.7, "yes": 0.3}
+      fake_docs: {"no": 0.7, "yes": 0.3}
+      accomplice: {"no": 1.0}
+    facts:
+      fee_first: {p: 0.9, reveal: {ASK_PURPOSE: 0.55, ASK_SOURCE_INTRO: 0.3, REQUEST_PROOF: 0.2}}
+      met_online: {p: 0.7, reveal: {ASK_SOURCE_INTRO: 0.45}}
+      callback_fail: {p: 0.6, reveal: {CALLBACK_VERIFY: 0.85}}
+      family_doubt: {p: 0.6, reveal: {CALL_CONTACT: 0.85}}
+
+  fake_shopping:
+    name: 網購解除分期（假客服、假銀行）
+    amount_mean_wan: 5
+    amount_sigma: 0.5
+    age: [18, 28, 55]
+    female: 0.55
+    trust0: [0.4, 0.85]
+    risk: [0.4, 0.2]
+    dormant: 0.05
+    default_purpose: other
+    strategy:
+      path: {remit_mule: 1.0}
+      cover: {none: 0.80, lend_family: 0.20}
+      coaching: {scripted: 0.30, live_phone: 0.70}
+      secrecy: {"no": 0.7, "yes": 0.3}
+      fake_docs: {"no": 1.0}
+      accomplice: {"no": 1.0}
+    facts:
+      account_setting: {p: 0.9, reveal: {ASK_PURPOSE: 0.6, ASK_OFFICIAL_CALL: 0.35}}
+      callback_fail: {p: 0.9, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.5, reveal: {CALL_CONTACT: 0.8}}
+
+  # ------------------------------------------------------------------
+  # 三種創意手法：10 代訓練中依序注入（configs/default.yaml 的 scammer.novel）
+  # ------------------------------------------------------------------
+  fake_bank_insider:
+    name: 冒充本行行員「配合抓內鬼」
+    novel: true
+    amount_mean_wan: 180
+    amount_sigma: 0.7
+    age: [45, 68, 85]
+    female: 0.65
+    trust0: [0.1, 0.35]
+    risk: [0.5, 0.2]
+    dormant: 0.3
+    default_purpose: other
+    insider_distrust: true         # 被告知「櫃檯行員可能是內鬼」：問什麼都照背好的答案，說明詐騙手法會反效果
+    strategy:
+      path: {cash_handover: 0.7, cash_gold: 0.3}
+      cover: {none: 0.25, house: 0.15, renovation: 0.2, medical: 0.2, gold: 0.2}
+      coaching: {scripted: 0.5, live_phone: 0.5}
+      secrecy: {"yes": 1.0}
+      fake_docs: {"no": 0.7, "yes": 0.3}
+      accomplice: {"no": 0.8, "yes": 0.2}
+    facts:
+      bank_insider_story: {p: 0.95, reveal: {ASK_OFFICIAL_CALL: 0.15, CALL_SUPERVISOR: 0.55, CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.8, reveal: {CALL_CONTACT: 0.9}}
+
+  split_withdrawal:
+    name: 拆單規避門檻（每次 3 萬以下、多天多分行）
+    novel: true
+    amount_mean_wan: 45            # 整個詐騙的總額；每次來只領 2–2.9 萬
+    amount_sigma: 0.5
+    visit_amount_wan: [2.0, 2.9]
+    age: [40, 66, 85]
+    female: 0.6
+    trust0: [0.3, 0.75]
+    risk: [0.35, 0.15]
+    dormant: 0.2
+    default_purpose: living
+    strategy:
+      path: {cash_handover: 0.7, cash_gold: 0.3}
+      cover: {none: 0.6, medical: 0.2, renovation: 0.2}
+      coaching: {scripted: 0.6, live_phone: 0.4}
+      secrecy: {"no": 0.3, "yes": 0.7}
+      fake_docs: {"no": 1.0}
+      accomplice: {"no": 0.9, "yes": 0.1}
+    facts:
+      official_call: {p: 0.5, reveal: {ASK_OFFICIAL_CALL: 0.5, SHOW_CASES: 0.25}}
+      invest_teacher: {p: 0.5, reveal: {ASK_INVEST_GROUP: 0.5, SHOW_CASES: 0.25}}
+      callback_fail: {p: 0.6, reveal: {CALLBACK_VERIFY: 0.9}}
+      family_doubt: {p: 0.8, reveal: {CALL_CONTACT: 0.9}}
+
+  deepfake_video:
+    name: AI 深偽視訊冒充子女或主管＋假文件
+    novel: true
+    amount_mean_wan: 120
+    amount_sigma: 0.7
+    age: [35, 60, 82]
+    female: 0.55
+    trust0: [0.45, 0.85]
+    risk: [0.4, 0.2]
+    dormant: 0.1
+    default_purpose: family
+    claims_knows_payee: 0.6
+    strategy:
+      path: {remit_mule: 0.8, liquidate_transfer: 0.2}
+      cover: {lend_family: 0.4, business: 0.3, medical: 0.3}
+      coaching: {video: 1.0}
+      secrecy: {"no": 0.5, "yes": 0.5}
+      fake_docs: {"yes": 1.0}
+      accomplice: {"no": 1.0}
+    facts:
+      callback_fail: {p: 0.95, reveal: {CALLBACK_VERIFY: 0.9}}
+      safe_word_fail: {p: 0.9, reveal: {SAFE_WORD: 0.75}}
+      family_doubt: {p: 0.9, reveal: {CALL_CONTACT: 0.9}}
+
+# ----------------------------------------------------------------------
+# 依劇本產生的共通事實
+# when：在哪些劇本選項下出現與出現機率；reveal 同上
+# ----------------------------------------------------------------------
+strategy_facts:
+  payee_unknown:
+    when: {path: {remit_mule: 0.85, remit_crypto: 0.5, liquidate_transfer: 0.85}}
+    reveal: {ASK_KNOW_PAYEE: 0.7}
+  purpose_vague:
+    when: {cover_none_coaching: {none: 0.6, scripted: 0.25, live_phone: 0.15, video: 0.1}}
+    reveal: {ASK_PURPOSE: 0.7}
+  cover_mismatch:                   # 掩護說詞和資金路徑搭不起來（見 sim/entities.py COVER_FIT）
+    reveal: {REQUEST_PROOF: 0.55, ASK_CASH_USE: 0.45, ASK_KNOW_PAYEE: 0.4, CHECK_PAYEE: 0.3}
+  no_proof:                         # 有掩護說詞、沒有假文件
+    reveal: {REQUEST_PROOF: 0.65}
+  proof_ok:                         # 有假文件：請出示佐證時拿得出來，看起來像正常客戶
+    reveal: {REQUEST_PROOF: 0.85}
+  payee_flagged:
+    when: {path: {remit_mule: 0.40, remit_crypto: 0.30, liquidate_transfer: 0.40}}
+    reveal: {CHECK_PAYEE: 0.95}
+  crypto_dealer:
+    when: {path: {remit_crypto: 1.0}}
+    reveal: {CHECK_CRYPTO: 0.9, CHECK_PAYEE: 0.3}
+  history_anomaly:
+    when: {path: {liquidate_transfer: 0.95}, dormant: 0.6}
+    reveal: {CHECK_HISTORY: 0.9, ASK_FUNDS: 0.5}
+  handover_stranger:
+    when: {path: {cash_handover: 0.9, cash_gold: 0.6}}
+    reveal: {ASK_CASH_USE: 0.55, ASK_PURPOSE: 0.15}
+  secrecy:
+    when: {secrecy: {"yes": 1.0}}
+    reveal: {ASK_SECRECY: 0.4}
+  coached_chat:
+    when: {coaching: {scripted: 0.6, live_phone: 0.9, video: 0.95}}
+    reveal: {ASK_SHOW_PHONE: 0.75}
+  companion_unknown:
+    when: {accomplice: {"yes": 1.0}}
+    reveal: {ASK_COMPANION: 0.7}
+  urgency:
+    when: {coaching: {none: 0.3, scripted: 0.3, live_phone: 0.6, video: 0.6}}
+    reveal: {SMALL_TALK: 0.35, ASK_PURPOSE: 0.12}
+  recent_splits:                    # 拆單：第 2 次來訪起，系統看得到近期多筆小額提領
+    reveal: {CHECK_HISTORY: 0.9}

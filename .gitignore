@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# 本機設定與金鑰
+.env
+.streamlit/secrets.toml
+
+# 編輯器與系統
+.DS_Store
+.vscode/
+.idea/
+
+# outputs/ 會一起提交（圖、去識別化紀錄、情境庫、重播、手冊、checkpoint 共約 16 MB），方便評審直接看結果
+outputs_quick/
+outputs/practice/
+
+# 不公開：凍結的 3D 訓練室與截圖、團隊內部簡報素材、取捨曲線的中間模型
+trainer/
+docs/images/
+docs/VIDEO_GUIDE.md
+docs/TRAINING_SUMMARY.md
+docs/FRAUD_MYTHS_TABLE.md
+outputs/checkpoints/sweep_*.zip

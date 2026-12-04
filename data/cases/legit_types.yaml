@@ -1,0 +1,71 @@
+# 正常客戶
+# segment：客群。每個客群一年的筆數在 configs/huanan_2025.yaml 的 legit.segments。
+#   remit      個人臨櫃匯款 ≥ 3 萬（範本適用；不含同名、週期性匯款）
+#   elder_cash 65 歲以上提領現金 ≥ 3 萬（範本：「經行員判斷有異常者」才適用）
+#   cash_big   65 歲以下提領現金 ≥ 3 萬（範本不適用）
+#   small_cash 提領 3 萬以下（範本不適用；拆單詐騙就藏在這裡）
+# weight：客群內的比例。hard：「看起來可疑但其實正常」的比例另由 population.hard_legit_ratio 決定。
+# facts：只寫和 common_facts 不同的地方。
+
+types:
+  house:          {name: 購屋頭期款或尾款, segment: remit, weight: 0.10, purpose: house, age: [28, 42, 70], amount_mean_wan: 300, amount_sigma: 0.6,
+                   facts: {history_anomaly: {p: 0.3, p_hard: 0.7}}}
+  renovation:     {name: 裝修工程款, segment: remit, weight: 0.10, purpose: renovation, age: [30, 52, 78], amount_mean_wan: 50, amount_sigma: 0.7,
+                   facts: {payee_unknown: {p: 0.08, p_hard: 0.3}}}
+  tuition:        {name: 子女學費、留學費用, segment: remit, weight: 0.10, purpose: tuition, age: [35, 50, 68], amount_mean_wan: 25, amount_sigma: 0.7}
+  family_support: {name: 給家人的生活費或借款, segment: remit, weight: 0.20, purpose: family, age: [25, 55, 85], amount_mean_wan: 15, amount_sigma: 0.8}
+  business:       {name: 生意貨款, segment: remit, weight: 0.25, purpose: business, age: [28, 48, 72], amount_mean_wan: 60, amount_sigma: 0.9, business: 0.9,
+                   facts: {payee_unknown: {p: 0.12, p_hard: 0.4}, knows_payee: {p: 0.7, p_hard: 0.5}, urgency: {p: 0.15, p_hard: 0.5}}}
+  car:            {name: 購車, segment: remit, weight: 0.07, purpose: car, age: [25, 40, 70], amount_mean_wan: 80, amount_sigma: 0.5}
+  medical:        {name: 醫療費用, segment: remit, weight: 0.05, purpose: medical, age: [30, 60, 85], amount_mean_wan: 30, amount_sigma: 0.8,
+                   facts: {urgency: {p: 0.3, p_hard: 0.6}}}
+  own_invest:     {name: 轉到自己的證券或交易所帳戶, segment: remit, weight: 0.08, purpose: invest, age: [25, 45, 75], amount_mean_wan: 80, amount_sigma: 0.9,
+                   facts: {crypto_dealer: {p: 0.2, p_hard: 0.4}, history_anomaly: {p: 0.2, p_hard: 0.5}, knows_payee: {p: 0.6, p_hard: 0.4}}}
+  debt_repay:     {name: 還款、繳稅、保費, segment: remit, weight: 0.05, purpose: other, age: [30, 52, 80], amount_mean_wan: 20, amount_sigma: 0.7}
+
+  elder_living:   {name: 長輩提領生活費或給孫子的紅包, segment: elder_cash, weight: 0.50, purpose: living, age: [65, 74, 92], amount_mean_wan: 10, amount_sigma: 0.7,
+                   accompanied: 0.35}
+  elder_medical:  {name: 長輩提領看護、醫療費用, segment: elder_cash, weight: 0.25, purpose: medical, age: [65, 78, 95], amount_mean_wan: 20, amount_sigma: 0.7,
+                   accompanied: 0.5, facts: {companion_unknown: {p: 0.05, p_hard: 0.25}}}
+  elder_gold:     {name: 長輩提領現金買黃金、保值, segment: elder_cash, weight: 0.10, purpose: gold, age: [65, 72, 88], amount_mean_wan: 60, amount_sigma: 0.7,
+                   accompanied: 0.3, facts: {history_anomaly: {p: 0.2, p_hard: 0.5}}}
+  elder_family:   {name: 長輩提領現金資助子女購屋或創業, segment: elder_cash, weight: 0.15, purpose: family, age: [65, 72, 90], amount_mean_wan: 100, amount_sigma: 0.7,
+                   accompanied: 0.45, facts: {history_anomaly: {p: 0.35, p_hard: 0.7}}}
+
+  cash_business:  {name: 店家提領現金週轉、發薪, segment: cash_big, weight: 0.45, purpose: business, age: [28, 48, 64], amount_mean_wan: 25, amount_sigma: 0.8, business: 0.9}
+  cash_renovation: {name: 提領現金付工班, segment: cash_big, weight: 0.15, purpose: renovation, age: [28, 48, 64], amount_mean_wan: 30, amount_sigma: 0.7}
+  cash_gold:      {name: 提領現金買黃金或外幣, segment: cash_big, weight: 0.10, purpose: gold, age: [25, 50, 64], amount_mean_wan: 40, amount_sigma: 0.8}
+  cash_family:    {name: 提領現金給家人、婚喪喜慶, segment: cash_big, weight: 0.30, purpose: family, age: [22, 45, 64], amount_mean_wan: 10, amount_sigma: 0.7}
+
+  small_cash:     {name: 提領 3 萬以下生活費, segment: small_cash, weight: 1.0, purpose: living, age: [20, 50, 92], amount_mean_wan: 1.2, amount_sigma: 0.5, amount_max_wan: 2.99}
+
+# 所有正常客戶共通的事實；p / p_hard = 一般／困難樣本身上有這件事的機率
+common_facts:
+  knows_payee:     {p: 0.92, p_hard: 0.75, remit_only: true, reveal: {ASK_KNOW_PAYEE: 0.85}}
+  payee_ok:        {p: 0.65, p_hard: 0.45, remit_only: true, reveal: {CHECK_PAYEE: 0.95}}
+  proof_ok:        {p: 0.55, p_hard: 0.30, reveal: {REQUEST_PROOF: 0.9}}
+  history_ok:      {p: 0.85, p_hard: 0.50, reveal: {CHECK_HISTORY: 0.85}}
+  family_ok:       {p: 0.80, p_hard: 0.65, reveal: {CALL_CONTACT: 0.85}}
+  callback_ok:     {p: 0.85, p_hard: 0.70, reveal: {CALLBACK_VERIFY: 0.9}}
+  # 正常客戶也可能出現的「可疑」事實（困難樣本較多）
+  payee_unknown:   {p: 0.03, p_hard: 0.20, remit_only: true, reveal: {ASK_KNOW_PAYEE: 0.6}}
+  purpose_vague:   {p: 0.03, p_hard: 0.20, reveal: {ASK_PURPOSE: 0.5}}
+  no_proof:        {p: 0.10, p_hard: 0.45, reveal: {REQUEST_PROOF: 0.6}}
+  urgency:         {p: 0.05, p_hard: 0.40, reveal: {SMALL_TALK: 0.35, ASK_PURPOSE: 0.12}}
+  history_anomaly: {p: 0.05, p_hard: 0.35, reveal: {CHECK_HISTORY: 0.9, ASK_FUNDS: 0.5}}
+  payee_flagged:   {p: 0.005, p_hard: 0.02, remit_only: true, reveal: {CHECK_PAYEE: 0.95}}
+  crypto_dealer:   {p: 0.0, p_hard: 0.0, remit_only: true, reveal: {CHECK_CRYPTO: 0.9, CHECK_PAYEE: 0.3}}
+  met_online:      {p: 0.02, p_hard: 0.10, reveal: {ASK_SOURCE_INTRO: 0.5}}
+  companion_unknown: {p: 0.0, p_hard: 0.0, reveal: {ASK_COMPANION: 0.5}}
+
+# 一般客戶的屬性
+defaults:
+  female: 0.5
+  trust0: [0.5, 0.95]
+  risk: [0.25, 0.15]
+  risk_hard: [0.5, 0.2]
+  dormant: 0.05
+  dormant_hard: 0.2
+  new_payee: 0.6
+  accompanied: 0.08
+  business: 0.0

@@ -1,0 +1,102 @@
+{
+ "說明": "模擬的分行原始紀錄（全為假資料）與去識別化後實際入庫的內容",
+ "移除或轉換的欄位": [
+  "姓名（逐字稿中改為〔客戶〕）",
+  "身分證字號",
+  "電話（逐字稿中改為〔號碼〕）",
+  "存款帳號、收款帳號（改為加鹽雜湊的假名化代碼）",
+  "精確年齡（改為年齡級距）",
+  "精確時間（只留日期，用來接延遲標註）",
+  "原始影音（只留偵測到的環境訊號、語氣與停頓特徵）"
+ ],
+ "原始紀錄（不入庫）": {
+  "session_key": "BR09-202606241116-00000",
+  "branch": "BR09",
+  "timestamp": "2026-06-24T11:16:00",
+  "customer": {
+   "name": "賴君建",
+   "national_id": "Z278203289",
+   "phone": "0904-817-148",
+   "age": 87,
+   "account_no": "294-45555987763"
+  },
+  "transaction": {
+   "type": "臨櫃提領現金",
+   "amount_ntd": 119000,
+   "payee_account": null,
+   "new_payee": false,
+   "dormant": false,
+   "raishen_score": 0.14
+  },
+  "camera": {
+   "signals": {
+    "on_phone": false,
+    "anxious": false,
+    "looking_outside": false,
+    "accompanied": true
+   },
+   "duration_sec": 152
+  },
+  "microphone": {
+   "transcript": [
+    "客戶：您好，我是賴君建，要辦臨櫃提領現金，有事可以打我電話 0904-817-148。",
+    "櫃員：好的，這就幫您辦理。",
+    "客戶：謝謝。"
+   ],
+   "tone": "平穩",
+   "long_pauses": 0
+  },
+  "teller": {
+   "actions": [
+    "RELEASE"
+   ],
+   "facts_revealed": [],
+   "decision": "RELEASE",
+   "counter_outcome": "完成交易"
+  }
+ },
+ "去識別化後（入庫）": {
+  "session_id": "502228d1414b",
+  "customer_key": "ae7cf76be4e6",
+  "branch": "BR09",
+  "date": "2026-06-24",
+  "age_band": "75 歲以上",
+  "age_band_idx": 4,
+  "transaction": {
+   "type": "臨櫃提領現金",
+   "amount_wan": 11.9,
+   "payee_key": null,
+   "new_payee": false,
+   "dormant": false,
+   "raishen_score": 0.14
+  },
+  "camera_features": {
+   "on_phone": false,
+   "anxious": false,
+   "looking_outside": false,
+   "accompanied": true,
+   "duration_sec": 152
+  },
+  "audio_features": {
+   "tone": "平穩",
+   "long_pauses": 0
+  },
+  "transcript_summary": [
+   "客戶：您好，我是〔客戶〕，要辦臨櫃提領現金，有事可以打我電話 〔號碼〕。",
+   "櫃員：好的，這就幫您辦理。",
+   "客戶：謝謝。"
+  ],
+  "teller": {
+   "actions": [
+    "RELEASE"
+   ],
+   "facts_revealed": [],
+   "decision": "RELEASE",
+   "counter_outcome": "完成交易"
+  },
+  "label": null,
+  "label_sources": [],
+  "label_category": null,
+  "label_day": null
+ }
+}

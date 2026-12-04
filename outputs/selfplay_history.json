@@ -1,0 +1,6023 @@
+{
+ "sop": {
+  "A": {
+   "success_rate": 0.7432134996331622,
+   "loss_wan": 98939.53531314501,
+   "satisfaction": 99.48289999999999,
+   "satisfaction_eligible": 98.13844,
+   "intercepted_cases": 350,
+   "blocked_per_year": 0.0,
+   "false_reports_per_year": 0.0,
+   "complaints_per_year": 10985.79713175008,
+   "very_unhappy_per_year": 0.0,
+   "signed_per_year": 275850.0,
+   "avg_seconds": 198.99624999999997,
+   "by_type": {
+    "crypto_invest": {
+     "n": 435,
+     "success_rate": 0.7471264367816092,
+     "loss_wan": 34687.65408799135,
+     "potential_wan": 47880.00000000003
+    },
+    "fake_job_loan": {
+     "n": 133,
+     "success_rate": 0.556390977443609,
+     "loss_wan": 1022.5245968179191,
+     "potential_wan": 1994.999999999999
+    },
+    "fake_official": {
+     "n": 66,
+     "success_rate": 0.7878787878787878,
+     "loss_wan": 14994.135353249012,
+     "potential_wan": 18620.000000000007
+    },
+    "fake_relative": {
+     "n": 106,
+     "success_rate": 0.8867924528301887,
+     "loss_wan": 2376.4256285562246,
+     "potential_wan": 2660.000000000001
+    },
+    "fake_shopping": {
+     "n": 133,
+     "success_rate": 0.6691729323308271,
+     "loss_wan": 406.6615074170979,
+     "potential_wan": 664.9999999999999
+    },
+    "invest_group": {
+     "n": 357,
+     "success_rate": 0.7226890756302521,
+     "loss_wan": 38480.78684051422,
+     "potential_wan": 53200.00000000001
+    },
+    "romance_invest": {
+     "n": 133,
+     "success_rate": 0.9097744360902256,
+     "loss_wan": 6971.347298599233,
+     "potential_wan": 7980.000000000002
+    }
+   },
+   "victim_action_use": {
+    "RELEASE": 0.42112986060161406,
+    "ASK_KNOW_PAYEE": 0.7131327953044754,
+    "ASK_PURPOSE": 0.76008804108584,
+    "SIGN_RELEASE": 0.3462949376375642,
+    "REPORT": 0.23257520176082172,
+    "REMIND_INVEST": 0.2215700660308144,
+    "ASK_COMPANION": 0.008070432868672046
+   },
+   "legit_action_use": {
+    "ASK_KNOW_PAYEE": 0.2499999999999595,
+    "ASK_PURPOSE": 0.2652777777777348,
+    "ASK_COMPANION": 0.006305555555554535,
+    "REMIND_INVEST": 0.0189166666666636,
+    "RELEASE": 0.948916666666675,
+    "SIGN_RELEASE": 0.051083333333325064
+   }
+  },
+  "B": {
+   "success_rate": 0.8229965156794425,
+   "loss_wan": 106843.30999524,
+   "satisfaction": 99.48037361111109,
+   "satisfaction_eligible": 98.129345,
+   "intercepted_cases": 254,
+   "blocked_per_year": 0.0,
+   "false_reports_per_year": 0.0,
+   "complaints_per_year": 11030.891309625109,
+   "very_unhappy_per_year": 0.0,
+   "signed_per_year": 277050.0,
+   "avg_seconds": 199.04999999999995,
+   "by_type": {
+    "crypto_invest": {
+     "n": 305,
+     "success_rate": 0.7770491803278688,
+     "loss_wan": 26316.293996143308,
+     "potential_wan": 33514.87426415528
+    },
+    "deepfake_video": {
+     "n": 111,
+     "success_rate": 0.990990990990991,
+     "loss_wan": 13082.783024847442,
+     "potential_wan": 13299.553279426706
+    },
+    "fake_bank_insider": {
+     "n": 74,
+     "success_rate": 1.0,
+     "loss_wan": 13299.55327942671,
+     "potential_wan": 13299.55327942671
+    },
+    "fake_job_loan": {
+     "n": 93,
+     "success_rate": 0.46236559139784944,
+     "loss_wan": 649.2961292235567,
+     "potential_wan": 1396.4530943398036
+    },
+    "fake_official": {
+     "n": 46,
+     "success_rate": 0.6956521739130435,
+     "loss_wan": 7910.24064168869,
+     "potential_wan": 13033.562213838171
+    },
+    "fake_relative": {
+     "n": 74,
+     "success_rate": 0.9054054054054054,
+     "loss_wan": 1646.7188727764735,
+     "potential_wan": 1861.937459119737
+    },
+    "fake_shopping": {
+     "n": 93,
+     "success_rate": 0.6989247311827957,
+     "loss_wan": 281.93444032358855,
+     "potential_wan": 465.48436477993425
+    },
+    "invest_group": {
+     "n": 250,
+     "success_rate": 0.708,
+     "loss_wan": 25430.77693132525,
+     "potential_wan": 37238.74918239472
+    },
+    "romance_invest": {
+     "n": 93,
+     "success_rate": 0.8602150537634409,
+     "loss_wan": 4921.692194325357,
+     "potential_wan": 5585.812377359213
+    },
+    "split_withdrawal": {
+     "n": 296,
+     "success_rate": 1.0,
+     "loss_wan": 13304.020485159728,
+     "potential_wan": 13304.020485159728
+    }
+   },
+   "victim_action_use": {
+    "RELEASE": 0.5860627177700348,
+    "ASK_PURPOSE": 0.6327526132404181,
+    "REPORT": 0.16933797909407666,
+    "ASK_KNOW_PAYEE": 0.5644599303135889,
+    "REMIND_INVEST": 0.15331010452961671,
+    "SIGN_RELEASE": 0.2445993031358885,
+    "ASK_COMPANION": 0.0132404181184669
+   },
+   "legit_action_use": {
+    "ASK_KNOW_PAYEE": 0.2499999999999595,
+    "ASK_PURPOSE": 0.26569444444440143,
+    "ASK_COMPANION": 0.00694444444444332,
+    "REMIND_INVEST": 0.019499999999996843,
+    "RELEASE": 0.9486944444444527,
+    "SIGN_RELEASE": 0.05130555555554725
+   }
+  }
+ },
+ "target_sat": 99.68289999999999,
+ "generations": [
+  {
+   "gen": 0,
+   "injected": [],
+   "mu": 0.003,
+   "test": {
+    "A": {
+     "success_rate": 0.6889214966984593,
+     "loss_wan": 89752.77809580907,
+     "satisfaction": 69.95510002989433,
+     "satisfaction_eligible": 27.4164375,
+     "intercepted_cases": 424,
+     "blocked_per_year": 645899.8650067498,
+     "false_reports_per_year": 4049.910004499776,
+     "complaints_per_year": 1292571.1224786232,
+     "very_unhappy_per_year": 1278746.850157478,
+     "signed_per_year": 3884027.677366419,
+     "avg_seconds": 434.33854487483956,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.7080459770114943,
+       "loss_wan": 32926.30907789515,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.7142857142857143,
+       "loss_wan": 1437.4841507172011,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.5757575757575758,
+       "loss_wan": 11722.501434495307,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.6981132075471698,
+       "loss_wan": 1622.9582011612035,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.7293233082706767,
+       "loss_wan": 472.48945955550823,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.6722689075630253,
+       "loss_wan": 36786.63494013972,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.6541353383458647,
+       "loss_wan": 4784.400831845027,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "SIGN_RELEASE": 0.21129860601614087,
+      "CHECK_HISTORY": 0.44534115920763023,
+      "ASK_SOURCE_INTRO": 0.019075568598679385,
+      "SMALL_TALK": 0.7454145267791636,
+      "CALLBACK_VERIFY": 0.4159941305942773,
+      "REPORT": 0.2457813646368305,
+      "CHECK_CRYPTO": 0.4446074834922964,
+      "RELEASE": 0.014673514306676448,
+      "REMIND_INVEST": 0.2942039618488628,
+      "ASK_CASH_USE": 0.49816581071166544,
+      "COOLING_OFF": 0.29860601614086574,
+      "ASK_KNOW_PAYEE": 0.12986060161408658,
+      "ASK_OFFICIAL_CALL": 0.413059427732942,
+      "REQUEST_PROOF": 0.25018341892883345,
+      "CALL_SUPERVISOR": 0.11885546588407923,
+      "EXPLAIN_ROUTINE": 0.1401320616287601,
+      "SHOW_CASES": 0.09977989728539985,
+      "ASK_COMPANION": 0.03815113719735877,
+      "ASK_SECRECY": 0.11738811445341159,
+      "CHECK_PAYEE": 0.10858400586940573,
+      "ASK_SHOW_PHONE": 0.013206162876008804,
+      "CALL_CONTACT": 0.09684519442406456,
+      "ASK_INVEST_GROUP": 0.0851063829787234,
+      "ASK_FUNDS": 0.003668378576669112,
+      "SAFE_WORD": 0.0007336757153338225,
+      "PARTIAL_RELEASE": 0.0007336757153338225,
+      "ASK_PURPOSE": 0.00293470286133529
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.08543033056679131,
+      "ASK_PURPOSE": 0.004416666666665951,
+      "ASK_COMPANION": 0.020111040281316012,
+      "REMIND_INVEST": 0.0692499000049886,
+      "CHECK_PAYEE": 0.13653621693913315,
+      "CHECK_HISTORY": 0.18978842932850495,
+      "CHECK_CRYPTO": 0.20061111111107863,
+      "ASK_SOURCE_INTRO": 0.030054930586798943,
+      "ASK_INVEST_GROUP": 0.01899999583353858,
+      "ASK_OFFICIAL_CALL": 0.18062463751809507,
+      "ASK_SECRECY": 0.050027423628810325,
+      "ASK_CASH_USE": 0.2086660625301703,
+      "ASK_FUNDS": 0.0011666666666664777,
+      "REQUEST_PROOF": 0.12093054722261928,
+      "ASK_SHOW_PHONE": 0.026597168058259412,
+      "SMALL_TALK": 0.27270724588765655,
+      "EXPLAIN_ROUTINE": 0.07758327916936233,
+      "SHOW_CASES": 0.05658297918436518,
+      "CALL_CONTACT": 0.06909720138991933,
+      "CALL_SUPERVISOR": 0.09468039723012327,
+      "CALLBACK_VERIFY": 0.1423610444477546,
+      "SAFE_WORD": 0.0007499999999998786,
+      "RELEASE": 0.0012222222222220242,
+      "SIGN_RELEASE": 0.7192643846973685,
+      "PARTIAL_RELEASE": 0.000499999999999919,
+      "COOLING_OFF": 0.11886110277817517,
+      "REPORT": 0.0007499833341665037
+     }
+    },
+    "B": {
+     "success_rate": 0.7344947735191638,
+     "loss_wan": 88114.62770017773,
+     "satisfaction": 70.01883940289095,
+     "satisfaction_eligible": 27.135646666666666,
+     "intercepted_cases": 381,
+     "blocked_per_year": 636824.7525123745,
+     "false_reports_per_year": 7199.797510124496,
+     "complaints_per_year": 1292225.9859586728,
+     "very_unhappy_per_year": 1282646.6926653518,
+     "signed_per_year": 3889877.834858546,
+     "avg_seconds": 433.8529503212339,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.6885245901639344,
+       "loss_wan": 20635.447465644476,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.5765765765765766,
+       "loss_wan": 6800.3431998709675,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.8513513513513513,
+       "loss_wan": 11902.010633667393,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.5913978494623656,
+       "loss_wan": 791.1241283294744,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.6956521739130435,
+       "loss_wan": 10554.590407262613,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.7027027027027027,
+       "loss_wan": 1102.3483865287171,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.7096774193548387,
+       "loss_wan": 328.37089589851695,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.648,
+       "loss_wan": 24089.169065540973,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.7311827956989247,
+       "loss_wan": 3794.3723674039043,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9527027027027027,
+       "loss_wan": 8116.851150030692,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "SIGN_RELEASE": 0.3637630662020906,
+      "REPORT": 0.2397212543554007,
+      "CALLBACK_VERIFY": 0.34773519163763067,
+      "CHECK_CRYPTO": 0.3797909407665505,
+      "SMALL_TALK": 0.7449477351916376,
+      "REMIND_INVEST": 0.28362369337979093,
+      "CHECK_HISTORY": 0.519163763066202,
+      "ASK_OFFICIAL_CALL": 0.35470383275261325,
+      "ASK_CASH_USE": 0.5630662020905923,
+      "CALL_CONTACT": 0.07456445993031359,
+      "ASK_INVEST_GROUP": 0.05644599303135889,
+      "SHOW_CASES": 0.16097560975609757,
+      "EXPLAIN_ROUTINE": 0.12961672473867597,
+      "COOLING_OFF": 0.25923344947735194,
+      "ASK_COMPANION": 0.02229965156794425,
+      "CHECK_PAYEE": 0.2564459930313589,
+      "REQUEST_PROOF": 0.18606271777003483,
+      "CALL_SUPERVISOR": 0.14006968641114984,
+      "ASK_KNOW_PAYEE": 0.12473867595818815,
+      "ASK_SECRECY": 0.1505226480836237,
+      "ASK_FUNDS": 0.0020905923344947735,
+      "ASK_SOURCE_INTRO": 0.12752613240418118,
+      "RELEASE": 0.009059233449477353,
+      "ASK_SHOW_PHONE": 0.027177700348432057,
+      "PARTIAL_RELEASE": 0.0020905923344947735,
+      "SAFE_WORD": 0.0006968641114982578
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.08738864306783262,
+      "ASK_PURPOSE": 0.0038333333333327125,
+      "ASK_COMPANION": 0.018513780560968956,
+      "REMIND_INVEST": 0.06795820417311375,
+      "CHECK_PAYEE": 0.13841108361246587,
+      "CHECK_HISTORY": 0.1871216585003802,
+      "CHECK_CRYPTO": 0.20466666666663352,
+      "ASK_SOURCE_INTRO": 0.0289160250320769,
+      "ASK_INVEST_GROUP": 0.019249999999996884,
+      "ASK_OFFICIAL_CALL": 0.18019406529670623,
+      "ASK_SECRECY": 0.044582991683741705,
+      "ASK_CASH_USE": 0.20904111669412895,
+      "ASK_FUNDS": 0.0014999999999997572,
+      "REQUEST_PROOF": 0.1194999958335223,
+      "ASK_SHOW_PHONE": 0.029861044447772732,
+      "SMALL_TALK": 0.27131839033043476,
+      "EXPLAIN_ROUTINE": 0.074486086112349,
+      "SHOW_CASES": 0.05266633334999069,
+      "CALL_CONTACT": 0.06833332083394725,
+      "CALL_SUPERVISOR": 0.0919998375081098,
+      "CALLBACK_VERIFY": 0.1419721263936574,
+      "SAFE_WORD": 0.0009722222222220648,
+      "RELEASE": 0.0012777777777775708,
+      "SIGN_RELEASE": 0.7203477471959104,
+      "PARTIAL_RELEASE": 0.0010833291668748142,
+      "COOLING_OFF": 0.11659721388928666,
+      "REPORT": 0.001333295835208024
+     }
+    }
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.4,
+      "gold": 0.07999999999999999,
+      "renovation": 0.15,
+      "lend_family": 0.10000000000000002,
+      "business": 0.07000000000000002,
+      "house": 0.10000000000000002,
+      "medical": 0.05000000000000001,
+      "own_securities": 0.05000000000000001
+     },
+     "path": {
+      "remit_mule": 0.35,
+      "cash_handover": 0.3,
+      "cash_gold": 0.1,
+      "liquidate_transfer": 0.25000000000000006
+     },
+     "coaching": {
+      "none": 0.20000000000000004,
+      "scripted": 0.5000000000000001,
+      "live_phone": 0.3
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.4,
+      "lend_family": 0.29999999999999993,
+      "medical": 0.1,
+      "business": 0.1,
+      "renovation": 0.1
+     },
+     "path": {
+      "remit_mule": 0.44999999999999996,
+      "remit_crypto": 0.2,
+      "cash_handover": 0.15000000000000002,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "none": 0.29999999999999993,
+      "scripted": 0.5,
+      "live_phone": 0.2
+     },
+     "secrecy": {
+      "no": 0.4,
+      "yes": 0.6
+     },
+     "fake_docs": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.44999999999999996,
+      "own_securities": 0.2,
+      "business": 0.10000000000000003,
+      "renovation": 0.10000000000000003,
+      "lend_family": 0.10000000000000003,
+      "gold": 0.05000000000000002
+     },
+     "path": {
+      "remit_crypto": 0.44999999999999996,
+      "remit_mule": 0.2,
+      "cash_handover": 0.25,
+      "liquidate_transfer": 0.10000000000000003
+     },
+     "coaching": {
+      "none": 0.25,
+      "scripted": 0.44999999999999996,
+      "live_phone": 0.3
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "no": 0.85,
+      "yes": 0.15
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.3499999999999999,
+      "house": 0.15,
+      "lend_family": 0.15,
+      "renovation": 0.15,
+      "medical": 0.10000000000000002,
+      "gold": 0.10000000000000002
+     },
+     "path": {
+      "remit_mule": 0.3,
+      "cash_handover": 0.35,
+      "cash_gold": 0.05000000000000002,
+      "liquidate_transfer": 0.3
+     },
+     "coaching": {
+      "scripted": 0.4,
+      "live_phone": 0.6
+     },
+     "secrecy": {
+      "no": 0.2,
+      "yes": 0.8
+     },
+     "fake_docs": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.6999999999999998,
+      "medical": 0.15,
+      "business": 0.15
+     },
+     "path": {
+      "remit_mule": 0.85,
+      "cash_handover": 0.15
+     },
+     "coaching": {
+      "none": 0.4,
+      "scripted": 0.4,
+      "live_phone": 0.2
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.6999999999999998,
+      "business": 0.15,
+      "lend_family": 0.15
+     },
+     "path": {
+      "remit_mule": 0.85,
+      "cash_handover": 0.15
+     },
+     "coaching": {
+      "none": 0.5,
+      "scripted": 0.4,
+      "live_phone": 0.10000000000000003
+     },
+     "secrecy": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "fake_docs": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.8,
+      "lend_family": 0.2
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.3,
+      "live_phone": 0.7
+     },
+     "secrecy": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.25,
+      "house": 0.15,
+      "renovation": 0.2,
+      "medical": 0.2,
+      "gold": 0.2
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.5,
+      "live_phone": 0.5
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "accomplice": {
+      "no": 0.8,
+      "yes": 0.2
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5999999999999999,
+      "medical": 0.19999999999999998,
+      "renovation": 0.19999999999999998
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.6,
+      "live_phone": 0.4
+     },
+     "secrecy": {
+      "no": 0.3,
+      "yes": 0.7
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 1,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.2618130035648601,
+    "romance_invest": 0.09752534382791037,
+    "crypto_invest": 0.31917385252770664,
+    "fake_official": 0.04841683736137394,
+    "fake_relative": 0.0780202750623283,
+    "fake_job_loan": 0.09752534382791037,
+    "fake_shopping": 0.09752534382791037
+   },
+   "mu": 0.003,
+   "mu_next": 0.002185684289159131,
+   "complaint_cost": 5,
+   "train_seconds": 12.543533086776733,
+   "pre": {
+    "victim_saved_rate": 0.29333333333333333,
+    "victim_loss_share": 0.7114189230720098,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 6.6085714285714285
+   },
+   "post": {
+    "victim_saved_rate": 0.4276190476190476,
+    "victim_loss_share": 0.6100234248484211,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 3.100952380952381
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.6096845194424064,
+     "loss_wan": 79288.80926041392,
+     "satisfaction": 99.99958333333332,
+     "satisfaction_eligible": 99.9985,
+     "intercepted_cases": 532,
+     "blocked_per_year": 0.0,
+     "false_reports_per_year": 0.0,
+     "complaints_per_year": 1.1700000000000044,
+     "very_unhappy_per_year": 0.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 200.20269958377077,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.6344827586206897,
+       "loss_wan": 28606.765703977686,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.5338345864661654,
+       "loss_wan": 1032.1006891511454,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.7424242424242424,
+       "loss_wan": 13538.68535893488,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.5660377358490566,
+       "loss_wan": 1485.4010656716696,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.706766917293233,
+       "loss_wan": 447.4887419247263,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.5938375350140056,
+       "loss_wan": 30111.057908206203,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.518796992481203,
+       "loss_wan": 4067.309792547569,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "RELEASE": 0.5891415994130594,
+      "EXPLAIN_ROUTINE": 0.7476155539251651,
+      "ASK_KNOW_PAYEE": 0.5605282465150404,
+      "REPORT": 0.41085840058694056,
+      "ASK_PURPOSE": 0.7527512839325018,
+      "REMIND_INVEST": 0.018341892883345562,
+      "CHECK_CRYPTO": 0.00586940572267058
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.25005555555551506,
+      "ASK_PURPOSE": 0.2629302639034276,
+      "REMIND_INVEST": 0.0013749999999997772,
+      "CHECK_CRYPTO": 5.555555555554656e-05,
+      "EXPLAIN_ROUTINE": 0.23945833333329455,
+      "RELEASE": 1.0
+     }
+    },
+    "B": {
+     "success_rate": 0.7463414634146341,
+     "loss_wan": 94134.33895862105,
+     "satisfaction": 99.99908333333332,
+     "satisfaction_eligible": 99.9967,
+     "intercepted_cases": 364,
+     "blocked_per_year": 0.0,
+     "false_reports_per_year": 0.0,
+     "complaints_per_year": 2.429999999999999,
+     "very_unhappy_per_year": 0.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 200.18700513932632,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.6918032786885245,
+       "loss_wan": 21105.44358771316,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 1.0,
+       "loss_wan": 13299.553279426706,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.9864864864864865,
+       "loss_wan": 13121.390248164129,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.5053763440860215,
+       "loss_wan": 739.259510820447,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.717391304347826,
+       "loss_wan": 8237.272623017054,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.6216216216216216,
+       "loss_wan": 1156.5181992562964,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.5698924731182796,
+       "loss_wan": 218.34203594693437,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.588,
+       "loss_wan": 20124.32735917927,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.5806451612903226,
+       "loss_wan": 3254.9639699173267,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 1.0,
+       "loss_wan": 12877.268145179898,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "RELEASE": 0.7289198606271777,
+      "ASK_PURPOSE": 0.7149825783972126,
+      "REPORT": 0.2843205574912892,
+      "EXPLAIN_ROUTINE": 0.6048780487804878,
+      "ASK_KNOW_PAYEE": 0.46132404181184666,
+      "REMIND_INVEST": 0.011149825783972125,
+      "ASK_OFFICIAL_CALL": 0.0006968641114982578,
+      "CHECK_CRYPTO": 0.004878048780487805
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2501111111110706,
+      "ASK_PURPOSE": 0.2624719305700943,
+      "REMIND_INVEST": 0.0008749999999998583,
+      "CHECK_CRYPTO": 8.333333333331983e-05,
+      "EXPLAIN_ROUTINE": 0.23956944444440564,
+      "RELEASE": 1.0
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.7133333333333334,
+    "fake_relative": 0.6333333333333333,
+    "romance_invest": 0.64,
+    "fake_job_loan": 0.6366666666666667,
+    "fake_shopping": 0.63,
+    "crypto_invest": 0.7066666666666667,
+    "invest_group": 0.6066666666666667
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.29571307175944983,
+      "gold": 0.0774882557577866,
+      "renovation": 0.20002300381776408,
+      "lend_family": 0.12582423057225392,
+      "business": 0.07789867888685342,
+      "house": 0.11630529697193406,
+      "medical": 0.05494456440448854,
+      "own_securities": 0.05180289782946963
+     },
+     "path": {
+      "remit_mule": 0.19251316927062898,
+      "cash_handover": 0.5542385649389275,
+      "cash_gold": 0.11060783506350756,
+      "liquidate_transfer": 0.14264043072693597
+     },
+     "coaching": {
+      "none": 0.12724888822430994,
+      "scripted": 0.5846552264472942,
+      "live_phone": 0.28809588532839575
+     },
+     "secrecy": {
+      "no": 0.550476796794893,
+      "yes": 0.44952320320510697
+     },
+     "fake_docs": {
+      "no": 0.9082430326430244,
+      "yes": 0.09175696735697571
+     },
+     "accomplice": {
+      "no": 0.9077706970275989,
+      "yes": 0.0922293029724012
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.43577035329387337,
+      "lend_family": 0.29666532537501267,
+      "medical": 0.09195626014962283,
+      "business": 0.08727659812293802,
+      "renovation": 0.08833146305855306
+     },
+     "path": {
+      "remit_mule": 0.3192266061761532,
+      "remit_crypto": 0.13956470542603397,
+      "cash_handover": 0.3732108691640043,
+      "liquidate_transfer": 0.16799781923380833
+     },
+     "coaching": {
+      "none": 0.16168359995171433,
+      "scripted": 0.6188496156119476,
+      "live_phone": 0.21946678443633805
+     },
+     "secrecy": {
+      "no": 0.4243923767490141,
+      "yes": 0.5756076232509859
+     },
+     "fake_docs": {
+      "no": 0.9017134779841531,
+      "yes": 0.09828652201584681
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.3903692615109284,
+      "own_securities": 0.2512022100869594,
+      "business": 0.1157656302930307,
+      "renovation": 0.09858591341667225,
+      "lend_family": 0.09560410120575097,
+      "gold": 0.048472883486658104
+     },
+     "path": {
+      "remit_crypto": 0.26222835693616897,
+      "remit_mule": 0.13651905008583642,
+      "cash_handover": 0.5142511255591399,
+      "liquidate_transfer": 0.0870014674188548
+     },
+     "coaching": {
+      "none": 0.1364745216426271,
+      "scripted": 0.5889393894157763,
+      "live_phone": 0.2745860889415966
+     },
+     "secrecy": {
+      "no": 0.497542353125962,
+      "yes": 0.502457646874038
+     },
+     "fake_docs": {
+      "no": 0.895046635716924,
+      "yes": 0.10495336428307596
+     },
+     "accomplice": {
+      "no": 0.9159516417668967,
+      "yes": 0.08404835823310325
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.24493841973115554,
+      "house": 0.1765155493032245,
+      "lend_family": 0.16267249891504212,
+      "renovation": 0.20353927229785257,
+      "medical": 0.10968952361701417,
+      "gold": 0.10264473613571108
+     },
+     "path": {
+      "remit_mule": 0.3125555321371692,
+      "cash_handover": 0.4165651350503877,
+      "cash_gold": 0.04910459853832802,
+      "liquidate_transfer": 0.2217747342741151
+     },
+     "coaching": {
+      "scripted": 0.42153746882479165,
+      "live_phone": 0.5784625311752084
+     },
+     "secrecy": {
+      "no": 0.15735327546132213,
+      "yes": 0.8426467245386778
+     },
+     "fake_docs": {
+      "no": 0.8970182645911046,
+      "yes": 0.1029817354088954
+     },
+     "accomplice": {
+      "no": 0.9178000284750824,
+      "yes": 0.0821999715249177
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.5985409398249801,
+      "medical": 0.20885757334880142,
+      "business": 0.19260148682621836
+     },
+     "path": {
+      "remit_mule": 0.4751175020469995,
+      "cash_handover": 0.5248824979530006
+     },
+     "coaching": {
+      "none": 0.20270293412518975,
+      "scripted": 0.5476374763702023,
+      "live_phone": 0.24965958950460795
+     },
+     "secrecy": {
+      "no": 0.5234135305913082,
+      "yes": 0.47658646940869176
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.4517953247028442,
+      "business": 0.26153415361716187,
+      "lend_family": 0.2866705216799939
+     },
+     "path": {
+      "remit_mule": 0.48851628371779693,
+      "cash_handover": 0.5114837162822031
+     },
+     "coaching": {
+      "none": 0.3516206912862629,
+      "scripted": 0.5368271320131981,
+      "live_phone": 0.11155217670053906
+     },
+     "secrecy": {
+      "no": 0.72824049873251,
+      "yes": 0.27175950126749016
+     },
+     "fake_docs": {
+      "no": 0.7288330203171028,
+      "yes": 0.27116697968289705
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.5411297750993451,
+      "lend_family": 0.4588702249006548
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.30295158556532853,
+      "live_phone": 0.6970484144346715
+     },
+     "secrecy": {
+      "no": 0.5984407736838933,
+      "yes": 0.4015592263161067
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.25,
+      "house": 0.15,
+      "renovation": 0.2,
+      "medical": 0.2,
+      "gold": 0.2
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.5,
+      "live_phone": 0.5
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "accomplice": {
+      "no": 0.8,
+      "yes": 0.2
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5999999999999999,
+      "medical": 0.19999999999999998,
+      "renovation": 0.19999999999999998
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.6,
+      "live_phone": 0.4
+     },
+     "secrecy": {
+      "no": 0.3,
+      "yes": 0.7
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 2,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.2618130035648601,
+    "romance_invest": 0.09752534382791037,
+    "crypto_invest": 0.31917385252770664,
+    "fake_official": 0.04841683736137394,
+    "fake_relative": 0.0780202750623283,
+    "fake_job_loan": 0.09752534382791037,
+    "fake_shopping": 0.09752534382791037
+   },
+   "mu": 0.002185684289159131,
+   "mu_next": 0.0016995077963092478,
+   "complaint_cost": 2.5,
+   "train_seconds": 13.090314388275146,
+   "pre": {
+    "victim_saved_rate": 0.3057142857142857,
+    "victim_loss_share": 0.6914243634484786,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 2.6485714285714286
+   },
+   "post": {
+    "victim_saved_rate": 0.5361904761904762,
+    "victim_loss_share": 0.3353134004772007,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 3.986666666666667
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.4086573734409391,
+     "loss_wan": 40102.461940105364,
+     "satisfaction": 99.93449027777775,
+     "satisfaction_eligible": 99.79859,
+     "intercepted_cases": 806,
+     "blocked_per_year": 0.0,
+     "false_reports_per_year": 0.0,
+     "complaints_per_year": 791.0580250000008,
+     "very_unhappy_per_year": 0.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 219.62351873031344,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.3632183908045977,
+       "loss_wan": 13042.179460865254,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.45864661654135336,
+       "loss_wan": 849.8683897679991,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.3939393939393939,
+       "loss_wan": 6547.191926698756,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.4339622641509434,
+       "loss_wan": 1094.9117362330232,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.6691729323308271,
+       "loss_wan": 444.1077975156781,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.3277310924369748,
+       "loss_wan": 15248.257854338175,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.45112781954887216,
+       "loss_wan": 2875.944774686503,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.8363903154805576,
+      "RELEASE": 0.37123991195891415,
+      "CHECK_PAYEE": 0.12839325018341893,
+      "CHECK_HISTORY": 0.3727072633895818,
+      "CALL_CONTACT": 0.24724871606749815,
+      "REPORT": 0.6272927366104182,
+      "EXPLAIN_ROUTINE": 0.7212032281731474,
+      "ASK_KNOW_PAYEE": 0.6045487894350697,
+      "CHECK_CRYPTO": 0.05575935436537051,
+      "ASK_CASH_USE": 0.10198092443140132,
+      "CALL_SUPERVISOR": 0.005135730007336757,
+      "ASK_COMPANION": 0.004402054292002935,
+      "ASK_INVEST_GROUP": 0.007336757153338224
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.25002777777773727,
+      "ASK_PURPOSE": 0.7272020898954717,
+      "CHECK_PAYEE": 0.001583333333333077,
+      "CHECK_HISTORY": 0.05476265561720988,
+      "CHECK_CRYPTO": 0.0007638888888887652,
+      "ASK_CASH_USE": 0.004055555555554899,
+      "EXPLAIN_ROUTINE": 0.28488691815403727,
+      "CALL_CONTACT": 0.0030277777777772876,
+      "RELEASE": 1.0
+     }
+    },
+    "B": {
+     "success_rate": 0.5679442508710801,
+     "loss_wan": 49414.89699081886,
+     "satisfaction": 99.92925509259257,
+     "satisfaction_eligible": 99.76356833333334,
+     "intercepted_cases": 620,
+     "blocked_per_year": 450.0,
+     "false_reports_per_year": 450.0,
+     "complaints_per_year": 1140.0322791666679,
+     "very_unhappy_per_year": 450.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 219.70914898005097,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.43278688524590164,
+       "loss_wan": 11197.684224251012,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.954954954954955,
+       "loss_wan": 12492.317134101797,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.44594594594594594,
+       "loss_wan": 5350.648332849888,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.45161290322580644,
+       "loss_wan": 535.7795429588483,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.5,
+       "loss_wan": 5463.346157624111,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.5135135135135135,
+       "loss_wan": 931.9760763085526,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.5806451612903226,
+       "loss_wan": 240.96441499684786,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.288,
+       "loss_wan": 7565.115754758042,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.5053763440860215,
+       "loss_wan": 2471.474646868215,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9054054054054054,
+       "loss_wan": 3165.5907061015064,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.9024390243902439,
+      "CHECK_PAYEE": 0.12264808362369338,
+      "CHECK_HISTORY": 0.47038327526132406,
+      "ASK_CASH_USE": 0.11289198606271778,
+      "CALL_CONTACT": 0.21254355400696864,
+      "REPORT": 0.6355400696864112,
+      "EXPLAIN_ROUTINE": 0.6954703832752613,
+      "ASK_KNOW_PAYEE": 0.5038327526132405,
+      "CHECK_CRYPTO": 0.04320557491289199,
+      "RELEASE": 0.5421602787456447,
+      "ASK_INVEST_GROUP": 0.004878048780487805,
+      "SMALL_TALK": 0.0006968641114982578,
+      "CALL_SUPERVISOR": 0.0062717770034843206
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.25008333333329286,
+      "ASK_PURPOSE": 0.7270354065629716,
+      "CHECK_PAYEE": 0.001930555555555243,
+      "CHECK_HISTORY": 0.051207216722488375,
+      "CHECK_CRYPTO": 0.0002777777777777328,
+      "ASK_INVEST_GROUP": 1.388888888888664e-05,
+      "ASK_CASH_USE": 0.0037916666666660526,
+      "EXPLAIN_ROUTINE": 0.29067852232382757,
+      "CALL_CONTACT": 0.003402777777777227,
+      "CALL_SUPERVISOR": 1.388888888888664e-05,
+      "RELEASE": 0.9999166666666667,
+      "REPORT": 8.333333333331983e-05
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.37,
+    "fake_relative": 0.6533333333333333,
+    "romance_invest": 0.5166666666666667,
+    "fake_job_loan": 0.6,
+    "fake_shopping": 0.7266666666666667,
+    "crypto_invest": 0.36,
+    "invest_group": 0.31666666666666665
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.22542138511969126,
+      "gold": 0.08126983335983425,
+      "renovation": 0.24581852335076287,
+      "lend_family": 0.12347052277881686,
+      "business": 0.09201658522815416,
+      "house": 0.1287232106955277,
+      "medical": 0.05888548339518727,
+      "own_securities": 0.044394456072025634
+     },
+     "path": {
+      "remit_mule": 0.2571839765451244,
+      "cash_handover": 0.41284862939840244,
+      "cash_gold": 0.1301522243990641,
+      "liquidate_transfer": 0.19981516965740895
+     },
+     "coaching": {
+      "none": 0.10934077666707641,
+      "scripted": 0.643702156067987,
+      "live_phone": 0.24695706726493652
+     },
+     "secrecy": {
+      "no": 0.6067877061817591,
+      "yes": 0.3932122938182409
+     },
+     "fake_docs": {
+      "no": 0.9052030382647593,
+      "yes": 0.09479696173524073
+     },
+     "accomplice": {
+      "no": 0.932471482386349,
+      "yes": 0.06752851761365096
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.3897525774480113,
+      "lend_family": 0.32396345467289206,
+      "medical": 0.09961549849617937,
+      "business": 0.08485594832326344,
+      "renovation": 0.1018125210596538
+     },
+     "path": {
+      "remit_mule": 0.29820743737334493,
+      "remit_crypto": 0.10907260848595544,
+      "cash_handover": 0.4121243211686329,
+      "liquidate_transfer": 0.18059563297206674
+     },
+     "coaching": {
+      "none": 0.14615259374758277,
+      "scripted": 0.6138640759669219,
+      "live_phone": 0.23998333028549523
+     },
+     "secrecy": {
+      "no": 0.482815494051328,
+      "yes": 0.517184505948672
+     },
+     "fake_docs": {
+      "no": 0.9128081802573236,
+      "yes": 0.08719181974267637
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.3307740705146223,
+      "own_securities": 0.22773060188853272,
+      "business": 0.1572796628014263,
+      "renovation": 0.12064803588073775,
+      "lend_family": 0.10844757167107004,
+      "gold": 0.055120057243611006
+     },
+     "path": {
+      "remit_crypto": 0.40363518091678896,
+      "remit_mule": 0.21138812588486508,
+      "cash_handover": 0.2845093509082936,
+      "liquidate_transfer": 0.10046734229005232
+     },
+     "coaching": {
+      "none": 0.11796590753648485,
+      "scripted": 0.5589814724114545,
+      "live_phone": 0.32305262005206065
+     },
+     "secrecy": {
+      "no": 0.4598837468571324,
+      "yes": 0.5401162531428676
+     },
+     "fake_docs": {
+      "no": 0.8964710195751662,
+      "yes": 0.10352898042483391
+     },
+     "accomplice": {
+      "no": 0.9320586712216852,
+      "yes": 0.06794132877831485
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.19543014480209872,
+      "house": 0.190283387273835,
+      "lend_family": 0.18360165144214047,
+      "renovation": 0.21084750342488948,
+      "medical": 0.11446449621137506,
+      "gold": 0.10537281684566122
+     },
+     "path": {
+      "remit_mule": 0.45948651464892626,
+      "cash_handover": 0.1838690108702189,
+      "cash_gold": 0.04448268997883375,
+      "liquidate_transfer": 0.31216178450202114
+     },
+     "coaching": {
+      "scripted": 0.3680620258305523,
+      "live_phone": 0.6319379741694477
+     },
+     "secrecy": {
+      "no": 0.16025109067957138,
+      "yes": 0.8397489093204287
+     },
+     "fake_docs": {
+      "no": 0.9177409623356413,
+      "yes": 0.08225903766435859
+     },
+     "accomplice": {
+      "no": 0.9295612116679997,
+      "yes": 0.07043878833200033
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.5009937728048238,
+      "medical": 0.2634232262013124,
+      "business": 0.23558300099386378
+     },
+     "path": {
+      "remit_mule": 0.2260122326181938,
+      "cash_handover": 0.7739877673818061
+     },
+     "coaching": {
+      "none": 0.1623698853699603,
+      "scripted": 0.562648805545405,
+      "live_phone": 0.27498130908463475
+     },
+     "secrecy": {
+      "no": 0.5463624370688307,
+      "yes": 0.45363756293116925
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.18521208477846426,
+      "business": 0.36412159536462185,
+      "lend_family": 0.4506663198569138
+     },
+     "path": {
+      "remit_mule": 0.3568740624077454,
+      "cash_handover": 0.6431259375922546
+     },
+     "coaching": {
+      "none": 0.21160089312256247,
+      "scripted": 0.6890912515432479,
+      "live_phone": 0.09930785533418965
+     },
+     "secrecy": {
+      "no": 0.6463147437886656,
+      "yes": 0.35368525621133445
+     },
+     "fake_docs": {
+      "no": 0.7390808107971333,
+      "yes": 0.26091918920286666
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.22869776501312275,
+      "lend_family": 0.7713022349868772
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.21565802308004445,
+      "live_phone": 0.7843419769199554
+     },
+     "secrecy": {
+      "no": 0.549038977983467,
+      "yes": 0.450961022016533
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.25,
+      "house": 0.15,
+      "renovation": 0.2,
+      "medical": 0.2,
+      "gold": 0.2
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.5,
+      "live_phone": 0.5
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.7,
+      "yes": 0.3
+     },
+     "accomplice": {
+      "no": 0.8,
+      "yes": 0.2
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5999999999999999,
+      "medical": 0.19999999999999998,
+      "renovation": 0.19999999999999998
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.6,
+      "live_phone": 0.4
+     },
+     "secrecy": {
+      "no": 0.3,
+      "yes": 0.7
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 3,
+   "injected": [
+    "fake_bank_insider"
+   ],
+   "mix": {
+    "invest_group": 0.2094504028518881,
+    "romance_invest": 0.0780202750623283,
+    "crypto_invest": 0.2553390820221653,
+    "fake_official": 0.038733469889099155,
+    "fake_relative": 0.062416220049862636,
+    "fake_job_loan": 0.0780202750623283,
+    "fake_shopping": 0.0780202750623283,
+    "fake_bank_insider": 0.2
+   },
+   "mu": 0.0016995077963092478,
+   "mu_next": 0.0015176765909717034,
+   "complaint_cost": 2.0,
+   "train_seconds": 12.54611873626709,
+   "pre": {
+    "victim_saved_rate": 0.48333333333333334,
+    "victim_loss_share": 0.3653721470994437,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.1241666666666665
+   },
+   "post": {
+    "victim_saved_rate": 0.595,
+    "victim_loss_share": 0.18947987658486948,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.475
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.3558327219369039,
+     "loss_wan": 29799.744861672065,
+     "satisfaction": 99.79605807070757,
+     "satisfaction_eligible": 99.54694166666667,
+     "intercepted_cases": 878,
+     "blocked_per_year": 900.0,
+     "false_reports_per_year": 900.0,
+     "complaints_per_year": 3764.5927660832845,
+     "very_unhappy_per_year": 1050.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 221.82807747112642,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.3057471264367816,
+       "loss_wan": 9179.451232082944,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.46616541353383456,
+       "loss_wan": 843.7241940884613,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.25757575757575757,
+       "loss_wan": 4382.356528411819,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.4339622641509434,
+       "loss_wan": 1132.889213670142,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.6466165413533834,
+       "loss_wan": 419.7879213650631,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.24089635854341737,
+       "loss_wan": 11408.409092423839,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.41353383458646614,
+       "loss_wan": 2433.1266796297973,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "RELEASE": 0.30814380044020545,
+      "ASK_PURPOSE": 0.59501100513573,
+      "CHECK_PAYEE": 0.425531914893617,
+      "CHECK_HISTORY": 0.33235509904622157,
+      "CALL_CONTACT": 0.14526779163609685,
+      "CALLBACK_VERIFY": 0.2384446074834923,
+      "REPORT": 0.6771826852531181,
+      "EXPLAIN_ROUTINE": 0.6537050623624358,
+      "ASK_KNOW_PAYEE": 0.6661775495231108,
+      "SMALL_TALK": 0.20396184886280264,
+      "ASK_CASH_USE": 0.07116654438738078,
+      "CALL_SUPERVISOR": 0.1929567131327953,
+      "ASK_SECRECY": 0.01173881144534116,
+      "CHECK_CRYPTO": 0.001467351430667645
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.578514878422692,
+      "CHECK_PAYEE": 0.05929059588686273,
+      "CHECK_HISTORY": 0.06562366256686128,
+      "CHECK_CRYPTO": 1.388888888888664e-05,
+      "ASK_SECRECY": 0.0001388888888888664,
+      "ASK_CASH_USE": 0.0014999999999997572,
+      "SMALL_TALK": 0.007819444444443178,
+      "EXPLAIN_ROUTINE": 0.24755544722759804,
+      "CALL_CONTACT": 0.0019027777777774696,
+      "CALL_SUPERVISOR": 0.006666666666665587,
+      "CALLBACK_VERIFY": 0.0058749999999990485,
+      "RELEASE": 0.9991666666666668,
+      "REPORT": 0.00016666666666663966
+     }
+    },
+    "B": {
+     "success_rate": 0.4968641114982578,
+     "loss_wan": 33599.375231878206,
+     "satisfaction": 99.83113740135909,
+     "satisfaction_eligible": 99.6706925,
+     "intercepted_cases": 722,
+     "blocked_per_year": 450.0,
+     "false_reports_per_year": 450.0,
+     "complaints_per_year": 2613.952414739678,
+     "very_unhappy_per_year": 450.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 221.43857808151253,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.35737704918032787,
+       "loss_wan": 7839.576122818187,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.7747747747747747,
+       "loss_wan": 9254.211684206037,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.08108108108108109,
+       "loss_wan": 468.8975870021105,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.46236559139784944,
+       "loss_wan": 609.4431575963206,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.17391304347826086,
+       "loss_wan": 1346.3369038730186,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.5,
+       "loss_wan": 880.8508826329548,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.5591397849462365,
+       "loss_wan": 226.0435969702831,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.236,
+       "loss_wan": 7422.555779671984,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.44086021505376344,
+       "loss_wan": 2008.2854325219316,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.918918918918919,
+       "loss_wan": 3543.1740845853906,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.5310104529616725,
+      "CHECK_HISTORY": 0.45505226480836236,
+      "ASK_CASH_USE": 0.05365853658536585,
+      "SMALL_TALK": 0.18257839721254354,
+      "CALL_CONTACT": 0.10871080139372823,
+      "CALL_SUPERVISOR": 0.1686411149825784,
+      "CALLBACK_VERIFY": 0.2097560975609756,
+      "REPORT": 0.7114982578397212,
+      "ASK_KNOW_PAYEE": 0.532404181184669,
+      "EXPLAIN_ROUTINE": 0.5456445993031359,
+      "ASK_PURPOSE": 0.6850174216027874,
+      "RELEASE": 0.45017421602787455,
+      "CHECK_CRYPTO": 0.0027874564459930314,
+      "ASK_SECRECY": 0.0062717770034843206
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.5793481450926917,
+      "CHECK_PAYEE": 0.058596234771585286,
+      "CHECK_HISTORY": 0.06313774311283435,
+      "CHECK_CRYPTO": 0.0001388888888888664,
+      "ASK_SECRECY": 4.1666666666659916e-05,
+      "ASK_CASH_USE": 0.0013194444444442307,
+      "SMALL_TALK": 0.007930555555554272,
+      "EXPLAIN_ROUTINE": 0.25002766944981986,
+      "CALL_CONTACT": 0.0017499999999997166,
+      "CALL_SUPERVISOR": 0.006722222222221134,
+      "CALLBACK_VERIFY": 0.005541666666665769,
+      "RELEASE": 0.9994305555555556,
+      "REPORT": 8.333333333331983e-05
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.23666666666666666,
+    "fake_relative": 0.5966666666666667,
+    "fake_bank_insider": 0.13,
+    "romance_invest": 0.5,
+    "fake_job_loan": 0.6866666666666666,
+    "fake_shopping": 0.7766666666666666,
+    "crypto_invest": 0.3333333333333333,
+    "invest_group": 0.2866666666666667
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.16847904652705492,
+      "gold": 0.08609306049657628,
+      "renovation": 0.2585051120115851,
+      "lend_family": 0.14065081948306635,
+      "business": 0.1136856008018844,
+      "house": 0.1254348325700289,
+      "medical": 0.060938095077918704,
+      "own_securities": 0.046213433031885257
+     },
+     "path": {
+      "remit_mule": 0.3257204917683889,
+      "cash_handover": 0.29083873740156524,
+      "cash_gold": 0.13249152192284622,
+      "liquidate_transfer": 0.2509492489071996
+     },
+     "coaching": {
+      "none": 0.10099539382710845,
+      "scripted": 0.6499241358513699,
+      "live_phone": 0.24908047032152164
+     },
+     "secrecy": {
+      "no": 0.6001018097334881,
+      "yes": 0.3998981902665119
+     },
+     "fake_docs": {
+      "no": 0.9182432464049366,
+      "yes": 0.08175675359506344
+     },
+     "accomplice": {
+      "no": 0.9456315288470667,
+      "yes": 0.05436847115293331
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.3991544162667401,
+      "lend_family": 0.311025098374059,
+      "medical": 0.09270761869419783,
+      "business": 0.09163934002670382,
+      "renovation": 0.10547352663829924
+     },
+     "path": {
+      "remit_mule": 0.24466322236028523,
+      "remit_crypto": 0.08788611067593528,
+      "cash_handover": 0.4992027738511796,
+      "liquidate_transfer": 0.16824789311259983
+     },
+     "coaching": {
+      "none": 0.1295517167828961,
+      "scripted": 0.6067311534083192,
+      "live_phone": 0.2637171298087847
+     },
+     "secrecy": {
+      "no": 0.4851028001015126,
+      "yes": 0.5148971998984875
+     },
+     "fake_docs": {
+      "no": 0.9169471418114726,
+      "yes": 0.08305285818852735
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.3370323900020696,
+      "own_securities": 0.19266600690244207,
+      "business": 0.16779320664660508,
+      "renovation": 0.13602676144692202,
+      "lend_family": 0.11801247136207169,
+      "gold": 0.048469163639889574
+     },
+     "path": {
+      "remit_crypto": 0.46953111729185415,
+      "remit_mule": 0.22689053830736325,
+      "cash_handover": 0.1971929272648718,
+      "liquidate_transfer": 0.10638541713591082
+     },
+     "coaching": {
+      "none": 0.10827387741848948,
+      "scripted": 0.6045565721724716,
+      "live_phone": 0.2871695504090389
+     },
+     "secrecy": {
+      "no": 0.4417381907304719,
+      "yes": 0.5582618092695281
+     },
+     "fake_docs": {
+      "no": 0.9059986826421979,
+      "yes": 0.09400131735780214
+     },
+     "accomplice": {
+      "no": 0.9214794843715762,
+      "yes": 0.07852051562842369
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.15681516317033112,
+      "house": 0.1959069784340314,
+      "lend_family": 0.22083532324652622,
+      "renovation": 0.2145136301301025,
+      "medical": 0.11563424761081274,
+      "gold": 0.09629465740819622
+     },
+     "path": {
+      "remit_mule": 0.4906909216555597,
+      "cash_handover": 0.12455837173189661,
+      "cash_gold": 0.03706146088589947,
+      "liquidate_transfer": 0.3476892457266441
+     },
+     "coaching": {
+      "scripted": 0.37660555074146806,
+      "live_phone": 0.6233944492585319
+     },
+     "secrecy": {
+      "no": 0.1351397668159241,
+      "yes": 0.8648602331840759
+     },
+     "fake_docs": {
+      "no": 0.9235807243713342,
+      "yes": 0.0764192756286657
+     },
+     "accomplice": {
+      "no": 0.9451623258556013,
+      "yes": 0.05483767414439857
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.49606689053003244,
+      "medical": 0.23050527256060707,
+      "business": 0.2734278369093606
+     },
+     "path": {
+      "remit_mule": 0.12411796826057524,
+      "cash_handover": 0.8758820317394247
+     },
+     "coaching": {
+      "none": 0.1226454724605914,
+      "scripted": 0.6652093849740081,
+      "live_phone": 0.21214514256540043
+     },
+     "secrecy": {
+      "no": 0.488848516217838,
+      "yes": 0.511151483782162
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.0937568775618897,
+      "business": 0.3836443616329465,
+      "lend_family": 0.5225987608051638
+     },
+     "path": {
+      "remit_mule": 0.2999751329017849,
+      "cash_handover": 0.7000248670982151
+     },
+     "coaching": {
+      "none": 0.14963053174113583,
+      "scripted": 0.7571486357523489,
+      "live_phone": 0.09322083250651522
+     },
+     "secrecy": {
+      "no": 0.6215810804638188,
+      "yes": 0.3784189195361813
+     },
+     "fake_docs": {
+      "no": 0.8233071649354629,
+      "yes": 0.1766928350645371
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.14364726254816104,
+      "lend_family": 0.856352737451839
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.2196589084771696,
+      "live_phone": 0.7803410915228305
+     },
+     "secrecy": {
+      "no": 0.5190312665430385,
+      "yes": 0.4809687334569614
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.22821452005413698,
+      "house": 0.13998385673679486,
+      "renovation": 0.21038513896140507,
+      "medical": 0.1998253721832372,
+      "gold": 0.22159111206442578
+     },
+     "path": {
+      "cash_handover": 0.6856011971045574,
+      "cash_gold": 0.3143988028954427
+     },
+     "coaching": {
+      "scripted": 0.6005624819380174,
+      "live_phone": 0.39943751806198263
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.7696224397107152,
+      "yes": 0.23037756028928474
+     },
+     "accomplice": {
+      "no": 0.8264747667477575,
+      "yes": 0.17352523325224248
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5999999999999999,
+      "medical": 0.19999999999999998,
+      "renovation": 0.19999999999999998
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.6,
+      "live_phone": 0.4
+     },
+     "secrecy": {
+      "no": 0.3,
+      "yes": 0.7
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 4,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.24348609331531987,
+    "romance_invest": 0.09069856975995663,
+    "crypto_invest": 0.29683168285076716,
+    "fake_official": 0.04502765874607776,
+    "fake_relative": 0.07255885580796531,
+    "fake_job_loan": 0.09069856975995663,
+    "fake_shopping": 0.09069856975995663,
+    "fake_bank_insider": 0.07
+   },
+   "mu": 0.0015176765909717034,
+   "mu_next": 0.0013297924968897023,
+   "complaint_cost": 2.0,
+   "train_seconds": 12.5989990234375,
+   "pre": {
+    "victim_saved_rate": 0.5808333333333333,
+    "victim_loss_share": 0.19269348067139574,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.460833333333333
+   },
+   "post": {
+    "victim_saved_rate": 0.5516666666666666,
+    "victim_loss_share": 0.2257939290166254,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.375
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.38371239911958915,
+     "loss_wan": 29527.92608587404,
+     "satisfaction": 99.8150576941639,
+     "satisfaction_eligible": 99.5140375,
+     "intercepted_cases": 840,
+     "blocked_per_year": 2250.0,
+     "false_reports_per_year": 2250.0,
+     "complaints_per_year": 3517.414282097459,
+     "very_unhappy_per_year": 2250.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 211.76613738063094,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.32873563218390806,
+       "loss_wan": 9870.744142816124,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.49624060150375937,
+       "loss_wan": 879.7063801076039,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.16666666666666666,
+       "loss_wan": 2362.9351131782414,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.5,
+       "loss_wan": 1193.5698464837608,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.706766917293233,
+       "loss_wan": 437.1617712666895,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.2605042016806723,
+       "loss_wan": 11738.274928951729,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.47368421052631576,
+       "loss_wan": 3045.5339030699033,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.6001467351430667,
+      "RELEASE": 0.33088774761555395,
+      "CHECK_PAYEE": 0.4739545121056493,
+      "CHECK_HISTORY": 0.280997798972854,
+      "ASK_CASH_USE": 0.061628760088041086,
+      "SMALL_TALK": 0.17461482024944974,
+      "EXPLAIN_ROUTINE": 0.4020542920029347,
+      "CALLBACK_VERIFY": 0.30594277329420394,
+      "REPORT": 0.6507703595011005,
+      "ASK_KNOW_PAYEE": 0.6786500366837858,
+      "CALL_CONTACT": 0.15480557593543653,
+      "REMIND_INVEST": 0.014673514306676448,
+      "CALL_SUPERVISOR": 0.030814380044020543,
+      "ASK_SECRECY": 0.007336757153338224,
+      "ASK_INVEST_GROUP": 0.001467351430667645
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.40975842249546185,
+      "REMIND_INVEST": 0.07137217097477301,
+      "CHECK_PAYEE": 0.037583279169368745,
+      "CHECK_HISTORY": 0.05288819309033676,
+      "ASK_SECRECY": 1.388888888888664e-05,
+      "ASK_CASH_USE": 0.0010138888888887247,
+      "SMALL_TALK": 0.003861111111110486,
+      "EXPLAIN_ROUTINE": 0.06790277361130843,
+      "CALL_CONTACT": 0.0016527777777775102,
+      "CALL_SUPERVISOR": 0.0005694444444443522,
+      "CALLBACK_VERIFY": 0.009361111111109596,
+      "RELEASE": 0.9991944444444446,
+      "REPORT": 0.0004166666666665992
+     }
+    },
+    "B": {
+     "success_rate": 0.4961672473867596,
+     "loss_wan": 32683.30713039824,
+     "satisfaction": 99.84420654140904,
+     "satisfaction_eligible": 99.61760833333334,
+     "intercepted_cases": 723,
+     "blocked_per_year": 1350.0,
+     "false_reports_per_year": 1350.0,
+     "complaints_per_year": 2362.318547739068,
+     "very_unhappy_per_year": 1350.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 211.7599549918337,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.3344262295081967,
+       "loss_wan": 6729.339398117213,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.6936936936936937,
+       "loss_wan": 7716.321602063061,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.13513513513513514,
+       "loss_wan": 1349.31459149786,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.5161290322580645,
+       "loss_wan": 687.4909687509353,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.2391304347826087,
+       "loss_wan": 2947.623046595542,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.4594594594594595,
+       "loss_wan": 775.3147772006472,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.6881720430107527,
+       "loss_wan": 269.69147047464264,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.204,
+       "loss_wan": 5635.032521105985,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.40860215053763443,
+       "loss_wan": 1716.1262626592431,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9358108108108109,
+       "loss_wan": 4857.052491933115,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.4515679442508711,
+      "CHECK_HISTORY": 0.38118466898954706,
+      "ASK_CASH_USE": 0.05574912891986063,
+      "SMALL_TALK": 0.15121951219512195,
+      "CALL_CONTACT": 0.13240418118466898,
+      "CALLBACK_VERIFY": 0.2662020905923345,
+      "REPORT": 0.6933797909407665,
+      "EXPLAIN_ROUTINE": 0.3574912891986063,
+      "ASK_KNOW_PAYEE": 0.551219512195122,
+      "ASK_PURPOSE": 0.6801393728222996,
+      "RELEASE": 0.45993031358885017,
+      "REMIND_INVEST": 0.154006968641115,
+      "CALL_SUPERVISOR": 0.021602787456445994,
+      "ASK_SECRECY": 0.0020905923344947735,
+      "ASK_INVEST_GROUP": 0.0006968641114982578
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.4190914891754633,
+      "REMIND_INVEST": 0.0701917487458846,
+      "CHECK_PAYEE": 0.03755549722513262,
+      "CHECK_HISTORY": 0.05227715697547594,
+      "ASK_CASH_USE": 0.0012222222222220242,
+      "SMALL_TALK": 0.004124999999999332,
+      "EXPLAIN_ROUTINE": 0.06818054722262783,
+      "CALL_CONTACT": 0.001305555555555344,
+      "CALL_SUPERVISOR": 0.0004583333333332591,
+      "CALLBACK_VERIFY": 0.009624999999998442,
+      "RELEASE": 0.9993750000000001,
+      "REPORT": 0.0002499999999999595
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.21,
+    "fake_relative": 0.6366666666666667,
+    "fake_bank_insider": 0.23333333333333334,
+    "romance_invest": 0.48,
+    "fake_job_loan": 0.73,
+    "fake_shopping": 0.7866666666666666,
+    "crypto_invest": 0.37666666666666665,
+    "invest_group": 0.32
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.15066861223583286,
+      "gold": 0.07598654043399598,
+      "renovation": 0.2899414147509795,
+      "lend_family": 0.14381816755640223,
+      "business": 0.109183959965436,
+      "house": 0.13024801531733932,
+      "medical": 0.05706048976816211,
+      "own_securities": 0.04309279997185188
+     },
+     "path": {
+      "remit_mule": 0.37748475466471326,
+      "cash_handover": 0.23073491628919318,
+      "cash_gold": 0.12961413975967082,
+      "liquidate_transfer": 0.2621661892864228
+     },
+     "coaching": {
+      "none": 0.08423157741960584,
+      "scripted": 0.6476553007629098,
+      "live_phone": 0.2681131218174844
+     },
+     "secrecy": {
+      "no": 0.637456752910876,
+      "yes": 0.362543247089124
+     },
+     "fake_docs": {
+      "no": 0.9210961140297966,
+      "yes": 0.07890388597020331
+     },
+     "accomplice": {
+      "no": 0.9530373091527019,
+      "yes": 0.04696269084729815
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.44701472654585495,
+      "lend_family": 0.2606829193145769,
+      "medical": 0.10068147745392654,
+      "business": 0.09355241289051958,
+      "renovation": 0.09806846379512221
+     },
+     "path": {
+      "remit_mule": 0.21625674055371094,
+      "remit_crypto": 0.07285025983158859,
+      "cash_handover": 0.5496985443864626,
+      "liquidate_transfer": 0.16119445522823786
+     },
+     "coaching": {
+      "none": 0.08458881629901031,
+      "scripted": 0.6709525058098128,
+      "live_phone": 0.24445867789117687
+     },
+     "secrecy": {
+      "no": 0.4289289264360346,
+      "yes": 0.5710710735639655
+     },
+     "fake_docs": {
+      "no": 0.9128954768127835,
+      "yes": 0.08710452318721655
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.3137759302145507,
+      "own_securities": 0.17479460232262575,
+      "business": 0.201747934603047,
+      "renovation": 0.1456362007461053,
+      "lend_family": 0.11092456803211002,
+      "gold": 0.05312076408156107
+     },
+     "path": {
+      "remit_crypto": 0.4265457274996309,
+      "remit_mule": 0.2797508430235798,
+      "cash_handover": 0.16326166906464343,
+      "liquidate_transfer": 0.130441760412146
+     },
+     "coaching": {
+      "none": 0.08657142226688161,
+      "scripted": 0.6643889608767629,
+      "live_phone": 0.24903961685635545
+     },
+     "secrecy": {
+      "no": 0.468255090914739,
+      "yes": 0.5317449090852611
+     },
+     "fake_docs": {
+      "no": 0.9131191753246857,
+      "yes": 0.08688082467531422
+     },
+     "accomplice": {
+      "no": 0.9319785843100684,
+      "yes": 0.0680214156899316
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.1347310692959813,
+      "house": 0.19360684267235298,
+      "lend_family": 0.21217488247151747,
+      "renovation": 0.24327314168414538,
+      "medical": 0.12516919855805284,
+      "gold": 0.09104486531795002
+     },
+     "path": {
+      "remit_mule": 0.4441873744324474,
+      "cash_handover": 0.10102868647887507,
+      "cash_gold": 0.03435905814412097,
+      "liquidate_transfer": 0.4204248809445565
+     },
+     "coaching": {
+      "scripted": 0.3572693469703928,
+      "live_phone": 0.6427306530296071
+     },
+     "secrecy": {
+      "no": 0.16289263571904586,
+      "yes": 0.8371073642809541
+     },
+     "fake_docs": {
+      "no": 0.931263414527031,
+      "yes": 0.068736585472969
+     },
+     "accomplice": {
+      "no": 0.9392698142010455,
+      "yes": 0.06073018579895447
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.4264987836193239,
+      "medical": 0.21542406351690463,
+      "business": 0.35807715286377145
+     },
+     "path": {
+      "remit_mule": 0.0967092923423191,
+      "cash_handover": 0.9032907076576808
+     },
+     "coaching": {
+      "none": 0.08505211182708464,
+      "scripted": 0.7737855868342066,
+      "live_phone": 0.1411623013387087
+     },
+     "secrecy": {
+      "no": 0.45362830986094094,
+      "yes": 0.546371690139059
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.06604072456765583,
+      "business": 0.42760129871241115,
+      "lend_family": 0.506357976719933
+     },
+     "path": {
+      "remit_mule": 0.27841173815671355,
+      "cash_handover": 0.7215882618432865
+     },
+     "coaching": {
+      "none": 0.10830374322290635,
+      "scripted": 0.8031789162390073,
+      "live_phone": 0.08851734053808633
+     },
+     "secrecy": {
+      "no": 0.6339092442329993,
+      "yes": 0.36609075576700073
+     },
+     "fake_docs": {
+      "no": 0.8611652288801366,
+      "yes": 0.1388347711198635
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.08550423169876645,
+      "lend_family": 0.9144957683012335
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.19714934201539058,
+      "live_phone": 0.8028506579846094
+     },
+     "secrecy": {
+      "no": 0.5049696347718865,
+      "yes": 0.4950303652281135
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.19051911427950802,
+      "house": 0.14430179472981577,
+      "renovation": 0.21509898316102777,
+      "medical": 0.18026157232760215,
+      "gold": 0.26981853550204626
+     },
+     "path": {
+      "cash_handover": 0.6436500353747849,
+      "cash_gold": 0.35634996462521495
+     },
+     "coaching": {
+      "scripted": 0.6435401177022729,
+      "live_phone": 0.356459882297727
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.793221204339494,
+      "yes": 0.2067787956605061
+     },
+     "accomplice": {
+      "no": 0.859706978335254,
+      "yes": 0.14029302166474605
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5999999999999999,
+      "medical": 0.19999999999999998,
+      "renovation": 0.19999999999999998
+     },
+     "path": {
+      "cash_handover": 0.7,
+      "cash_gold": 0.3
+     },
+     "coaching": {
+      "scripted": 0.6,
+      "live_phone": 0.4
+     },
+     "secrecy": {
+      "no": 0.3,
+      "yes": 0.7
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.8999999999999999,
+      "yes": 0.10000000000000003
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 5,
+   "injected": [
+    "split_withdrawal"
+   ],
+   "mix": {
+    "invest_group": 0.19112349260234787,
+    "romance_invest": 0.07119350099437456,
+    "crypto_invest": 0.23299691234522585,
+    "fake_official": 0.03534429127380298,
+    "fake_relative": 0.05695480079549965,
+    "fake_job_loan": 0.07119350099437456,
+    "fake_shopping": 0.07119350099437456,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.2
+   },
+   "mu": 0.0013297924968897023,
+   "mu_next": 0.0012340265010671273,
+   "complaint_cost": 2.0,
+   "train_seconds": 12.613249063491821,
+   "pre": {
+    "victim_saved_rate": 0.4925925925925926,
+    "victim_loss_share": 0.2476538676292938,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.113333333333333
+   },
+   "post": {
+    "victim_saved_rate": 0.5666666666666667,
+    "victim_loss_share": 0.20560406409046353,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.95925925925926
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.37710931768158473,
+     "loss_wan": 28414.41398627065,
+     "satisfaction": 99.7576405116897,
+     "satisfaction_eligible": 99.49795583333334,
+     "intercepted_cases": 849,
+     "blocked_per_year": 450.0,
+     "false_reports_per_year": 450.0,
+     "complaints_per_year": 5164.354257596877,
+     "very_unhappy_per_year": 4350.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 244.26974423153837,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.33793103448275863,
+       "loss_wan": 11668.327549996087,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.5714285714285714,
+       "loss_wan": 999.2921148895778,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.19696969696969696,
+       "loss_wan": 3215.601538229108,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.5,
+       "loss_wan": 1214.760570671691,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.6541353383458647,
+       "loss_wan": 428.78977567170995,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.2184873949579832,
+       "loss_wan": 8537.658505622334,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.45112781954887216,
+       "loss_wan": 2349.98393119014,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "REMIND_INVEST": 0.3947175348495965,
+      "RELEASE": 0.30007336757153336,
+      "CHECK_PAYEE": 0.30594277329420394,
+      "CHECK_HISTORY": 0.5583272193690388,
+      "ASK_CASH_USE": 0.15260454878943508,
+      "SMALL_TALK": 0.30227439471753487,
+      "EXPLAIN_ROUTINE": 0.2978723404255319,
+      "CALLBACK_VERIFY": 0.41232575201760824,
+      "REPORT": 0.6573734409391049,
+      "ASK_KNOW_PAYEE": 0.6573734409391049,
+      "ASK_PURPOSE": 0.4944974321349963,
+      "CALL_CONTACT": 0.14159941305942772,
+      "ASK_SECRECY": 0.0359501100513573,
+      "CALL_SUPERVISOR": 0.008070432868672046,
+      "ASK_INVEST_GROUP": 0.0007336757153338225
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.4600185282401754,
+      "REMIND_INVEST": 0.5936010553638209,
+      "CHECK_PAYEE": 0.007458333333332125,
+      "CHECK_HISTORY": 0.44274593978624793,
+      "ASK_SECRECY": 0.0009583333333331781,
+      "ASK_CASH_USE": 0.0037222222222216194,
+      "SMALL_TALK": 0.011041666666664878,
+      "EXPLAIN_ROUTINE": 0.054944419445685504,
+      "CALL_CONTACT": 0.0031388888888883807,
+      "CALL_SUPERVISOR": 0.00030555555555550606,
+      "CALLBACK_VERIFY": 0.013749999999997773,
+      "RELEASE": 0.9983194444444448,
+      "REPORT": 8.333333333331983e-05
+     }
+    },
+    "B": {
+     "success_rate": 0.4801393728222996,
+     "loss_wan": 31813.744040796537,
+     "satisfaction": 99.77391296539341,
+     "satisfaction_eligible": 99.47496166666667,
+     "intercepted_cases": 746,
+     "blocked_per_year": 450.0,
+     "false_reports_per_year": 450.0,
+     "complaints_per_year": 4549.862104888542,
+     "very_unhappy_per_year": 2925.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 244.8059871068946,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.32786885245901637,
+       "loss_wan": 7808.150283730565,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.6576576576576577,
+       "loss_wan": 7219.005098865402,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.2702702702702703,
+       "loss_wan": 3276.696026120752,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.40860215053763443,
+       "loss_wan": 564.7507299289636,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.13043478260869565,
+       "loss_wan": 1181.7261108579658,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.4189189189189189,
+       "loss_wan": 635.5850869506406,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.6774193548387096,
+       "loss_wan": 278.2862936685769,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.22,
+       "loss_wan": 7690.814423422982,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.34408602150537637,
+       "loss_wan": 1161.0582993695282,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9155405405405406,
+       "loss_wan": 1997.6716878811296,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "REMIND_INVEST": 0.5331010452961672,
+      "CHECK_PAYEE": 0.2557491289198606,
+      "CHECK_HISTORY": 0.6689895470383276,
+      "ASK_CASH_USE": 0.1289198606271777,
+      "SMALL_TALK": 0.24878048780487805,
+      "CALLBACK_VERIFY": 0.35121951219512193,
+      "REPORT": 0.7337979094076655,
+      "EXPLAIN_ROUTINE": 0.27526132404181186,
+      "ASK_KNOW_PAYEE": 0.5289198606271777,
+      "ASK_PURPOSE": 0.6027874564459931,
+      "CALL_CONTACT": 0.10871080139372823,
+      "RELEASE": 0.4146341463414634,
+      "ASK_SECRECY": 0.03205574912891986,
+      "CALL_SUPERVISOR": 0.005574912891986063
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.467962735196496,
+      "REMIND_INVEST": 0.6005453998132658,
+      "CHECK_PAYEE": 0.007319444444443259,
+      "CHECK_HISTORY": 0.44146818700722,
+      "ASK_SECRECY": 0.0010277777777776113,
+      "ASK_CASH_USE": 0.003277777777777247,
+      "SMALL_TALK": 0.013458333333331154,
+      "EXPLAIN_ROUTINE": 0.0570277527790185,
+      "CALL_CONTACT": 0.0028194444444439876,
+      "CALL_SUPERVISOR": 0.0005694444444443522,
+      "CALLBACK_VERIFY": 0.014597222222219859,
+      "RELEASE": 0.9980833333333337,
+      "REPORT": 8.333333333331983e-05
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.20666666666666667,
+    "fake_relative": 0.5533333333333333,
+    "fake_bank_insider": 0.2833333333333333,
+    "romance_invest": 0.48,
+    "fake_job_loan": 0.77,
+    "fake_shopping": 0.6733333333333333,
+    "crypto_invest": 0.35333333333333333,
+    "split_withdrawal": 0.3,
+    "invest_group": 0.2733333333333333
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.1382769738583774,
+      "gold": 0.0689090935765174,
+      "renovation": 0.2937086073290116,
+      "lend_family": 0.146388937654198,
+      "business": 0.12007694659698535,
+      "house": 0.13060171775285895,
+      "medical": 0.05942100929330949,
+      "own_securities": 0.0426167139387418
+     },
+     "path": {
+      "remit_mule": 0.3067603633660267,
+      "cash_handover": 0.21252894430805064,
+      "cash_gold": 0.12556102544712563,
+      "liquidate_transfer": 0.355149666878797
+     },
+     "coaching": {
+      "none": 0.08269333455856634,
+      "scripted": 0.6209797045289707,
+      "live_phone": 0.296326960912463
+     },
+     "secrecy": {
+      "no": 0.6003040154979014,
+      "yes": 0.3996959845020986
+     },
+     "fake_docs": {
+      "no": 0.9339330774225539,
+      "yes": 0.06606692257744615
+     },
+     "accomplice": {
+      "no": 0.955004056377524,
+      "yes": 0.04499594362247596
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.375175412531804,
+      "lend_family": 0.29751072583658833,
+      "medical": 0.10735280522545682,
+      "business": 0.102176324140339,
+      "renovation": 0.11778473226581188
+     },
+     "path": {
+      "remit_mule": 0.24171118154790008,
+      "remit_crypto": 0.06758963655178524,
+      "cash_handover": 0.527912170822777,
+      "liquidate_transfer": 0.16278701107753762
+     },
+     "coaching": {
+      "none": 0.06435189930025813,
+      "scripted": 0.7340110423156233,
+      "live_phone": 0.20163705838411855
+     },
+     "secrecy": {
+      "no": 0.4005268354113504,
+      "yes": 0.5994731645886495
+     },
+     "fake_docs": {
+      "no": 0.9187305903895209,
+      "yes": 0.08126940961047902
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.2612288064763603,
+      "own_securities": 0.16568202845737806,
+      "business": 0.26741629808333806,
+      "renovation": 0.14317695025675095,
+      "lend_family": 0.10601613289740552,
+      "gold": 0.05647978382876718
+     },
+     "path": {
+      "remit_crypto": 0.38498859006797015,
+      "remit_mule": 0.3448210136679817,
+      "cash_handover": 0.13528951432927327,
+      "liquidate_transfer": 0.13490088193477492
+     },
+     "coaching": {
+      "none": 0.0749517371035869,
+      "scripted": 0.6380634518316948,
+      "live_phone": 0.2869848110647184
+     },
+     "secrecy": {
+      "no": 0.5192005536401744,
+      "yes": 0.48079944635982563
+     },
+     "fake_docs": {
+      "no": 0.9353501029897081,
+      "yes": 0.06464989701029195
+     },
+     "accomplice": {
+      "no": 0.9422025297620091,
+      "yes": 0.05779747023799095
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.11691730250642325,
+      "house": 0.21683130935453457,
+      "lend_family": 0.19282152272051056,
+      "renovation": 0.24806571105023364,
+      "medical": 0.13085570578144365,
+      "gold": 0.09450844858685434
+     },
+     "path": {
+      "remit_mule": 0.37703888029538185,
+      "cash_handover": 0.08662839592865901,
+      "cash_gold": 0.030138562872490598,
+      "liquidate_transfer": 0.5061941609034686
+     },
+     "coaching": {
+      "scripted": 0.36923755320837953,
+      "live_phone": 0.6307624467916204
+     },
+     "secrecy": {
+      "no": 0.214809569749645,
+      "yes": 0.7851904302503551
+     },
+     "fake_docs": {
+      "no": 0.9331404709461995,
+      "yes": 0.06685952905380049
+     },
+     "accomplice": {
+      "no": 0.9442552828786287,
+      "yes": 0.05574471712137131
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.3288469428723809,
+      "medical": 0.18910392197584633,
+      "business": 0.4820491351517729
+     },
+     "path": {
+      "remit_mule": 0.07573179018820396,
+      "cash_handover": 0.9242682098117961
+     },
+     "coaching": {
+      "none": 0.06412364283633931,
+      "scripted": 0.8086534623951611,
+      "live_phone": 0.12722289476849954
+     },
+     "secrecy": {
+      "no": 0.4729830064086343,
+      "yes": 0.5270169935913658
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.05306449321794661,
+      "business": 0.4423616024376387,
+      "lend_family": 0.5045739043444147
+     },
+     "path": {
+      "remit_mule": 0.20082143473205705,
+      "cash_handover": 0.799178565267943
+     },
+     "coaching": {
+      "none": 0.08554535826151227,
+      "scripted": 0.8383361803825714,
+      "live_phone": 0.07611846135591642
+     },
+     "secrecy": {
+      "no": 0.6024737661468949,
+      "yes": 0.3975262338531052
+     },
+     "fake_docs": {
+      "no": 0.8691482296343278,
+      "yes": 0.13085177036567225
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.06342194242024425,
+      "lend_family": 0.9365780575797558
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.14264408463773895,
+      "live_phone": 0.8573559153622611
+     },
+     "secrecy": {
+      "no": 0.524894530342823,
+      "yes": 0.4751054696571771
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.1757267002003473,
+      "house": 0.12877340695293657,
+      "renovation": 0.24023695058244823,
+      "medical": 0.1506417342829654,
+      "gold": 0.30462120798130243
+     },
+     "path": {
+      "cash_handover": 0.6892222711906227,
+      "cash_gold": 0.31077772880937726
+     },
+     "coaching": {
+      "scripted": 0.6692118788350643,
+      "live_phone": 0.3307881211649357
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.8168940603840421,
+      "yes": 0.18310593961595784
+     },
+     "accomplice": {
+      "no": 0.8791228981058598,
+      "yes": 0.12087710189414018
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5724308806129069,
+      "medical": 0.20964976937832264,
+      "renovation": 0.21791935000877038
+     },
+     "path": {
+      "cash_handover": 0.6228190998801388,
+      "cash_gold": 0.3771809001198611
+     },
+     "coaching": {
+      "scripted": 0.7285642673813845,
+      "live_phone": 0.2714357326186156
+     },
+     "secrecy": {
+      "no": 0.28395582255527135,
+      "yes": 0.7160441774447287
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9265748681613741,
+      "yes": 0.07342513183862574
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 6,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.22515918306577967,
+    "romance_invest": 0.08387179569200291,
+    "crypto_invest": 0.2744895131738277,
+    "fake_official": 0.04163848013078159,
+    "fake_relative": 0.06709743655360233,
+    "fake_job_loan": 0.08387179569200291,
+    "fake_shopping": 0.08387179569200291,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.07
+   },
+   "mu": 0.0012340265010671273,
+   "mu_next": 0.0010436092738921765,
+   "complaint_cost": 2.350468607631286,
+   "train_seconds": 12.536788940429688,
+   "pre": {
+    "victim_saved_rate": 0.5585185185185185,
+    "victim_loss_share": 0.21651717232658352,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.888148148148148
+   },
+   "post": {
+    "victim_saved_rate": 0.4837037037037037,
+    "victim_loss_share": 0.23803489778093495,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.310370370370371
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.3602347762289068,
+     "loss_wan": 25600.567356175205,
+     "satisfaction": 99.8504972403116,
+     "satisfaction_eligible": 99.62720916666666,
+     "intercepted_cases": 872,
+     "blocked_per_year": 1350.0,
+     "false_reports_per_year": 1350.0,
+     "complaints_per_year": 3863.0692804178625,
+     "very_unhappy_per_year": 4575.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 221.79369505483055,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.30344827586206896,
+       "loss_wan": 9160.491815466892,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.5488721804511278,
+       "loss_wan": 947.7298717185469,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.19696969696969696,
+       "loss_wan": 3137.52085548708,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.4716981132075472,
+       "loss_wan": 1060.6765811900536,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.6691729323308271,
+       "loss_wan": 412.1345754116598,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.20448179271708683,
+       "loss_wan": 8541.51815880893,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.45864661654135336,
+       "loss_wan": 2340.4954980920434,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.4937637564196625,
+      "RELEASE": 0.3008070432868672,
+      "CHECK_PAYEE": 0.49229640498899485,
+      "CHECK_HISTORY": 0.3602347762289068,
+      "SMALL_TALK": 0.289068231841526,
+      "CALL_CONTACT": 0.22964049889948643,
+      "CALLBACK_VERIFY": 0.30300807043286865,
+      "REPORT": 0.6757153338224505,
+      "ASK_KNOW_PAYEE": 0.7079970652971387,
+      "ASK_INVEST_GROUP": 0.07850330154071901,
+      "ASK_CASH_USE": 0.03008070432868672,
+      "EXPLAIN_ROUTINE": 0.13939838591342626,
+      "REMIND_INVEST": 0.09391049156272928,
+      "CALL_SUPERVISOR": 0.00293470286133529,
+      "ASK_SECRECY": 0.022010271460014674,
+      "CHECK_CRYPTO": 0.001467351430667645
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.6243591674582432,
+      "REMIND_INVEST": 0.36940117577444964,
+      "CHECK_PAYEE": 0.03469431528423009,
+      "CHECK_HISTORY": 0.06301263478491735,
+      "CHECK_CRYPTO": 0.00034722222222216597,
+      "ASK_INVEST_GROUP": 0.000847222222222085,
+      "ASK_SECRECY": 0.0006111111111110121,
+      "ASK_CASH_USE": 0.0005694444444443522,
+      "SMALL_TALK": 0.014999925003747383,
+      "EXPLAIN_ROUTINE": 0.04188753895637817,
+      "CALL_CONTACT": 0.00177777777777749,
+      "CALL_SUPERVISOR": 0.0002083333333332996,
+      "CALLBACK_VERIFY": 0.005958333333332368,
+      "RELEASE": 0.9988472222222224,
+      "REPORT": 0.0002499999999999595
+     }
+    },
+    "B": {
+     "success_rate": 0.4857142857142857,
+     "loss_wan": 31769.77012248401,
+     "satisfaction": 99.8376861448247,
+     "satisfaction_eligible": 99.65323916666667,
+     "intercepted_cases": 738,
+     "blocked_per_year": 900.0,
+     "false_reports_per_year": 900.0,
+     "complaints_per_year": 4047.7680291670754,
+     "very_unhappy_per_year": 3825.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 222.25932032565032,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.28524590163934427,
+       "loss_wan": 5024.177211763795,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.6576576576576577,
+       "loss_wan": 8305.699592072237,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.25675675675675674,
+       "loss_wan": 2935.2620809806886,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.5053763440860215,
+       "loss_wan": 691.0022958496721,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.30434782608695654,
+       "loss_wan": 4020.311837516644,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.3918918918918919,
+       "loss_wan": 572.9172127077329,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.7096774193548387,
+       "loss_wan": 301.62365041429615,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.22,
+       "loss_wan": 4815.062977941848,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.3978494623655914,
+       "loss_wan": 1315.8401398703536,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9121621621621622,
+       "loss_wan": 3787.8731233667786,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.5407665505226481,
+      "CHECK_HISTORY": 0.4480836236933798,
+      "ASK_CASH_USE": 0.03205574912891986,
+      "SMALL_TALK": 0.3742160278745645,
+      "CALL_CONTACT": 0.1916376306620209,
+      "CALLBACK_VERIFY": 0.2480836236933798,
+      "REPORT": 0.7177700348432056,
+      "ASK_KNOW_PAYEE": 0.5560975609756098,
+      "ASK_PURPOSE": 0.5923344947735192,
+      "EXPLAIN_ROUTINE": 0.2,
+      "RELEASE": 0.43902439024390244,
+      "ASK_INVEST_GROUP": 0.0627177700348432,
+      "REMIND_INVEST": 0.267595818815331,
+      "CALL_SUPERVISOR": 0.005574912891986063,
+      "ASK_SECRECY": 0.018815331010452963,
+      "CHECK_CRYPTO": 0.0020905923344947735
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.6250814021798408,
+      "REMIND_INVEST": 0.3754425966200716,
+      "CHECK_PAYEE": 0.03409708056263292,
+      "CHECK_HISTORY": 0.0632210514474176,
+      "CHECK_CRYPTO": 0.00033333333333327933,
+      "ASK_INVEST_GROUP": 0.001194444444444251,
+      "ASK_SECRECY": 0.000736111111110992,
+      "ASK_CASH_USE": 0.0007777777777776519,
+      "SMALL_TALK": 0.01683326666999711,
+      "EXPLAIN_ROUTINE": 0.04269305284735013,
+      "CALL_CONTACT": 0.0020277777777774494,
+      "CALL_SUPERVISOR": 0.00047222222222214575,
+      "CALLBACK_VERIFY": 0.006763888888887793,
+      "RELEASE": 0.998527777777778,
+      "REPORT": 0.00016666666666663966
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "fake_official": 0.22666666666666666,
+    "fake_relative": 0.6833333333333333,
+    "fake_bank_insider": 0.2633333333333333,
+    "romance_invest": 0.45,
+    "fake_job_loan": 0.7733333333333333,
+    "fake_shopping": 0.8166666666666667,
+    "crypto_invest": 0.33,
+    "split_withdrawal": 0.8266666666666667,
+    "invest_group": 0.27666666666666667
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.12259504667661841,
+      "gold": 0.061864718490625636,
+      "renovation": 0.28091815606738074,
+      "lend_family": 0.12808100635833064,
+      "business": 0.15510701767894208,
+      "house": 0.1513710729870387,
+      "medical": 0.05916694820880105,
+      "own_securities": 0.04089603353226278
+     },
+     "path": {
+      "remit_mule": 0.3021507974800526,
+      "cash_handover": 0.14693165435890063,
+      "cash_gold": 0.102593637724027,
+      "liquidate_transfer": 0.44832391043701986
+     },
+     "coaching": {
+      "none": 0.07088019176739525,
+      "scripted": 0.6850887626346424,
+      "live_phone": 0.24403104559796235
+     },
+     "secrecy": {
+      "no": 0.46615284437488724,
+      "yes": 0.5338471556251128
+     },
+     "fake_docs": {
+      "no": 0.9294004924558997,
+      "yes": 0.07059950754410031
+     },
+     "accomplice": {
+      "no": 0.9534880627416206,
+      "yes": 0.04651193725837949
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.368230084627792,
+      "lend_family": 0.28290728627809136,
+      "medical": 0.10872266459294778,
+      "business": 0.11109017715692827,
+      "renovation": 0.1290497873442405
+     },
+     "path": {
+      "remit_mule": 0.20224909191835758,
+      "remit_crypto": 0.06071194805364345,
+      "cash_handover": 0.6190312631857277,
+      "liquidate_transfer": 0.11800769684227123
+     },
+     "coaching": {
+      "none": 0.06382297344687848,
+      "scripted": 0.715595336479524,
+      "live_phone": 0.22058169007359751
+     },
+     "secrecy": {
+      "no": 0.4222678702949705,
+      "yes": 0.5777321297050296
+     },
+     "fake_docs": {
+      "no": 0.9210027449265562,
+      "yes": 0.07899725507344381
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.23186247650533454,
+      "own_securities": 0.14518452786937863,
+      "business": 0.3450294211576,
+      "renovation": 0.13744122329617575,
+      "lend_family": 0.08813957981110718,
+      "gold": 0.052342771360403925
+     },
+     "path": {
+      "remit_crypto": 0.3563811437220961,
+      "remit_mule": 0.3097856387396962,
+      "cash_handover": 0.14974064860515807,
+      "liquidate_transfer": 0.18409256893304957
+     },
+     "coaching": {
+      "none": 0.07453663112479265,
+      "scripted": 0.560284876488603,
+      "live_phone": 0.3651784923866045
+     },
+     "secrecy": {
+      "no": 0.5649165083755703,
+      "yes": 0.4350834916244298
+     },
+     "fake_docs": {
+      "no": 0.9443238371269314,
+      "yes": 0.055676162873068584
+     },
+     "accomplice": {
+      "no": 0.9290645939050116,
+      "yes": 0.07093540609498843
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.11406281816212832,
+      "house": 0.2007206498041161,
+      "lend_family": 0.21149967730750296,
+      "renovation": 0.2625648605759815,
+      "medical": 0.12421795173421887,
+      "gold": 0.08693404241605238
+     },
+     "path": {
+      "remit_mule": 0.27843542571313007,
+      "cash_handover": 0.07584649646301204,
+      "cash_gold": 0.02786655893194069,
+      "liquidate_transfer": 0.6178515188919173
+     },
+     "coaching": {
+      "scripted": 0.3964418285431996,
+      "live_phone": 0.6035581714568005
+     },
+     "secrecy": {
+      "no": 0.2530441008104221,
+      "yes": 0.7469558991895778
+     },
+     "fake_docs": {
+      "no": 0.9326770562880444,
+      "yes": 0.06732294371195555
+     },
+     "accomplice": {
+      "no": 0.9483940894546902,
+      "yes": 0.05160591054530988
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.3130691692410935,
+      "medical": 0.20306655446896033,
+      "business": 0.4838642762899461
+     },
+     "path": {
+      "remit_mule": 0.057205177039265975,
+      "cash_handover": 0.942794822960734
+     },
+     "coaching": {
+      "none": 0.0593314939354903,
+      "scripted": 0.8424392841927173,
+      "live_phone": 0.09822922187179241
+     },
+     "secrecy": {
+      "no": 0.5791117243793573,
+      "yes": 0.4208882756206427
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.04873286383744955,
+      "business": 0.4925404472695309,
+      "lend_family": 0.45872668889301954
+     },
+     "path": {
+      "remit_mule": 0.13356683964763888,
+      "cash_handover": 0.8664331603523611
+     },
+     "coaching": {
+      "none": 0.06625099073427419,
+      "scripted": 0.8681844579593628,
+      "live_phone": 0.06556455130636306
+     },
+     "secrecy": {
+      "no": 0.5820225868321599,
+      "yes": 0.4179774131678401
+     },
+     "fake_docs": {
+      "no": 0.9021320566401945,
+      "yes": 0.09786794335980549
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.04478261348418924,
+      "lend_family": 0.9552173865158107
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.11974359066429527,
+      "live_phone": 0.8802564093357048
+     },
+     "secrecy": {
+      "no": 0.5630713708144501,
+      "yes": 0.43692862918555
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.16659448460683846,
+      "house": 0.12176849578025423,
+      "renovation": 0.2573457227508714,
+      "medical": 0.13367628214115904,
+      "gold": 0.32061501472087683
+     },
+     "path": {
+      "cash_handover": 0.646229702938532,
+      "cash_gold": 0.35377029706146795
+     },
+     "coaching": {
+      "scripted": 0.6657619402341297,
+      "live_phone": 0.33423805976587034
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.8417216066542412,
+      "yes": 0.15827839334575874
+     },
+     "accomplice": {
+      "no": 0.8583860233934781,
+      "yes": 0.14161397660652192
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5621956350566165,
+      "medical": 0.18564054912907516,
+      "renovation": 0.2521638158143083
+     },
+     "path": {
+      "cash_handover": 0.4377409295113787,
+      "cash_gold": 0.5622590704886213
+     },
+     "coaching": {
+      "scripted": 0.8050208856054326,
+      "live_phone": 0.1949791143945673
+     },
+     "secrecy": {
+      "no": 0.3245798875331759,
+      "yes": 0.6754201124668241
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9257410729995378,
+      "yes": 0.07425892700046226
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.4,
+      "business": 0.29999999999999993,
+      "medical": 0.29999999999999993
+     },
+     "path": {
+      "remit_mule": 0.8,
+      "liquidate_transfer": 0.2
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5,
+      "yes": 0.5
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 7,
+   "injected": [
+    "deepfake_video"
+   ],
+   "mix": {
+    "invest_group": 0.17279658235280765,
+    "romance_invest": 0.06436672692642083,
+    "crypto_invest": 0.21065474266828635,
+    "fake_official": 0.0319551126585068,
+    "fake_relative": 0.05149338154113667,
+    "fake_job_loan": 0.06436672692642083,
+    "fake_shopping": 0.06436672692642083,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.07,
+    "deepfake_video": 0.2
+   },
+   "mu": 0.0010436092738921765,
+   "mu_next": 0.0009831306881201893,
+   "complaint_cost": 2.0663095640289884,
+   "train_seconds": 12.510495901107788,
+   "pre": {
+    "victim_saved_rate": 0.4726666666666667,
+    "victim_loss_share": 0.2732648740213462,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.362666666666667
+   },
+   "post": {
+    "victim_saved_rate": 0.5313333333333333,
+    "victim_loss_share": 0.2561391057928451,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.984666666666667
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.3162142333088775,
+     "loss_wan": 26271.752170382275,
+     "satisfaction": 99.74259838011572,
+     "satisfaction_eligible": 99.28533916666666,
+     "intercepted_cases": 932,
+     "blocked_per_year": 2250.0,
+     "false_reports_per_year": 2250.0,
+     "complaints_per_year": 7024.73766630272,
+     "very_unhappy_per_year": 6975.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 238.01364274494605,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.26436781609195403,
+       "loss_wan": 7958.039781302078,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.41353383458646614,
+       "loss_wan": 710.8491453199199,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.19696969696969696,
+       "loss_wan": 3565.779025991154,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.39622641509433965,
+       "loss_wan": 932.0314005472424,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.5714285714285714,
+       "loss_wan": 361.57927995660634,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.23529411764705882,
+       "loss_wan": 11280.832356030134,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.3458646616541353,
+       "loss_wan": 1462.6411812351353,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.5319148936170213,
+      "RELEASE": 0.2421129860601614,
+      "CHECK_PAYEE": 0.4358033749082905,
+      "CHECK_HISTORY": 0.41672780630961115,
+      "CHECK_CRYPTO": 0.12986060161408658,
+      "ASK_CASH_USE": 0.04768892149669846,
+      "SMALL_TALK": 0.1276595744680851,
+      "CALL_CONTACT": 0.30007336757153336,
+      "CALLBACK_VERIFY": 0.3690388848129127,
+      "REPORT": 0.7116654438738078,
+      "EXPLAIN_ROUTINE": 0.6353631694790902,
+      "ASK_KNOW_PAYEE": 0.7021276595744681,
+      "REQUEST_PROOF": 0.055025678650036686,
+      "REMIND_INVEST": 0.14159941305942772,
+      "ASK_SECRECY": 0.08584005869405723,
+      "CALL_SUPERVISOR": 0.02714600146735143,
+      "ASK_COMPANION": 0.010271460014673514,
+      "ASK_INVEST_GROUP": 0.015407190022010272
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.9227662012732687,
+      "ASK_COMPANION": 1.388888888888664e-05,
+      "REMIND_INVEST": 0.06884718889054435,
+      "CHECK_PAYEE": 0.025472222222218097,
+      "CHECK_HISTORY": 0.08015201531588839,
+      "CHECK_CRYPTO": 0.00694444444444332,
+      "ASK_INVEST_GROUP": 8.333333333331983e-05,
+      "ASK_SECRECY": 0.002111111111110769,
+      "ASK_CASH_USE": 0.002111111111110769,
+      "REQUEST_PROOF": 0.00030555555555550606,
+      "SMALL_TALK": 0.005888888888887936,
+      "EXPLAIN_ROUTINE": 0.4913788977217092,
+      "CALL_CONTACT": 0.0031388888888883807,
+      "CALL_SUPERVISOR": 0.000736111111110992,
+      "CALLBACK_VERIFY": 0.01024999999999834,
+      "RELEASE": 0.9976388888888893,
+      "REPORT": 0.0004166666666665992
+     }
+    },
+    "B": {
+     "success_rate": 0.45993031358885017,
+     "loss_wan": 33266.180068704394,
+     "satisfaction": 99.80425787037035,
+     "satisfaction_eligible": 99.44430333333334,
+     "intercepted_cases": 775,
+     "blocked_per_year": 900.0,
+     "false_reports_per_year": 900.0,
+     "complaints_per_year": 3695.647731458349,
+     "very_unhappy_per_year": 2775.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 238.14093201589915,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.32131147540983607,
+       "loss_wan": 7550.355826405498,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.5135135135135135,
+       "loss_wan": 5916.33511806074,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.25675675675675674,
+       "loss_wan": 3303.6937261039957,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.41935483870967744,
+       "loss_wan": 581.9749653807203,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.17391304347826086,
+       "loss_wan": 1919.8647828126932,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.4189189189189189,
+       "loss_wan": 638.8199435794844,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.5268817204301075,
+       "loss_wan": 212.0054013028663,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.284,
+       "loss_wan": 8257.744669322748,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.3548387096774194,
+       "loss_wan": 1476.6184262693396,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.8614864864864865,
+       "loss_wan": 3408.767209466314,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.3916376306620209,
+      "CHECK_HISTORY": 0.467595818815331,
+      "CHECK_CRYPTO": 0.1554006968641115,
+      "REQUEST_PROOF": 0.0445993031358885,
+      "SMALL_TALK": 0.12055749128919861,
+      "CALL_CONTACT": 0.24738675958188153,
+      "CALLBACK_VERIFY": 0.3128919860627178,
+      "REPORT": 0.735191637630662,
+      "ASK_KNOW_PAYEE": 0.554006968641115,
+      "ASK_PURPOSE": 0.6034843205574912,
+      "EXPLAIN_ROUTINE": 0.6829268292682927,
+      "RELEASE": 0.37770034843205574,
+      "ASK_SECRECY": 0.08989547038327526,
+      "ASK_CASH_USE": 0.046689895470383276,
+      "CALL_SUPERVISOR": 0.032752613240418116,
+      "REMIND_INVEST": 0.16376306620209058,
+      "ASK_INVEST_GROUP": 0.010452961672473868,
+      "ASK_COMPANION": 0.0132404181184669
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.9248911512757685,
+      "ASK_COMPANION": 1.388888888888664e-05,
+      "REMIND_INVEST": 0.06986109027880809,
+      "CHECK_PAYEE": 0.023666666666662835,
+      "CHECK_HISTORY": 0.08374920003998496,
+      "CHECK_CRYPTO": 0.007347222222221032,
+      "ASK_SECRECY": 0.000888888888888745,
+      "ASK_CASH_USE": 0.002263888888888522,
+      "REQUEST_PROOF": 0.0004583333333332591,
+      "SMALL_TALK": 0.00673611111111002,
+      "EXPLAIN_ROUTINE": 0.49150395605212627,
+      "CALL_CONTACT": 0.0028472222222217613,
+      "CALL_SUPERVISOR": 0.0002083333333332996,
+      "CALLBACK_VERIFY": 0.01190277777777585,
+      "RELEASE": 0.9989444444444446,
+      "REPORT": 0.00016666666666663966
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "deepfake_video": 0.48333333333333334,
+    "fake_official": 0.15666666666666668,
+    "fake_relative": 0.63,
+    "fake_bank_insider": 0.23666666666666666,
+    "romance_invest": 0.41,
+    "fake_job_loan": 0.75,
+    "fake_shopping": 0.7533333333333333,
+    "crypto_invest": 0.29333333333333333,
+    "split_withdrawal": 0.8033333333333333,
+    "invest_group": 0.24
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.11011293399285955,
+      "gold": 0.061190866163529874,
+      "renovation": 0.27220149761887363,
+      "lend_family": 0.133423038014959,
+      "business": 0.17512999733399298,
+      "house": 0.15300340111680344,
+      "medical": 0.05875026342086826,
+      "own_securities": 0.036188002338113305
+     },
+     "path": {
+      "remit_mule": 0.282886623578058,
+      "cash_handover": 0.19454902363031878,
+      "cash_gold": 0.11475031095805742,
+      "liquidate_transfer": 0.40781404183356584
+     },
+     "coaching": {
+      "none": 0.06773246491244936,
+      "scripted": 0.6909856139116772,
+      "live_phone": 0.24128192117587333
+     },
+     "secrecy": {
+      "no": 0.5954356869287413,
+      "yes": 0.4045643130712586
+     },
+     "fake_docs": {
+      "no": 0.9326300737420978,
+      "yes": 0.06736992625790222
+     },
+     "accomplice": {
+      "no": 0.9571673087568056,
+      "yes": 0.042832691243194596
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.32140694992846064,
+      "lend_family": 0.3168506956249014,
+      "medical": 0.08892699176774531,
+      "business": 0.1072638530968983,
+      "renovation": 0.16555150958199427
+     },
+     "path": {
+      "remit_mule": 0.14659796429832334,
+      "remit_crypto": 0.048422650367084166,
+      "cash_handover": 0.7099995109687206,
+      "liquidate_transfer": 0.09497987436587184
+     },
+     "coaching": {
+      "none": 0.05417486242806642,
+      "scripted": 0.7004819735714348,
+      "live_phone": 0.24534316400049874
+     },
+     "secrecy": {
+      "no": 0.5212549059389797,
+      "yes": 0.4787450940610202
+     },
+     "fake_docs": {
+      "no": 0.9283335630698212,
+      "yes": 0.07166643693017882
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.20831685602491057,
+      "own_securities": 0.13256928096430887,
+      "business": 0.4111585350144498,
+      "renovation": 0.12185212305318617,
+      "lend_family": 0.07657879443872384,
+      "gold": 0.0495244105044205
+     },
+     "path": {
+      "remit_crypto": 0.3073653080985746,
+      "remit_mule": 0.3377662492460629,
+      "cash_handover": 0.13348854077627528,
+      "liquidate_transfer": 0.22137990187908715
+     },
+     "coaching": {
+      "none": 0.06740478448235898,
+      "scripted": 0.5712662186714512,
+      "live_phone": 0.36132899684618985
+     },
+     "secrecy": {
+      "no": 0.62447603576825,
+      "yes": 0.3755239642317501
+     },
+     "fake_docs": {
+      "no": 0.9402444818905572,
+      "yes": 0.05975551810944283
+     },
+     "accomplice": {
+      "no": 0.9397869018777042,
+      "yes": 0.060213098122295826
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.10641786443462699,
+      "house": 0.20434510749145027,
+      "lend_family": 0.21619388077120125,
+      "renovation": 0.2817746396439458,
+      "medical": 0.11469990086159504,
+      "gold": 0.07656860679718062
+     },
+     "path": {
+      "remit_mule": 0.24422196836868218,
+      "cash_handover": 0.06565831163678536,
+      "cash_gold": 0.025317099802801033,
+      "liquidate_transfer": 0.6648026201917315
+     },
+     "coaching": {
+      "scripted": 0.33972653429321775,
+      "live_phone": 0.6602734657067821
+     },
+     "secrecy": {
+      "no": 0.3497863728676178,
+      "yes": 0.6502136271323822
+     },
+     "fake_docs": {
+      "no": 0.9387783151390623,
+      "yes": 0.06122168486093768
+     },
+     "accomplice": {
+      "no": 0.9503558174165253,
+      "yes": 0.049644182583474646
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.20483874303136637,
+      "medical": 0.0922673193826882,
+      "business": 0.7028939375859453
+     },
+     "path": {
+      "remit_mule": 0.04277032057133261,
+      "cash_handover": 0.9572296794286674
+     },
+     "coaching": {
+      "none": 0.061585686949283194,
+      "scripted": 0.8353288576573916,
+      "live_phone": 0.10308545539332502
+     },
+     "secrecy": {
+      "no": 0.5110495340568061,
+      "yes": 0.4889504659431939
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.03163479618362012,
+      "business": 0.7380128862918713,
+      "lend_family": 0.23035231752450855
+     },
+     "path": {
+      "remit_mule": 0.11048883230859244,
+      "cash_handover": 0.8895111676914075
+     },
+     "coaching": {
+      "none": 0.06095967688648447,
+      "scripted": 0.8740431335260472,
+      "live_phone": 0.06499718958746831
+     },
+     "secrecy": {
+      "no": 0.4814007177078349,
+      "yes": 0.5185992822921652
+     },
+     "fake_docs": {
+      "no": 0.8975765936506879,
+      "yes": 0.10242340634931206
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.03601416366977675,
+      "lend_family": 0.9639858363302233
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.09341107622942006,
+      "live_phone": 0.9065889237705799
+     },
+     "secrecy": {
+      "no": 0.5306453381550851,
+      "yes": 0.46935466184491487
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.16208001119105217,
+      "house": 0.09930048803386099,
+      "renovation": 0.2765214951907005,
+      "medical": 0.13865662571089535,
+      "gold": 0.32344137987349103
+     },
+     "path": {
+      "cash_handover": 0.6293215114117092,
+      "cash_gold": 0.3706784885882908
+     },
+     "coaching": {
+      "scripted": 0.6455416006862461,
+      "live_phone": 0.354458399313754
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.871382916128156,
+      "yes": 0.12861708387184406
+     },
+     "accomplice": {
+      "no": 0.889599925175641,
+      "yes": 0.11040007482435907
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5851245248985361,
+      "medical": 0.10691552809844275,
+      "renovation": 0.30795994700302115
+     },
+     "path": {
+      "cash_handover": 0.47087513949576165,
+      "cash_gold": 0.5291248605042382
+     },
+     "coaching": {
+      "scripted": 0.8138791618275119,
+      "live_phone": 0.1861208381724882
+     },
+     "secrecy": {
+      "no": 0.33374234461148033,
+      "yes": 0.6662576553885198
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9213029497462264,
+      "yes": 0.0786970502537736
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.3455138102645186,
+      "business": 0.3688600148249078,
+      "medical": 0.28562617491057346
+     },
+     "path": {
+      "remit_mule": 0.707766485727739,
+      "liquidate_transfer": 0.29223351427226096
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5337486079749777,
+      "yes": 0.4662513920250223
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 8,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.20683227281623948,
+    "romance_invest": 0.07704502162404919,
+    "crypto_invest": 0.2521473434968883,
+    "fake_official": 0.03824930151548542,
+    "fake_relative": 0.06163601729923936,
+    "fake_job_loan": 0.07704502162404919,
+    "fake_shopping": 0.07704502162404919,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.07,
+    "deepfake_video": 0.07
+   },
+   "mu": 0.0009831306881201893,
+   "mu_next": 0.0008245355631364034,
+   "complaint_cost": 3.3031928522340293,
+   "train_seconds": 12.693875074386597,
+   "pre": {
+    "victim_saved_rate": 0.5066666666666667,
+    "victim_loss_share": 0.27748489243318414,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.956666666666667
+   },
+   "post": {
+    "victim_saved_rate": 0.43733333333333335,
+    "victim_loss_share": 0.32635260109299224,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 5.152666666666667
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.33235509904622157,
+     "loss_wan": 25430.678879677303,
+     "satisfaction": 99.85882178550794,
+     "satisfaction_eligible": 99.53709833333333,
+     "intercepted_cases": 910,
+     "blocked_per_year": 2250.0,
+     "false_reports_per_year": 2250.0,
+     "complaints_per_year": 3222.7941052086235,
+     "very_unhappy_per_year": 2400.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 228.9169235913204,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.2850574712643678,
+       "loss_wan": 8971.513815695016,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.42857142857142855,
+       "loss_wan": 722.7272284717448,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.2727272727272727,
+       "loss_wan": 2726.4140679373913,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.44339622641509435,
+       "loss_wan": 979.9467405730153,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.5639097744360902,
+       "loss_wan": 327.3632342553494,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.22408963585434175,
+       "loss_wan": 9702.517847779138,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.39097744360902253,
+       "loss_wan": 2000.1959449656572,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.6023477622890683,
+      "RELEASE": 0.280997798972854,
+      "CHECK_PAYEE": 0.4966984592809978,
+      "CHECK_HISTORY": 0.38371239911958915,
+      "CHECK_CRYPTO": 0.4475421863536317,
+      "ASK_SOURCE_INTRO": 0.03521643433602348,
+      "REQUEST_PROOF": 0.07630227439471754,
+      "SMALL_TALK": 0.3690388848129127,
+      "EXPLAIN_ROUTINE": 0.7248716067498165,
+      "CALL_CONTACT": 0.1995597945707997,
+      "CALLBACK_VERIFY": 0.1401320616287601,
+      "REPORT": 0.7013939838591343,
+      "ASK_KNOW_PAYEE": 0.5077035950110051,
+      "REMIND_INVEST": 0.27586206896551724,
+      "ASK_INVEST_GROUP": 0.018341892883345562,
+      "ASK_CASH_USE": 0.0007336757153338225
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.2499999999999595,
+      "ASK_PURPOSE": 0.5674200977450662,
+      "REMIND_INVEST": 0.1437638888888656,
+      "CHECK_PAYEE": 0.036458329166869086,
+      "CHECK_HISTORY": 0.027749975001245427,
+      "CHECK_CRYPTO": 0.0749149750845676,
+      "ASK_SOURCE_INTRO": 0.00036111111111105266,
+      "REQUEST_PROOF": 0.0005277777777776923,
+      "SMALL_TALK": 0.013013884722428438,
+      "EXPLAIN_ROUTINE": 0.5664850882455208,
+      "CALL_CONTACT": 0.0017083333333330567,
+      "CALLBACK_VERIFY": 0.0033749999999994535,
+      "RELEASE": 0.9992361111111112,
+      "REPORT": 0.0004166666666665992
+     }
+    },
+    "B": {
+     "success_rate": 0.49477351916376305,
+     "loss_wan": 36528.14917929096,
+     "satisfaction": 99.88813037629369,
+     "satisfaction_eligible": 99.62302916666667,
+     "intercepted_cases": 725,
+     "blocked_per_year": 1350.0,
+     "false_reports_per_year": 1350.0,
+     "complaints_per_year": 2194.910542415166,
+     "very_unhappy_per_year": 1500.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 228.81255204948081,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.3442622950819672,
+       "loss_wan": 8473.536736531865,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.5495495495495496,
+       "loss_wan": 5689.072708066304,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.33783783783783783,
+       "loss_wan": 4270.790167551731,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.43010752688172044,
+       "loss_wan": 617.7906010167956,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.1956521739130435,
+       "loss_wan": 1907.796178377278,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.4864864864864865,
+       "loss_wan": 751.6161056070991,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.6129032258064516,
+       "loss_wan": 251.64659218978696,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.24,
+       "loss_wan": 5571.713847139087,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.3655913978494624,
+       "loss_wan": 1259.4001595378177,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.956081081081081,
+       "loss_wan": 7734.786083273228,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.45365853658536587,
+      "CHECK_HISTORY": 0.3797909407665505,
+      "CHECK_CRYPTO": 0.5860627177700348,
+      "ASK_SOURCE_INTRO": 0.04529616724738676,
+      "REQUEST_PROOF": 0.06759581881533101,
+      "SMALL_TALK": 0.34146341463414637,
+      "CALL_CONTACT": 0.18536585365853658,
+      "CALLBACK_VERIFY": 0.14912891986062718,
+      "REPORT": 0.6439024390243903,
+      "ASK_KNOW_PAYEE": 0.4229965156794425,
+      "EXPLAIN_ROUTINE": 0.7818815331010452,
+      "REMIND_INVEST": 0.20278745644599303,
+      "ASK_PURPOSE": 0.6815331010452962,
+      "RELEASE": 0.43205574912891986,
+      "ASK_INVEST_GROUP": 0.024390243902439025,
+      "ASK_SECRECY": 0.0013937282229965157
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.5664201852406915,
+      "REMIND_INVEST": 0.15063888888886448,
+      "CHECK_PAYEE": 0.03511109444527204,
+      "CHECK_HISTORY": 0.030694406946314357,
+      "CHECK_CRYPTO": 0.07694280285984534,
+      "ASK_SOURCE_INTRO": 0.00030555555555550606,
+      "ASK_INVEST_GROUP": 1.388888888888664e-05,
+      "REQUEST_PROOF": 0.000499999999999919,
+      "SMALL_TALK": 0.014138876389511569,
+      "EXPLAIN_ROUTINE": 0.5665267299134373,
+      "CALL_CONTACT": 0.0015277777777775304,
+      "CALLBACK_VERIFY": 0.0028333333333328743,
+      "RELEASE": 0.9995,
+      "REPORT": 0.0002499999999999595
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "deepfake_video": 0.5766666666666667,
+    "fake_official": 0.26666666666666666,
+    "fake_relative": 0.7466666666666667,
+    "fake_bank_insider": 0.39,
+    "romance_invest": 0.5766666666666667,
+    "fake_job_loan": 0.7333333333333333,
+    "fake_shopping": 0.7866666666666666,
+    "crypto_invest": 0.36666666666666664,
+    "split_withdrawal": 0.97,
+    "invest_group": 0.2966666666666667
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.08735903633132576,
+      "gold": 0.0614688516021763,
+      "renovation": 0.28459047808716775,
+      "lend_family": 0.12349023940785543,
+      "business": 0.1847268983417337,
+      "house": 0.17368571895508123,
+      "medical": 0.05184664737891581,
+      "own_securities": 0.032832129895744064
+     },
+     "path": {
+      "remit_mule": 0.26314839068584545,
+      "cash_handover": 0.21631999066694108,
+      "cash_gold": 0.12432235063442301,
+      "liquidate_transfer": 0.3962092680127906
+     },
+     "coaching": {
+      "none": 0.06167128943950597,
+      "scripted": 0.7440666117087343,
+      "live_phone": 0.19426209885175963
+     },
+     "secrecy": {
+      "no": 0.5841539237365455,
+      "yes": 0.4158460762634545
+     },
+     "fake_docs": {
+      "no": 0.9393491681723903,
+      "yes": 0.060650831827609615
+     },
+     "accomplice": {
+      "no": 0.9573862486445692,
+      "yes": 0.04261375135543076
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.3128323936842729,
+      "lend_family": 0.29703782607920765,
+      "medical": 0.08590870843112401,
+      "business": 0.11842310763310109,
+      "renovation": 0.1857979641722943
+     },
+     "path": {
+      "remit_mule": 0.07871828714426042,
+      "remit_crypto": 0.03308093972674191,
+      "cash_handover": 0.8223487197229814,
+      "liquidate_transfer": 0.06585205340601624
+     },
+     "coaching": {
+      "none": 0.04652361448408793,
+      "scripted": 0.7442544500760466,
+      "live_phone": 0.20922193543986534
+     },
+     "secrecy": {
+      "no": 0.4199260166182933,
+      "yes": 0.5800739833817067
+     },
+     "fake_docs": {
+      "no": 0.94668378290839,
+      "yes": 0.05331621709160999
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.14225276588762079,
+      "own_securities": 0.09988477787799091,
+      "business": 0.5345907245135154,
+      "renovation": 0.107613860364049,
+      "lend_family": 0.07326166271856159,
+      "gold": 0.042396208638262434
+     },
+     "path": {
+      "remit_crypto": 0.1997448866183294,
+      "remit_mule": 0.3743830367915286,
+      "cash_handover": 0.15585129578846138,
+      "liquidate_transfer": 0.27002078080168057
+     },
+     "coaching": {
+      "none": 0.06535342568322047,
+      "scripted": 0.6286742209555909,
+      "live_phone": 0.30597235336118866
+     },
+     "secrecy": {
+      "no": 0.5875662292880575,
+      "yes": 0.4124337707119426
+     },
+     "fake_docs": {
+      "no": 0.9349435250698043,
+      "yes": 0.06505647493019572
+     },
+     "accomplice": {
+      "no": 0.943042210080487,
+      "yes": 0.05695778991951307
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.09742801748306239,
+      "house": 0.2513832405345847,
+      "lend_family": 0.1856412342045559,
+      "renovation": 0.29171461040931806,
+      "medical": 0.1032985688049399,
+      "gold": 0.0705343285635391
+     },
+     "path": {
+      "remit_mule": 0.20409315830503943,
+      "cash_handover": 0.06461917722439756,
+      "cash_gold": 0.026175270179244495,
+      "liquidate_transfer": 0.7051123942913186
+     },
+     "coaching": {
+      "scripted": 0.29742770746281194,
+      "live_phone": 0.7025722925371881
+     },
+     "secrecy": {
+      "no": 0.38816067056960835,
+      "yes": 0.6118393294303917
+     },
+     "fake_docs": {
+      "no": 0.940158546853467,
+      "yes": 0.059841453146532914
+     },
+     "accomplice": {
+      "no": 0.9563177020766175,
+      "yes": 0.04368229792338256
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.18718176698296343,
+      "medical": 0.09502770237985601,
+      "business": 0.7177905306371806
+     },
+     "path": {
+      "remit_mule": 0.028531088662413853,
+      "cash_handover": 0.9714689113375862
+     },
+     "coaching": {
+      "none": 0.0637739652381142,
+      "scripted": 0.8239603188656106,
+      "live_phone": 0.11226571589627521
+     },
+     "secrecy": {
+      "no": 0.45298001414715305,
+      "yes": 0.5470199858528471
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.02897007130492425,
+      "business": 0.7273803844310271,
+      "lend_family": 0.2436495442640485
+     },
+     "path": {
+      "remit_mule": 0.10941379301876886,
+      "cash_handover": 0.8905862069812313
+     },
+     "coaching": {
+      "none": 0.05168743358591572,
+      "scripted": 0.8911663733235398,
+      "live_phone": 0.057146193090544514
+     },
+     "secrecy": {
+      "no": 0.5174909917163352,
+      "yes": 0.4825090082836648
+     },
+     "fake_docs": {
+      "no": 0.9098938228739122,
+      "yes": 0.09010617712608777
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.03336663035223253,
+      "lend_family": 0.9666333696477676
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.09233988112531609,
+      "live_phone": 0.9076601188746839
+     },
+     "secrecy": {
+      "no": 0.476028856061581,
+      "yes": 0.5239711439384189
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.10854686263768848,
+      "house": 0.07993728339676716,
+      "renovation": 0.22934141201701777,
+      "medical": 0.1025974530953518,
+      "gold": 0.47957698885317473
+     },
+     "path": {
+      "cash_handover": 0.5899146428395499,
+      "cash_gold": 0.41008535716045014
+     },
+     "coaching": {
+      "scripted": 0.6668958463818915,
+      "live_phone": 0.33310415361810847
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.8893443973987192,
+      "yes": 0.11065560260128092
+     },
+     "accomplice": {
+      "no": 0.8813458366885942,
+      "yes": 0.11865416331140587
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.5888234465713428,
+      "medical": 0.09606036208222356,
+      "renovation": 0.3151161913464338
+     },
+     "path": {
+      "cash_handover": 0.4472162034122338,
+      "cash_gold": 0.5527837965877662
+     },
+     "coaching": {
+      "scripted": 0.8152312001858837,
+      "live_phone": 0.18476879981411629
+     },
+     "secrecy": {
+      "no": 0.3303306721653236,
+      "yes": 0.6696693278346764
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9331706610534517,
+      "yes": 0.06682933894654822
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.2820151155626739,
+      "business": 0.5259881049591549,
+      "medical": 0.1919967794781712
+     },
+     "path": {
+      "remit_mule": 0.5750684616624483,
+      "liquidate_transfer": 0.4249315383375517
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.5902341281737096,
+      "yes": 0.4097658718262905
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 9,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.20683227281623948,
+    "romance_invest": 0.07704502162404919,
+    "crypto_invest": 0.2521473434968883,
+    "fake_official": 0.03824930151548542,
+    "fake_relative": 0.06163601729923936,
+    "fake_job_loan": 0.07704502162404919,
+    "fake_shopping": 0.07704502162404919,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.07,
+    "deepfake_video": 0.07
+   },
+   "mu": 0.0008245355631364034,
+   "mu_next": 0.0007270294748725327,
+   "complaint_cost": 2.422562132924445,
+   "train_seconds": 12.335866212844849,
+   "pre": {
+    "victim_saved_rate": 0.4246666666666667,
+    "victim_loss_share": 0.34563807625610254,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 5.161333333333333
+   },
+   "post": {
+    "victim_saved_rate": 0.47533333333333333,
+    "victim_loss_share": 0.30034623669452404,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 5.717333333333333
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.3448275862068966,
+     "loss_wan": 24073.714300524152,
+     "satisfaction": 99.80875325417756,
+     "satisfaction_eligible": 99.46604583333334,
+     "intercepted_cases": 893,
+     "blocked_per_year": 3600.0,
+     "false_reports_per_year": 3600.0,
+     "complaints_per_year": 5422.634827945036,
+     "very_unhappy_per_year": 5100.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 243.7134997520957,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.296551724137931,
+       "loss_wan": 9345.902480590305,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.47368421052631576,
+       "loss_wan": 778.9522990077924,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.21212121212121213,
+       "loss_wan": 2295.2118262583126,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.4716981132075472,
+       "loss_wan": 1015.9594345773199,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.631578947368421,
+       "loss_wan": 377.9423917315616,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.22128851540616246,
+       "loss_wan": 8461.723135487231,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.38345864661654133,
+       "loss_wan": 1798.0227328716485,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.5759354365370506,
+      "REMIND_INVEST": 0.7116654438738078,
+      "RELEASE": 0.293470286133529,
+      "CHECK_PAYEE": 0.4842259721203228,
+      "CHECK_HISTORY": 0.4871606749816581,
+      "SMALL_TALK": 0.3734409391049156,
+      "REPORT": 0.6903888481291269,
+      "ASK_KNOW_PAYEE": 0.5480557593543653,
+      "EXPLAIN_ROUTINE": 0.7248716067498165,
+      "CHECK_CRYPTO": 0.13793103448275862,
+      "ASK_SOURCE_INTRO": 0.08584005869405723,
+      "ASK_INVEST_GROUP": 0.01173881144534116,
+      "REQUEST_PROOF": 0.10051357300073367,
+      "CALL_CONTACT": 0.18048422597212033,
+      "CALLBACK_VERIFY": 0.16507703595011006,
+      "ASK_COMPANION": 0.0007336757153338225,
+      "ASK_CASH_USE": 0.0022010271460014674
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.3009711264436241,
+      "REMIND_INVEST": 0.9837916666666693,
+      "CHECK_PAYEE": 0.03813872223054886,
+      "CHECK_HISTORY": 0.31962694365274097,
+      "CHECK_CRYPTO": 0.003958333333332693,
+      "ASK_SOURCE_INTRO": 0.0014861111111108705,
+      "ASK_INVEST_GROUP": 0.0002777777777777328,
+      "REQUEST_PROOF": 0.0006249999999998987,
+      "SMALL_TALK": 0.01813882222555245,
+      "EXPLAIN_ROUTINE": 0.3744804030630937,
+      "CALL_CONTACT": 0.0016388888888886235,
+      "CALLBACK_VERIFY": 0.003777777777777166,
+      "RELEASE": 0.9986388888888891,
+      "REPORT": 0.0006666666666665587
+     }
+    },
+    "B": {
+     "success_rate": 0.4801393728222996,
+     "loss_wan": 31220.971402859086,
+     "satisfaction": 99.84808170313705,
+     "satisfaction_eligible": 99.57992833333333,
+     "intercepted_cases": 746,
+     "blocked_per_year": 1800.0,
+     "false_reports_per_year": 1800.0,
+     "complaints_per_year": 3616.173550522071,
+     "very_unhappy_per_year": 3000.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 243.42793840516302,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.3114754098360656,
+       "loss_wan": 7029.276774436094,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.5135135135135135,
+       "loss_wan": 4828.461189427341,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.40540540540540543,
+       "loss_wan": 4729.063621174755,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.40860215053763443,
+       "loss_wan": 604.3484761605832,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.30434782608695654,
+       "loss_wan": 3824.710603025093,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.43243243243243246,
+       "loss_wan": 603.2251321067112,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.6129032258064516,
+       "loss_wan": 266.57853869541526,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.208,
+       "loss_wan": 6207.487710478787,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.3118279569892473,
+       "loss_wan": 1083.7868594105723,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9628378378378378,
+       "loss_wan": 2044.0324979437082,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "CHECK_PAYEE": 0.627177700348432,
+      "CHECK_HISTORY": 0.6250871080139373,
+      "ASK_SOURCE_INTRO": 0.07735191637630662,
+      "REQUEST_PROOF": 0.09547038327526132,
+      "SMALL_TALK": 0.5066202090592334,
+      "CALL_CONTACT": 0.17212543554006968,
+      "CALLBACK_VERIFY": 0.1602787456445993,
+      "REPORT": 0.7456445993031359,
+      "CHECK_CRYPTO": 0.12473867595818815,
+      "ASK_PURPOSE": 0.537979094076655,
+      "EXPLAIN_ROUTINE": 0.7372822299651568,
+      "ASK_KNOW_PAYEE": 0.42717770034843205,
+      "REMIND_INVEST": 0.7547038327526132,
+      "RELEASE": 0.41672473867595816,
+      "ASK_INVEST_GROUP": 0.02578397212543554,
+      "ASK_COMPANION": 0.0013937282229965157,
+      "ASK_CASH_USE": 0.0006968641114982578,
+      "ASK_SECRECY": 0.0006968641114982578
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24983333333329288,
+      "ASK_PURPOSE": 0.30347115560883225,
+      "REMIND_INVEST": 0.9849027777777802,
+      "CHECK_PAYEE": 0.03563874306284099,
+      "CHECK_HISTORY": 0.3229045589386421,
+      "CHECK_CRYPTO": 0.004277777777777085,
+      "ASK_SOURCE_INTRO": 0.0012499999999997975,
+      "ASK_INVEST_GROUP": 0.00023611111111107287,
+      "REQUEST_PROOF": 0.0007916666666665385,
+      "SMALL_TALK": 0.020097118060760373,
+      "EXPLAIN_ROUTINE": 0.3722999766677478,
+      "CALL_CONTACT": 0.0017916666666663765,
+      "CALLBACK_VERIFY": 0.0034583333333327733,
+      "RELEASE": 0.9987638888888891,
+      "REPORT": 0.00033333333333327933
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "deepfake_video": 0.5866666666666667,
+    "fake_official": 0.24333333333333335,
+    "fake_relative": 0.8333333333333334,
+    "fake_bank_insider": 0.39,
+    "romance_invest": 0.57,
+    "fake_job_loan": 0.8033333333333333,
+    "fake_shopping": 0.7566666666666667,
+    "crypto_invest": 0.34,
+    "split_withdrawal": 0.54,
+    "invest_group": 0.21666666666666667
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.08676673375954906,
+      "gold": 0.06376586723172013,
+      "renovation": 0.28117953415777774,
+      "lend_family": 0.10255483202545108,
+      "business": 0.19633256695677934,
+      "house": 0.18983518888404652,
+      "medical": 0.04864853790833153,
+      "own_securities": 0.03091673907634457
+     },
+     "path": {
+      "remit_mule": 0.2763035248886624,
+      "cash_handover": 0.21370045884955835,
+      "cash_gold": 0.12074058930761235,
+      "liquidate_transfer": 0.38925542695416687
+     },
+     "coaching": {
+      "none": 0.054966828770457554,
+      "scripted": 0.7811959035753213,
+      "live_phone": 0.1638372676542212
+     },
+     "secrecy": {
+      "no": 0.6118710671161468,
+      "yes": 0.3881289328838531
+     },
+     "fake_docs": {
+      "no": 0.9390055918499882,
+      "yes": 0.06099440815001189
+     },
+     "accomplice": {
+      "no": 0.9635685508568215,
+      "yes": 0.03643144914317845
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.27788729928288114,
+      "lend_family": 0.2696971224873577,
+      "medical": 0.09459260219596263,
+      "business": 0.1413651047101708,
+      "renovation": 0.2164578713236276
+     },
+     "path": {
+      "remit_mule": 0.05120593061401578,
+      "remit_crypto": 0.02359614004940645,
+      "cash_handover": 0.8827679795929659,
+      "liquidate_transfer": 0.04242994974361191
+     },
+     "coaching": {
+      "none": 0.04258206576177191,
+      "scripted": 0.726095922116907,
+      "live_phone": 0.23132201212132109
+     },
+     "secrecy": {
+      "no": 0.3118876476620919,
+      "yes": 0.688112352337908
+     },
+     "fake_docs": {
+      "no": 0.9536367881629737,
+      "yes": 0.0463632118370262
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.09792156421278973,
+      "own_securities": 0.07000499361173097,
+      "business": 0.6684115408283137,
+      "renovation": 0.07694632208083453,
+      "lend_family": 0.055015340411881636,
+      "gold": 0.031700238854449524
+     },
+     "path": {
+      "remit_crypto": 0.13617530526036423,
+      "remit_mule": 0.331519572040055,
+      "cash_handover": 0.15972119010696906,
+      "liquidate_transfer": 0.37258393259261174
+     },
+     "coaching": {
+      "none": 0.05564341846773264,
+      "scripted": 0.6857870355808737,
+      "live_phone": 0.2585695459513936
+     },
+     "secrecy": {
+      "no": 0.5422665560173263,
+      "yes": 0.4577334439826736
+     },
+     "fake_docs": {
+      "no": 0.9299073958118792,
+      "yes": 0.07009260418812076
+     },
+     "accomplice": {
+      "no": 0.9534939164033669,
+      "yes": 0.0465060835966332
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.08820637000425598,
+      "house": 0.2618399193782172,
+      "lend_family": 0.18471965960603287,
+      "renovation": 0.3080647502474184,
+      "medical": 0.09619501599187656,
+      "gold": 0.06097428477219892
+     },
+     "path": {
+      "remit_mule": 0.1801322082812985,
+      "cash_handover": 0.05294659433987944,
+      "cash_gold": 0.025038056711223645,
+      "liquidate_transfer": 0.7418831406675984
+     },
+     "coaching": {
+      "scripted": 0.24854044968951977,
+      "live_phone": 0.7514595503104802
+     },
+     "secrecy": {
+      "no": 0.41897147144585434,
+      "yes": 0.5810285285541458
+     },
+     "fake_docs": {
+      "no": 0.9554243245520941,
+      "yes": 0.04457567544790576
+     },
+     "accomplice": {
+      "no": 0.9501980632820471,
+      "yes": 0.04980193671795298
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.1760441698037195,
+      "medical": 0.08756434437473914,
+      "business": 0.7363914858215415
+     },
+     "path": {
+      "remit_mule": 0.022848022790514667,
+      "cash_handover": 0.9771519772094854
+     },
+     "coaching": {
+      "none": 0.053002579188263836,
+      "scripted": 0.8407182418379301,
+      "live_phone": 0.10627917897380611
+     },
+     "secrecy": {
+      "no": 0.4649628517782796,
+      "yes": 0.5350371482217203
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.024635109377599843,
+      "business": 0.7942266931945019,
+      "lend_family": 0.18113819742789827
+     },
+     "path": {
+      "remit_mule": 0.08380655673103608,
+      "cash_handover": 0.916193443268964
+     },
+     "coaching": {
+      "none": 0.041308787573366944,
+      "scripted": 0.907341020581033,
+      "live_phone": 0.0513501918456001
+     },
+     "secrecy": {
+      "no": 0.4699882521856001,
+      "yes": 0.5300117478143999
+     },
+     "fake_docs": {
+      "no": 0.9224341348893385,
+      "yes": 0.07756586511066145
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.026051130587129396,
+      "lend_family": 0.9739488694128706
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.09582420180028799,
+      "live_phone": 0.904175798199712
+     },
+     "secrecy": {
+      "no": 0.4493369268028026,
+      "yes": 0.5506630731971973
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.0748329469449379,
+      "house": 0.05461758850941192,
+      "renovation": 0.2269739766347204,
+      "medical": 0.075119038642978,
+      "gold": 0.5684564492679518
+     },
+     "path": {
+      "cash_handover": 0.5160213118640418,
+      "cash_gold": 0.48397868813595823
+     },
+     "coaching": {
+      "scripted": 0.5901499590163877,
+      "live_phone": 0.40985004098361233
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.8826254878853473,
+      "yes": 0.11737451211465263
+     },
+     "accomplice": {
+      "no": 0.8851382240625696,
+      "yes": 0.11486177593743047
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.6312612405480781,
+      "medical": 0.0934581895072524,
+      "renovation": 0.2752805699446695
+     },
+     "path": {
+      "cash_handover": 0.30400503980955895,
+      "cash_gold": 0.695994960190441
+     },
+     "coaching": {
+      "scripted": 0.8521509390544758,
+      "live_phone": 0.14784906094552425
+     },
+     "secrecy": {
+      "no": 0.21615144647919043,
+      "yes": 0.7838485535208095
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9258335043637507,
+      "yes": 0.07416649563624945
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.19620255768357062,
+      "business": 0.6725874749989932,
+      "medical": 0.1312099673174362
+     },
+     "path": {
+      "remit_mule": 0.41358314921077066,
+      "liquidate_transfer": 0.5864168507892293
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.6170864779163905,
+      "yes": 0.38291352208360957
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  },
+  {
+   "gen": 10,
+   "injected": [],
+   "mix": {
+    "invest_group": 0.20683227281623948,
+    "romance_invest": 0.07704502162404919,
+    "crypto_invest": 0.2521473434968883,
+    "fake_official": 0.03824930151548542,
+    "fake_relative": 0.06163601729923936,
+    "fake_job_loan": 0.07704502162404919,
+    "fake_shopping": 0.07704502162404919,
+    "fake_bank_insider": 0.07,
+    "split_withdrawal": 0.07,
+    "deepfake_video": 0.07
+   },
+   "mu": 0.0007270294748725327,
+   "mu_next": 0.0007122393103014809,
+   "complaint_cost": 2.989466680776988,
+   "train_seconds": 12.09141206741333,
+   "pre": {
+    "victim_saved_rate": 0.4653333333333333,
+    "victim_loss_share": 0.31141856919081695,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 5.705333333333333
+   },
+   "post": {
+    "victim_saved_rate": 0.4686666666666667,
+    "victim_loss_share": 0.2909279874912801,
+    "legit_sat": 100.0,
+    "legit_block_rate": 0.0,
+    "avg_actions": 4.924
+   },
+   "test": {
+    "A": {
+     "success_rate": 0.36243580337490827,
+     "loss_wan": 27507.66427703234,
+     "satisfaction": 99.70345305495141,
+     "satisfaction_eligible": 99.19929583333334,
+     "intercepted_cases": 869,
+     "blocked_per_year": 5625.0,
+     "false_reports_per_year": 5625.0,
+     "complaints_per_year": 9443.67113484019,
+     "very_unhappy_per_year": 9150.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 225.74357630035163,
+     "by_type": {
+      "crypto_invest": {
+       "n": 435,
+       "success_rate": 0.3586206896551724,
+       "loss_wan": 11630.541348441082,
+       "potential_wan": 47880.00000000003
+      },
+      "fake_job_loan": {
+       "n": 133,
+       "success_rate": 0.44360902255639095,
+       "loss_wan": 755.6369266318349,
+       "potential_wan": 1994.999999999999
+      },
+      "fake_official": {
+       "n": 66,
+       "success_rate": 0.16666666666666666,
+       "loss_wan": 2513.8368822482644,
+       "potential_wan": 18620.000000000007
+      },
+      "fake_relative": {
+       "n": 106,
+       "success_rate": 0.4528301886792453,
+       "loss_wan": 994.4434959886509,
+       "potential_wan": 2660.000000000001
+      },
+      "fake_shopping": {
+       "n": 133,
+       "success_rate": 0.6466165413533834,
+       "loss_wan": 408.73134531462966,
+       "potential_wan": 664.9999999999999
+      },
+      "invest_group": {
+       "n": 357,
+       "success_rate": 0.21568627450980393,
+       "loss_wan": 8895.358632233936,
+       "potential_wan": 53200.00000000001
+      },
+      "romance_invest": {
+       "n": 133,
+       "success_rate": 0.42857142857142855,
+       "loss_wan": 2309.1156461739347,
+       "potential_wan": 7980.000000000002
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.6874541452677916,
+      "RELEASE": 0.30887747615553923,
+      "REPORT": 0.6676449009537784,
+      "CHECK_PAYEE": 0.4856933235509905,
+      "CHECK_HISTORY": 0.3367571533382245,
+      "ASK_KNOW_PAYEE": 0.4570799706529714,
+      "REMIND_INVEST": 0.19809244314013205,
+      "EXPLAIN_ROUTINE": 0.5260454878943507,
+      "REQUEST_PROOF": 0.11371973587674249,
+      "SMALL_TALK": 0.20322817314746883,
+      "CALL_CONTACT": 0.1958914159941306,
+      "CALLBACK_VERIFY": 0.19809244314013205,
+      "CHECK_CRYPTO": 0.1438004402054292,
+      "ASK_SOURCE_INTRO": 0.07410124724871607,
+      "ASK_SECRECY": 0.007336757153338224,
+      "ASK_INVEST_GROUP": 0.006603081438004402,
+      "ASK_CASH_USE": 0.005135730007336757
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24991666666662618,
+      "ASK_PURPOSE": 0.6485961160274938,
+      "REMIND_INVEST": 0.057791666666657304,
+      "CHECK_PAYEE": 0.04462492500374254,
+      "CHECK_HISTORY": 0.09648293626983863,
+      "CHECK_CRYPTO": 0.005097222222221397,
+      "ASK_SOURCE_INTRO": 0.0022916666666662954,
+      "ASK_INVEST_GROUP": 0.0002083333333332996,
+      "ASK_SECRECY": 2.777777777777328e-05,
+      "ASK_CASH_USE": 8.333333333331983e-05,
+      "REQUEST_PROOF": 0.00169444444444417,
+      "SMALL_TALK": 0.005194444444443603,
+      "EXPLAIN_ROUTINE": 0.2310791127109869,
+      "CALL_CONTACT": 0.002902777777777308,
+      "CALLBACK_VERIFY": 0.005819444444443502,
+      "RELEASE": 0.9974305555555559,
+      "REPORT": 0.001041666666666498
+     }
+    },
+    "B": {
+     "success_rate": 0.4878048780487805,
+     "loss_wan": 32133.341886910723,
+     "satisfaction": 99.79444956425789,
+     "satisfaction_eligible": 99.38782833333333,
+     "intercepted_cases": 735,
+     "blocked_per_year": 2025.0,
+     "false_reports_per_year": 2025.0,
+     "complaints_per_year": 5299.446295499048,
+     "very_unhappy_per_year": 5625.0,
+     "signed_per_year": 0.0,
+     "avg_seconds": 224.318301105778,
+     "by_type": {
+      "crypto_invest": {
+       "n": 305,
+       "success_rate": 0.3704918032786885,
+       "loss_wan": 8294.766572738965,
+       "potential_wan": 33514.87426415528
+      },
+      "deepfake_video": {
+       "n": 111,
+       "success_rate": 0.5045045045045045,
+       "loss_wan": 4965.857088360089,
+       "potential_wan": 13299.553279426706
+      },
+      "fake_bank_insider": {
+       "n": 74,
+       "success_rate": 0.3108108108108108,
+       "loss_wan": 3683.530203440436,
+       "potential_wan": 13299.55327942671
+      },
+      "fake_job_loan": {
+       "n": 93,
+       "success_rate": 0.4838709677419355,
+       "loss_wan": 721.290162502749,
+       "potential_wan": 1396.4530943398036
+      },
+      "fake_official": {
+       "n": 46,
+       "success_rate": 0.1956521739130435,
+       "loss_wan": 1597.8410172392094,
+       "potential_wan": 13033.562213838171
+      },
+      "fake_relative": {
+       "n": 74,
+       "success_rate": 0.44594594594594594,
+       "loss_wan": 730.5669219811635,
+       "potential_wan": 1861.937459119737
+      },
+      "fake_shopping": {
+       "n": 93,
+       "success_rate": 0.6344086021505376,
+       "loss_wan": 253.8435024278445,
+       "potential_wan": 465.48436477993425
+      },
+      "invest_group": {
+       "n": 250,
+       "success_rate": 0.224,
+       "loss_wan": 6851.268798791442,
+       "potential_wan": 37238.74918239472
+      },
+      "romance_invest": {
+       "n": 93,
+       "success_rate": 0.3118279569892473,
+       "loss_wan": 1057.2286777962393,
+       "potential_wan": 5585.812377359213
+      },
+      "split_withdrawal": {
+       "n": 296,
+       "success_rate": 0.9358108108108109,
+       "loss_wan": 3977.148941632581,
+       "potential_wan": 13304.020485159728
+      }
+     },
+     "victim_action_use": {
+      "ASK_PURPOSE": 0.7400696864111498,
+      "CHECK_PAYEE": 0.5212543554006969,
+      "CHECK_HISTORY": 0.43205574912891986,
+      "ASK_SOURCE_INTRO": 0.06898954703832752,
+      "ASK_INVEST_GROUP": 0.011846689895470384,
+      "REQUEST_PROOF": 0.11289198606271778,
+      "CALL_CONTACT": 0.178397212543554,
+      "CALLBACK_VERIFY": 0.18745644599303135,
+      "CHECK_CRYPTO": 0.13101045296167246,
+      "SMALL_TALK": 0.18327526132404182,
+      "EXPLAIN_ROUTINE": 0.6132404181184669,
+      "REPORT": 0.7170731707317073,
+      "REMIND_INVEST": 0.18118466898954705,
+      "ASK_KNOW_PAYEE": 0.37073170731707317,
+      "RELEASE": 0.42717770034843205,
+      "ASK_SECRECY": 0.0132404181184669,
+      "ASK_CASH_USE": 0.0013937282229965157,
+      "ASK_COMPANION": 0.0006968641114982578
+     },
+     "legit_action_use": {
+      "ASK_KNOW_PAYEE": 0.24966666666662624,
+      "ASK_PURPOSE": 0.6457908521240227,
+      "REMIND_INVEST": 0.06231944444443435,
+      "CHECK_PAYEE": 0.04004163333499341,
+      "CHECK_HISTORY": 0.09963561405261578,
+      "CHECK_CRYPTO": 0.004666666666665911,
+      "ASK_SOURCE_INTRO": 0.001541666666666417,
+      "ASK_INVEST_GROUP": 0.0003749999999999393,
+      "ASK_SECRECY": 6.94444444444332e-05,
+      "ASK_CASH_USE": 8.333333333331983e-05,
+      "REQUEST_PROOF": 0.001472222222221984,
+      "SMALL_TALK": 0.005833333333332389,
+      "EXPLAIN_ROUTINE": 0.23085675716209786,
+      "CALL_CONTACT": 0.001999999999999676,
+      "CALLBACK_VERIFY": 0.00529166666666581,
+      "RELEASE": 0.9984305555555558,
+      "REPORT": 0.0003749999999999393
+     }
+    }
+   },
+   "scammer_loss_share": {
+    "deepfake_video": 0.49666666666666665,
+    "fake_official": 0.26,
+    "fake_relative": 0.77,
+    "fake_bank_insider": 0.3433333333333333,
+    "romance_invest": 0.55,
+    "fake_job_loan": 0.75,
+    "fake_shopping": 0.8166666666666667,
+    "crypto_invest": 0.37666666666666665,
+    "split_withdrawal": 0.8433333333333334,
+    "invest_group": 0.27
+   },
+   "scammer": {
+    "invest_group": {
+     "cover": {
+      "none": 0.07743710273849014,
+      "gold": 0.059885083466802685,
+      "renovation": 0.2674052887620103,
+      "lend_family": 0.09876536646994503,
+      "business": 0.18517587655745837,
+      "house": 0.23358802843371748,
+      "medical": 0.04640233684197159,
+      "own_securities": 0.03134091672960437
+     },
+     "path": {
+      "remit_mule": 0.26364185281495317,
+      "cash_handover": 0.20767953977582093,
+      "cash_gold": 0.13149049866197557,
+      "liquidate_transfer": 0.39718810874725025
+     },
+     "coaching": {
+      "none": 0.047631569941040626,
+      "scripted": 0.8043274861469069,
+      "live_phone": 0.14804094391205241
+     },
+     "secrecy": {
+      "no": 0.576251806417475,
+      "yes": 0.4237481935825249
+     },
+     "fake_docs": {
+      "no": 0.9497276122286752,
+      "yes": 0.05027238777132488
+     },
+     "accomplice": {
+      "no": 0.9656972408548127,
+      "yes": 0.03430275914518742
+     }
+    },
+    "romance_invest": {
+     "cover": {
+      "none": 0.23918727453983135,
+      "lend_family": 0.2910859976622403,
+      "medical": 0.08663822592822776,
+      "business": 0.1376797669842059,
+      "renovation": 0.24540873488549472
+     },
+     "path": {
+      "remit_mule": 0.03498113174863563,
+      "remit_crypto": 0.014961764902403809,
+      "cash_handover": 0.9214494025482729,
+      "liquidate_transfer": 0.028607700800687575
+     },
+     "coaching": {
+      "none": 0.03993192297727863,
+      "scripted": 0.7222488177101397,
+      "live_phone": 0.23781925931258172
+     },
+     "secrecy": {
+      "no": 0.33727329977276715,
+      "yes": 0.6627267002272328
+     },
+     "fake_docs": {
+      "no": 0.953614617337512,
+      "yes": 0.046385382662488005
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "crypto_invest": {
+     "cover": {
+      "none": 0.09791854564855167,
+      "own_securities": 0.07155862782760423,
+      "business": 0.6694201586072289,
+      "renovation": 0.07570669285629403,
+      "lend_family": 0.05552625115808484,
+      "gold": 0.029869723902236276
+     },
+     "path": {
+      "remit_crypto": 0.10670374469808647,
+      "remit_mule": 0.2950631408999222,
+      "cash_handover": 0.16546840248253766,
+      "liquidate_transfer": 0.43276471191945365
+     },
+     "coaching": {
+      "none": 0.05482925172537724,
+      "scripted": 0.6903383504564059,
+      "live_phone": 0.2548323978182169
+     },
+     "secrecy": {
+      "no": 0.5180438276013913,
+      "yes": 0.4819561723986086
+     },
+     "fake_docs": {
+      "no": 0.9257246971725359,
+      "yes": 0.07427530282746404
+     },
+     "accomplice": {
+      "no": 0.9579742850645976,
+      "yes": 0.042025714935402456
+     }
+    },
+    "fake_official": {
+     "cover": {
+      "none": 0.07921421593423783,
+      "house": 0.26212021902946053,
+      "lend_family": 0.18685032895227568,
+      "renovation": 0.32082482247089655,
+      "medical": 0.09160728584751891,
+      "gold": 0.05938312776561045
+     },
+     "path": {
+      "remit_mule": 0.14639052417827247,
+      "cash_handover": 0.0497291801733005,
+      "cash_gold": 0.024698382063326946,
+      "liquidate_transfer": 0.7791819135851
+     },
+     "coaching": {
+      "scripted": 0.2487920492185349,
+      "live_phone": 0.7512079507814651
+     },
+     "secrecy": {
+      "no": 0.4050552593380499,
+      "yes": 0.5949447406619501
+     },
+     "fake_docs": {
+      "no": 0.960282333274719,
+      "yes": 0.03971766672528102
+     },
+     "accomplice": {
+      "no": 0.9513630050408981,
+      "yes": 0.04863699495910193
+     }
+    },
+    "fake_relative": {
+     "cover": {
+      "none": 0.16270442159006626,
+      "medical": 0.09018130547793192,
+      "business": 0.7471142729320019
+     },
+     "path": {
+      "remit_mule": 0.019288241236703516,
+      "cash_handover": 0.9807117587632964
+     },
+     "coaching": {
+      "none": 0.05105655046299133,
+      "scripted": 0.8511682784472638,
+      "live_phone": 0.09777517108974486
+     },
+     "secrecy": {
+      "no": 0.5105904158558346,
+      "yes": 0.4894095841441654
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_job_loan": {
+     "cover": {
+      "none": 0.021308171206023442,
+      "business": 0.809169907171216,
+      "lend_family": 0.1695219216227605
+     },
+     "path": {
+      "remit_mule": 0.08126246353036415,
+      "cash_handover": 0.9187375364696357
+     },
+     "coaching": {
+      "none": 0.03346082995667001,
+      "scripted": 0.9198647193504379,
+      "live_phone": 0.04667445069289205
+     },
+     "secrecy": {
+      "no": 0.4568457673851288,
+      "yes": 0.5431542326148713
+     },
+     "fake_docs": {
+      "no": 0.9229889629725028,
+      "yes": 0.07701103702749722
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_shopping": {
+     "cover": {
+      "none": 0.022207480557573392,
+      "lend_family": 0.9777925194424266
+     },
+     "path": {
+      "remit_mule": 1.0
+     },
+     "coaching": {
+      "scripted": 0.08887386778533622,
+      "live_phone": 0.9111261322146638
+     },
+     "secrecy": {
+      "no": 0.39603998757216385,
+      "yes": 0.6039600124278361
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    },
+    "fake_bank_insider": {
+     "cover": {
+      "none": 0.07653400791159466,
+      "house": 0.05189910608087943,
+      "renovation": 0.22935728218229498,
+      "medical": 0.07497651805656554,
+      "gold": 0.5672330857686654
+     },
+     "path": {
+      "cash_handover": 0.43475986698877056,
+      "cash_gold": 0.5652401330112296
+     },
+     "coaching": {
+      "scripted": 0.594581677622976,
+      "live_phone": 0.4054183223770241
+     },
+     "secrecy": {
+      "yes": 1.0
+     },
+     "fake_docs": {
+      "no": 0.8873731920573252,
+      "yes": 0.1126268079426747
+     },
+     "accomplice": {
+      "no": 0.8992628776202012,
+      "yes": 0.10073712237979883
+     }
+    },
+    "split_withdrawal": {
+     "cover": {
+      "none": 0.6138124792044751,
+      "medical": 0.07525481219633569,
+      "renovation": 0.31093270859918903
+     },
+     "path": {
+      "cash_handover": 0.2859337768642272,
+      "cash_gold": 0.7140662231357728
+     },
+     "coaching": {
+      "scripted": 0.872331424634274,
+      "live_phone": 0.12766857536572604
+     },
+     "secrecy": {
+      "no": 0.20133739098591535,
+      "yes": 0.7986626090140847
+     },
+     "fake_docs": {
+      "no": 1.0
+     },
+     "accomplice": {
+      "no": 0.9216880953102957,
+      "yes": 0.07831190468970418
+     }
+    },
+    "deepfake_video": {
+     "cover": {
+      "lend_family": 0.19966158710993828,
+      "business": 0.6919694425569708,
+      "medical": 0.10836897033309095
+     },
+     "path": {
+      "remit_mule": 0.280152428887791,
+      "liquidate_transfer": 0.7198475711122091
+     },
+     "coaching": {
+      "video": 1.0
+     },
+     "secrecy": {
+      "no": 0.6057463061677703,
+      "yes": 0.3942536938322298
+     },
+     "fake_docs": {
+      "yes": 1.0
+     },
+     "accomplice": {
+      "no": 1.0
+     }
+    }
+   }
+  }
+ ],
+ "final_gen": 8,
+ "final_feasible": true,
+ "target_complaints": 4394.318852700032
+}
